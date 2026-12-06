@@ -15,29 +15,26 @@
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
-    "Cursor 插件生态与官方集成目录.md",
+    "Decepticon 自主红队智能体.md",
     "ECC：AI 编程代理工程系统.md",
-    "Figma MCP Server 配置与代码生成实践.md",
-    "Free Claude Code 多模型编程代理网关.md",
-    "Infisical 开源安全基础设施概览.md",
+    "ICM Architect：基于目录结构的智能体工作流.md",
+    "Infisical 开源安全基础设施.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "OpenBot：自托管 AI 同事平台.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
-    "OpenUI 生成式 UI 框架与 OpenUI Lang.md",
+    "OpenUI 生成式 UI 框架概览.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
     "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
     "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
-    "Strata 本地大模型推理引擎.md",
+    "Strata 本地 AI 推理引擎.md",
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
-    "Unsloth 本地模型训练与部署工具链.md",
-    "awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库.md",
-    "llama.cpp 本地大模型推理与部署.md",
-    "mattpocock skills：真实工程导向的 AI 智能体技能集.md",
+    "Unsloth：本地大模型运行与训练平台.md",
+    "VoiceStudio 本地 AI 语音工作台.md",
     "oMLX：Apple Silicon 本地大模型推理服务.md",
-    "wacrm：自托管 WhatsApp CRM 开源模板.md",
+    "wacrm：开源自托管 WhatsApp CRM.md",
     "移动应用商店合规预提交检查.md",
     "财报分析框架蒸馏为 AI Skill 的实践.md",
     "闲鱼 AI 智能监控系统.md"
@@ -122,6 +119,12 @@
   "B站学习": [
     "2万元交易员付费课性价比存疑 B站免费资源更优.md"
   ],
+  "C++": [
+    "Bitcoin Core 项目与开发规范.md"
+  ],
+  "CRM": [
+    "wacrm：开源自托管 WhatsApp CRM.md"
+  ],
   "CRS": [
     "新加坡野鸡大学套利：低成本获取海外金融账户的灰色路径.md"
   ],
@@ -134,9 +137,6 @@
   "Covered Call": [
     "高派息ETF组合与Covered Call策略解析.md",
     "高派息ETF组合：Covered Call策略驱动的月度现金流方案.md"
-  ],
-  "Cursor插件": [
-    "Cursor 插件生态与官方集成目录.md"
   ],
   "DCF模型": [
     "投资视角下的上市公司年报阅读框架.md",
@@ -171,9 +171,6 @@
   "FOMO": [
     "泡沫史鉴：从密西西比泡沫到A股妖股的剧本重演.md"
   ],
-  "Figma": [
-    "Figma MCP Server 配置与代码生成实践.md"
-  ],
   "FinTech": [
     "用OpenClaw搭建个人股票分析Agent.md"
   ],
@@ -200,9 +197,6 @@
     "K线圆弧角度分析的核心观点.md",
     "K线圆弧角度理论 金融市场的半圆数学.md"
   ],
-  "LLM网关": [
-    "Free Claude Code 多模型编程代理网关.md"
-  ],
   "Linux.do": [
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
   ],
@@ -212,8 +206,7 @@
     "Qbot 量化交易平台与均线类策略实现.md"
   ],
   "MCP": [
-    "Chrome DevTools MCP 浏览器代理指南.md",
-    "Figma MCP Server 配置与代码生成实践.md"
+    "Chrome DevTools MCP 浏览器代理指南.md"
   ],
   "MR Dang": [
     "知乎与支付宝开源投资博主汇总与抄作业哲学.md"
@@ -264,8 +257,8 @@
   "V2EX": [
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
   ],
-  "WhatsApp CRM": [
-    "wacrm：自托管 WhatsApp CRM 开源模板.md"
+  "WhatsApp": [
+    "wacrm：开源自托管 WhatsApp CRM.md"
   ],
   "WorldQuant": [
     "量化投资入门三步法：从认知到实战的系统路径.md"
@@ -276,7 +269,8 @@
     "轻量级 Alpha 多因子回测框架实践与量化系统本质思考.md"
   ],
   "上下文工程": [
-    "ECC：AI 编程代理工程系统.md"
+    "ECC：AI 编程代理工程系统.md",
+    "ICM Architect：基于目录结构的智能体工作流.md"
   ],
   "下沉市场": [
     "环南京都市圈的极致性价比生活图景.md"
@@ -566,7 +560,7 @@
     "县城产业兴衰研究法与多元商业逻辑.md"
   ],
   "区块链": [
-    "Bitcoin Core 开发测试与发布流程.md",
+    "Bitcoin Core 项目与开发规范.md",
     "知乎高资金量交易者推荐三人.md"
   ],
   "区域经济": [
@@ -807,13 +801,14 @@
     "科技股B浪反弹前的仓位与盘面复盘.md"
   ],
   "多智能体": [
+    "Decepticon 自主红队智能体.md",
     "TradingAgents 多智能体金融交易框架.md"
   ],
-  "大模型": [
-    "Strata 本地大模型推理引擎.md"
+  "大模型应用": [
+    "OpenUI 生成式 UI 框架概览.md"
   ],
-  "大模型微调": [
-    "Unsloth 本地模型训练与部署工具链.md"
+  "大模型推理": [
+    "oMLX：Apple Silicon 本地大模型推理服务.md"
   ],
   "大盘股": [
     "矿股永续增长与大盘低估的本质.md",
@@ -826,9 +821,7 @@
     "AI 时代个人量化交易可行路径与核心铁律.md",
     "AI时代个人量化生存指南.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-    "OpenUI 生成式 UI 框架与 OpenUI Lang.md",
-    "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-    "llama.cpp 本地大模型推理与部署.md"
+    "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
   ],
   "大额存单": [
     "300万存款的利息收益规划与生活方式.md"
@@ -974,49 +967,39 @@
   "应用商店合规": [
     "移动应用商店合规预提交检查.md"
   ],
-  "开发工作流": [
-    "mattpocock skills：真实工程导向的 AI 智能体技能集.md"
-  ],
-  "开发者工具": [
-    "Chrome DevTools MCP 浏览器代理指南.md",
-    "Cursor 插件生态与官方集成目录.md"
-  ],
   "开源博主": [
     "知乎开源投资博主跟单指南.md"
   ],
   "开源项目": [
-    "Bitcoin Core 开发测试与发布流程.md",
+    "Bitcoin Core 项目与开发规范.md",
     "Chrome DevTools MCP 浏览器代理指南.md",
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
-    "Cursor 插件生态与官方集成目录.md",
+    "Decepticon 自主红队智能体.md",
     "ECC：AI 编程代理工程系统.md",
-    "Figma MCP Server 配置与代码生成实践.md",
-    "Free Claude Code 多模型编程代理网关.md",
-    "Infisical 开源安全基础设施概览.md",
+    "ICM Architect：基于目录结构的智能体工作流.md",
+    "Infisical 开源安全基础设施.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
     "OpenBot：自托管 AI 同事平台.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
-    "OpenUI 生成式 UI 框架与 OpenUI Lang.md",
+    "OpenUI 生成式 UI 框架概览.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
     "Qbot 开源量化交易平台与经典技术指标策略实现.md",
     "Qbot 开源量化交易闭环系统.md",
     "Qbot 量化交易平台与均线类策略实现.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
-    "Strata 本地大模型推理引擎.md",
+    "Strata 本地 AI 推理引擎.md",
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
-    "Unsloth 本地模型训练与部署工具链.md",
+    "Unsloth：本地大模型运行与训练平台.md",
+    "VoiceStudio 本地 AI 语音工作台.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md",
-    "awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-    "llama.cpp 本地大模型推理与部署.md",
-    "mattpocock skills：真实工程导向的 AI 智能体技能集.md",
     "oMLX：Apple Silicon 本地大模型推理服务.md",
-    "wacrm：自托管 WhatsApp CRM 开源模板.md",
+    "wacrm：开源自托管 WhatsApp CRM.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "移动应用商店合规预提交检查.md",
     "闲鱼 AI 智能监控系统.md"
@@ -1035,6 +1018,9 @@
   ],
   "徐翔": [
     "徐翔交易体系拆解：跟庄逻辑与庄家食物链.md"
+  ],
+  "性能分析": [
+    "Chrome DevTools MCP 浏览器代理指南.md"
   ],
   "慢牛": [
     "A股三次冲关4000点的逻辑变迁与策略比较.md"
@@ -1303,7 +1289,10 @@
     "CH4因子模型：A股四维定价框架与实战应用.md"
   ],
   "推理引擎": [
-    "Strata 本地大模型推理引擎.md"
+    "Strata 本地 AI 推理引擎.md"
+  ],
+  "推理部署": [
+    "Unsloth：本地大模型运行与训练平台.md"
   ],
   "提示工程": [
     "财报分析框架蒸馏为 AI Skill 的实践.md"
@@ -1371,8 +1360,8 @@
   "智能体平台": [
     "OpenBot：自托管 AI 同事平台.md"
   ],
-  "智能体技能": [
-    "mattpocock skills：真实工程导向的 AI 智能体技能集.md"
+  "智能体架构": [
+    "ICM Architect：基于目录结构的智能体工作流.md"
   ],
   "智能体框架": [
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md"
@@ -1390,13 +1379,14 @@
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md"
   ],
+  "本地化部署": [
+    "VoiceStudio 本地 AI 语音工作台.md"
+  ],
   "本地大模型": [
-    "oMLX：Apple Silicon 本地大模型推理服务.md"
+    "Unsloth：本地大模型运行与训练平台.md"
   ],
   "本地部署": [
-    "Strata 本地大模型推理引擎.md",
-    "Unsloth 本地模型训练与部署工具链.md",
-    "llama.cpp 本地大模型推理与部署.md"
+    "oMLX：Apple Silicon 本地大模型推理服务.md"
   ],
   "本金安全": [
     "20万现金的阶梯式资产配置方案.md"
@@ -1445,12 +1435,11 @@
     "连跌反弹概率策略与1124建仓法.md",
     "连跌反弹统计策略与1124建仓法.md"
   ],
-  "模型推理": [
-    "llama.cpp 本地大模型推理与部署.md",
-    "oMLX：Apple Silicon 本地大模型推理服务.md"
+  "模型微调": [
+    "Unsloth：本地大模型运行与训练平台.md"
   ],
-  "模型路由": [
-    "Free Claude Code 多模型编程代理网关.md"
+  "模型部署": [
+    "Strata 本地 AI 推理引擎.md"
   ],
   "止损": [
     "BOLL短线两种高胜率策略与仓位管理.md",
@@ -1472,7 +1461,7 @@
     "比亚迪与海油双轮做T实战记录.md"
   ],
   "比特币": [
-    "Bitcoin Core 开发测试与发布流程.md"
+    "Bitcoin Core 项目与开发规范.md"
   ],
   "永续增长": [
     "矿股永续增长与大盘低估的本质.md",
@@ -1509,9 +1498,6 @@
   ],
   "流动性": [
     "主力猎取的是流动性而非散户本身.md"
-  ],
-  "流式渲染": [
-    "OpenUI 生成式 UI 框架与 OpenUI Lang.md"
   ],
   "海外券商": [
     "新加坡野鸡大学套利：低成本获取海外金融账户的灰色路径.md"
@@ -1593,7 +1579,7 @@
     "知乎理财收藏夹：边城的个人理财资料汇总.md"
   ],
   "生成式UI": [
-    "OpenUI 生成式 UI 框架与 OpenUI Lang.md"
+    "OpenUI 生成式 UI 框架概览.md"
   ],
   "生活成本": [
     "环南京都市圈的极致性价比生活图景.md"
@@ -1694,9 +1680,6 @@
     "穷人翻身的最大可能性：用30万存款撬动财务自由.md",
     "穷人翻身路径：以30万为起点的财富自由策略.md"
   ],
-  "第三方集成": [
-    "Cursor 插件生态与官方集成目录.md"
-  ],
   "策略复现": [
     "PB-ROE框架复现：基于招商量化精选的GARP策略拆解.md"
   ],
@@ -1723,7 +1706,8 @@
     "国产科技主升浪在即，锂电五月迎加速段.md"
   ],
   "管理": [
-    "Infisical 开源安全基础设施概览.md",
+    "ICM Architect：基于目录结构的智能体工作流.md",
+    "Infisical 开源安全基础设施.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "大跌复盘三件事与组合沙箱工具.md",
     "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1745,6 +1729,9 @@
   "红队测试": [
     "Claude-BugHunter 开源安全技能包.md"
   ],
+  "红队演练": [
+    "Decepticon 自主红队智能体.md"
+  ],
   "纳斯达克100": [
     "纳指投资基于5年均线的择时与仓位管理.md"
   ],
@@ -1757,12 +1744,10 @@
   "经验分享": [
     "知乎高资金量交易者推荐三人.md"
   ],
-  "编程助手": [
-    "Free Claude Code 多模型编程代理网关.md"
-  ],
   "网络安全": [
     "Claude-BugHunter 开源安全技能包.md",
-    "Cloudflare 多阶段安全审计 Skill.md"
+    "Cloudflare 多阶段安全审计 Skill.md",
+    "Decepticon 自主红队智能体.md"
   ],
   "美股": [
     "无脑执行投资策略：三段式仓位管理法.md",
@@ -1836,7 +1821,7 @@
   ],
   "自托管": [
     "Sure 开源个人理财应用.md",
-    "wacrm：自托管 WhatsApp CRM 开源模板.md"
+    "wacrm：开源自托管 WhatsApp CRM.md"
   ],
   "舆情调研": [
     "散户低价国企股的舆情调研与人事博弈策略.md"
@@ -1884,14 +1869,11 @@
   "认知迭代": [
     "股票投资的学习门槛与能力自检.md"
   ],
-  "设计系统": [
-    "awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库.md"
+  "语音克隆": [
+    "VoiceStudio 本地 AI 语音工作台.md"
   ],
-  "设计规范": [
-    "awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库.md"
-  ],
-  "设计转代码": [
-    "Figma MCP Server 配置与代码生成实践.md"
+  "语音合成": [
+    "VoiceStudio 本地 AI 语音工作台.md"
   ],
   "读书笔记": [
     "索罗斯与金融炼金术的阅读感受.md",
@@ -2062,12 +2044,6 @@
   ],
   "身份规划": [
     "新加坡学生签作为海外金融账户入口.md"
-  ],
-  "软件工程": [
-    "mattpocock skills：真实工程导向的 AI 智能体技能集.md"
-  ],
-  "软件测试": [
-    "Bitcoin Core 开发测试与发布流程.md"
   ],
   "连跌反弹": [
     "连跌反弹概率策略与1124建仓法.md",

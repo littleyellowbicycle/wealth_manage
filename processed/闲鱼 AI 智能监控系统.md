@@ -3,7 +3,7 @@ title: 闲鱼 AI 智能监控系统
 source: raw_20261103_233133_b4e1a9a6
 source_url: https://github.com/Usagi-org/ai-goofish-monitor
 created: '2026-11-03'
-updated: '2026-12-05'
+updated: '2026-12-06'
 tags:
 - 开源项目
 - AI
@@ -23,7 +23,7 @@ related:
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
 - 移动应用商店合规预提交检查
-- mattpocock skills：真实工程导向的 AI 智能体技能集
+- Decepticon 自主红队智能体
 ---
 
 # 闲鱼 AI 智能监控系统
@@ -179,4 +179,4 @@ npm run dev
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[移动应用商店合规预提交检查]]
-- [[mattpocock skills：真实工程导向的 AI 智能体技能集]]
+- [[Decepticon 自主红队智能体]]

@@ -3,7 +3,7 @@ title: OpenBot：自托管 AI 同事平台
 source: raw_20261029_233117_d0a86411
 source_url: https://github.com/CopilotKit/OpenBot
 created: '2026-10-29'
-updated: '2026-12-05'
+updated: '2026-12-06'
 tags:
 - 开源项目
 - AI
@@ -22,7 +22,7 @@ related:
 - Cloudflare 多阶段安全审计 Skill
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - 移动应用商店合规预提交检查
-- awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库
+- Strata 本地 AI 推理引擎
 ---
 
 # OpenBot：自托管 AI 同事平台
@@ -115,4 +115,4 @@ related:
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[移动应用商店合规预提交检查]]
-- [[awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库]]
+- [[Strata 本地 AI 推理引擎]]

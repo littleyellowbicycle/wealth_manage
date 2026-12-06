@@ -3,7 +3,7 @@ title: OpenShell 自主 AI 智能体安全运行时
 source: raw_20261023_233106_90e2b0e8
 source_url: https://github.com/NVIDIA/OpenShell
 created: '2026-10-23'
-updated: '2026-12-05'
+updated: '2026-12-06'
 tags:
 - 开源项目
 - AI
@@ -22,7 +22,7 @@ related:
 - OpenBot：自托管 AI 同事平台
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - 移动应用商店合规预提交检查
-- mattpocock skills：真实工程导向的 AI 智能体技能集
+- Decepticon 自主红队智能体
 ---
 
 # OpenShell 自主 AI 智能体安全运行时
@@ -140,4 +140,4 @@ OpenShell 特别适合需要读取业务文件、调用外部 API 或使用服�
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[移动应用商店合规预提交检查]]
-- [[mattpocock skills：真实工程导向的 AI 智能体技能集]]
+- [[Decepticon 自主红队智能体]]

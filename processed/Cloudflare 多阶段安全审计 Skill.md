@@ -3,7 +3,7 @@ title: Cloudflare 多阶段安全审计 Skill
 source: raw_20261020_233106_054929c5
 source_url: https://github.com/cloudflare/security-audit-skill
 created: '2026-10-20'
-updated: '2026-12-05'
+updated: '2026-12-06'
 tags:
 - 开源项目
 - AI
@@ -18,12 +18,12 @@ related:
 - OpenShell 自主 AI 智能体安全运行时
 - SkillSpector：AI Agent 技能安全扫描器
 - Claude Trading Skills：个人投资者 AI 交易工作流
+- Decepticon 自主红队智能体
 - ECC：AI 编程代理工程系统
 - OpenBot：自托管 AI 同事平台
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - 移动应用商店合规预提交检查
 - 闲鱼 AI 智能监控系统
-- Infisical 开源安全基础设施概览
 ---
 
 # Cloudflare 多阶段安全审计 Skill
@@ -100,9 +100,9 @@ Cloudflare 的 security-audit-skill 将编码代理编排成一套六阶段、�
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
+- [[Decepticon 自主红队智能体]]
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[移动应用商店合规预提交检查]]
 - [[闲鱼 AI 智能监控系统]]
-- [[Infisical 开源安全基础设施概览]]
