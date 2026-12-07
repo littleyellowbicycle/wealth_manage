@@ -3,7 +3,7 @@ title: OpenWorker：本地优先的桌面智能体与 Harness SDK
 source: raw_20261204_233137_c8107f57
 source_url: https://github.com/andrewyng/openworker
 created: '2026-12-04'
-updated: '2026-12-06'
+updated: '2026-12-07'
 tags:
 - 开源项目
 - AI

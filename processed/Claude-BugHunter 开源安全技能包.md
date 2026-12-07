@@ -3,7 +3,7 @@ title: Claude-BugHunter 开源安全技能包
 source: raw_20261117_233107_6110015a
 source_url: https://github.com/elementalsouls/Claude-BugHunter
 created: '2026-11-17'
-updated: '2026-12-06'
+updated: '2026-12-07'
 tags:
 - AI
 - 开源项目
@@ -15,10 +15,10 @@ status: processed
 note_type: content
 related:
 - Cloudflare 多阶段安全审计 Skill
+- Decepticon 自主红队智能体
 - SkillSpector：AI Agent 技能安全扫描器
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - OpenShell 自主 AI 智能体安全运行时
-- Decepticon 自主红队智能体
 - ECC：AI 编程代理工程系统
 - OpenBot：自托管 AI 同事平台
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
@@ -110,10 +110,10 @@ Anthropic 的运行时网络安全策略可能拒绝部分漏洞利用或进攻�
 
 ## 相关笔记
 - [[Cloudflare 多阶段安全审计 Skill]]
+- [[Decepticon 自主红队智能体]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
-- [[Decepticon 自主红队智能体]]
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]

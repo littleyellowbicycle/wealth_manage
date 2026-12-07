@@ -3,7 +3,7 @@ title: SkillSpector：AI Agent 技能安全扫描器
 source: raw_20261026_233111_d019ff65
 source_url: https://github.com/NVIDIA/SkillSpector
 created: '2026-10-26'
-updated: '2026-12-06'
+updated: '2026-12-07'
 tags:
 - AI
 - 开源项目
@@ -21,7 +21,7 @@ related:
 - 闲鱼 AI 智能监控系统
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - 移动应用商店合规预提交检查
-- Infisical 开源安全基础设施
+- Archify：AI Agent 驱动的交互式架构图与诊断
 ---
 
 # SkillSpector：AI Agent 技能安全扫描器
@@ -140,4 +140,4 @@ HTTP 模式没有内置身份认证，因此只允许绑定 `127.0.0.1` 或 `::1
 - [[闲鱼 AI 智能监控系统]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[移动应用商店合规预提交检查]]
-- [[Infisical 开源安全基础设施]]
+- [[Archify：AI Agent 驱动的交互式架构图与诊断]]

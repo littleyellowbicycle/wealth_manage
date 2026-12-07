@@ -3,7 +3,7 @@ title: Sure 开源个人理财应用
 source: raw_20261110_233132_692bb41e
 source_url: https://github.com/we-promise/sure
 created: '2026-11-10'
-updated: '2026-12-06'
+updated: '2026-12-07'
 tags:
 - 开源项目
 - 个人理财
@@ -14,15 +14,15 @@ status: processed
 note_type: content
 related:
 - Kronos：面向金融K线序列的首个开源基础模型
-- wacrm：开源自托管 WhatsApp CRM
 - Wealthfolio：本地优先的个人财务追踪开源工具
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
-- Infisical 开源安全基础设施
+- Infisical 开源安全基础设施平台
 - 移动应用商店合规预提交检查
+- Archify：AI Agent 驱动的交互式架构图与诊断
+- Awesome Go 生态精选索引
+- Basalt：NVIDIA Blackwell 本地大模型推理引擎
 - Chrome DevTools MCP 浏览器代理指南
-- Cloudflare 多阶段安全审计 Skill
-- Decepticon 自主红队智能体
 ---
 
 # Sure 开源个人理财应用
@@ -107,12 +107,12 @@ Sure 已被明确描述为数据密集型应用，复杂请求可能出现性能
 
 ## 相关笔记
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
-- [[wacrm：开源自托管 WhatsApp CRM]]
 - [[Wealthfolio：本地优先的个人财务追踪开源工具]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[Infisical 开源安全基础设施]]
+- [[Infisical 开源安全基础设施平台]]
 - [[移动应用商店合规预提交检查]]
+- [[Archify：AI Agent 驱动的交互式架构图与诊断]]
+- [[Awesome Go 生态精选索引]]
+- [[Basalt：NVIDIA Blackwell 本地大模型推理引擎]]
 - [[Chrome DevTools MCP 浏览器代理指南]]
-- [[Cloudflare 多阶段安全审计 Skill]]
-- [[Decepticon 自主红队智能体]]

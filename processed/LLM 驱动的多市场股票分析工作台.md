@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-06'
+updated: '2026-12-07'
 tags:
 - AI
 - 股票研究
@@ -15,13 +15,13 @@ related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
+- Archify：AI Agent 驱动的交互式架构图与诊断
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
-- VoiceStudio 本地 AI 语音工作台
+- Awesome Go 生态精选索引
+- Basalt：NVIDIA Blackwell 本地大模型推理引擎
 - Chrome DevTools MCP 浏览器代理指南
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
-- Cloudflare 多阶段安全审计 Skill
-- Decepticon 自主红队智能体
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -162,10 +162,10 @@ python main.py --serve-only
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
+- [[Archify：AI Agent 驱动的交互式架构图与诊断]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
-- [[VoiceStudio 本地 AI 语音工作台]]
+- [[Awesome Go 生态精选索引]]
+- [[Basalt：NVIDIA Blackwell 本地大模型推理引擎]]
 - [[Chrome DevTools MCP 浏览器代理指南]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[Cloudflare 多阶段安全审计 Skill]]
-- [[Decepticon 自主红队智能体]]
