@@ -332,6 +332,58 @@
       ],
       "note_count": 44
     },
+    "开源项目": {
+      "notes": [
+        "AI Engineering from Scratch 开源课程.md",
+        "Basalt：Blackwell 本地大模型推理引擎.md",
+        "Bitcoin Core 开发与测试体系.md",
+        "Chrome DevTools MCP 使用指南.md",
+        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
+        "Claude-BugHunter 开源安全技能包.md",
+        "Cloudflare 多阶段安全审计 Skill.md",
+        "Decepticon 自主红队代理架构与评估.md",
+        "ECC：AI 编程代理工程系统.md",
+        "Elasticsearch 分布式搜索与向量数据库.md",
+        "Flux 2：基于 GitOps 的 Kubernetes 持续交付.md",
+        "Grafana Loki 日志聚合系统.md",
+        "Harbor 云原生容器制品仓库.md",
+        "Helm：Kubernetes 应用包管理器.md",
+        "Kronos：面向金融K线序列的首个开源基础模型.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "Magnitude 本地大模型推理引擎.md",
+        "Node.js 发布体系与治理机制.md",
+        "OpenBot：自托管 AI 同事平台.md",
+        "OpenCLI：面向 AI Agent 的浏览器自动化 CLI.md",
+        "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenUI 流式生成式界面框架.md",
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "Prettier 强制风格代码格式化工具.md",
+        "Prometheus 云原生监控与时序数据库.md",
+        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
+        "Qbot 开源量化交易闭环系统.md",
+        "Qbot 量化交易平台与均线类策略实现.md",
+        "Rancher 开源容器管理平台概览.md",
+        "Ruflo：面向 Claude Code 与 Codex 的智能体编排框架.md",
+        "SkillSpector：AI Agent 技能安全扫描器.md",
+        "Sure 开源个人理财应用.md",
+        "TradingAgents 多智能体金融交易框架.md",
+        "Unsloth 本地大模型运行与训练平台.md",
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "icm-architect：用目录结构构建智能体工作区.md",
+        "meshoptimizer 网格优化库.md",
+        "七年自建趋势跟踪交易系统实战复盘.md",
+        "移动应用商店合规预提交检查.md",
+        "闲鱼 AI 智能监控系统.md"
+      ],
+      "subtopics": [
+        "AI",
+        "风险控制",
+        "量化交易"
+      ],
+      "note_count": 42
+    },
     "资产配置": {
       "notes": [
         "20万现金的阶梯式资产配置方案.md",
@@ -382,53 +434,6 @@
       ],
       "note_count": 40
     },
-    "开源项目": {
-      "notes": [
-        "Archify：AI Agent 驱动的交互式架构图与诊断.md",
-        "Awesome Go 生态精选索引.md",
-        "Awesome Remote Job 远程工作资源导航.md",
-        "Basalt：NVIDIA Blackwell 本地大模型推理引擎.md",
-        "Bitcoin Core 开发与测试体系.md",
-        "Chrome DevTools MCP 浏览器代理指南.md",
-        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
-        "Claude-BugHunter 开源安全技能包.md",
-        "Cloudflare 多阶段安全审计 Skill.md",
-        "Decepticon 自主红队智能体.md",
-        "ECC：AI 编程代理工程系统.md",
-        "Flectar Mail 轻量原生邮件客户端.md",
-        "ICM Architect 文件式智能体架构.md",
-        "Infisical 开源安全基础设施平台.md",
-        "Kronos：面向金融K线序列的首个开源基础模型.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "Magnitude 分层本地模型推理.md",
-        "OpenBot：自托管 AI 同事平台.md",
-        "OpenCLI：面向 AI 智能体的浏览器自动化命令层.md",
-        "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenUI：生成式 UI 标准与跨端框架.md",
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
-        "Qbot 开源量化交易闭环系统.md",
-        "Qbot 量化交易平台与均线类策略实现.md",
-        "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Strata 本地 AI 推理引擎.md",
-        "Sure 开源个人理财应用.md",
-        "TradingAgents 多智能体金融交易框架.md",
-        "Unsloth 本地模型训练与部署平台.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "oMLX Mac 本地大模型推理服务器.md",
-        "七年自建趋势跟踪交易系统实战复盘.md",
-        "移动应用商店合规预提交检查.md",
-        "闲鱼 AI 智能监控系统.md"
-      ],
-      "subtopics": [
-        "AI",
-        "风险控制",
-        "量化交易"
-      ],
-      "note_count": 37
-    },
     "风险控制": {
       "notes": [
         "20万现金的阶梯式资产配置方案.md",
@@ -441,6 +446,7 @@
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
+        "Decepticon 自主红队代理架构与评估.md",
         "ECC：AI 编程代理工程系统.md",
         "OpenBot：自托管 AI 同事平台.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
@@ -469,39 +475,37 @@
         "开源项目",
         "AI"
       ],
-      "note_count": 32
+      "note_count": 33
     },
     "AI": {
       "notes": [
+        "AI Engineering from Scratch 开源课程.md",
         "AI 供应链卡脖子环节投资框架.md",
         "AI供应链卡脖子环节挖掘框架.md",
-        "Archify：AI Agent 驱动的交互式架构图与诊断.md",
-        "Awesome Go 生态精选索引.md",
-        "Basalt：NVIDIA Blackwell 本地大模型推理引擎.md",
-        "Chrome DevTools MCP 浏览器代理指南.md",
+        "Basalt：Blackwell 本地大模型推理引擎.md",
+        "Chrome DevTools MCP 使用指南.md",
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
-        "Decepticon 自主红队智能体.md",
+        "Decepticon 自主红队代理架构与评估.md",
         "ECC：AI 编程代理工程系统.md",
-        "ICM Architect 文件式智能体架构.md",
-        "Infisical 开源安全基础设施平台.md",
+        "Elasticsearch 分布式搜索与向量数据库.md",
         "Kronos：面向金融K线序列的首个开源基础模型.md",
         "LLM 驱动的多市场股票分析工作台.md",
-        "Magnitude 分层本地模型推理.md",
+        "Magnitude 本地大模型推理引擎.md",
         "OpenBot：自托管 AI 同事平台.md",
-        "OpenCLI：面向 AI 智能体的浏览器自动化命令层.md",
+        "OpenCLI：面向 AI Agent 的浏览器自动化 CLI.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenUI：生成式 UI 标准与跨端框架.md",
+        "OpenUI 流式生成式界面框架.md",
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "Ruflo：面向 Claude Code 与 Codex 的智能体编排框架.md",
         "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
         "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
         "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Strata 本地 AI 推理引擎.md",
         "Sure 开源个人理财应用.md",
         "TradingAgents 多智能体金融交易框架.md",
-        "Unsloth 本地模型训练与部署平台.md",
-        "oMLX Mac 本地大模型推理服务器.md",
+        "Unsloth 本地大模型运行与训练平台.md",
+        "icm-architect：用目录结构构建智能体工作区.md",
         "移动应用商店合规预提交检查.md",
         "财报分析框架蒸馏为 AI Skill 的实践.md",
         "闲鱼 AI 智能监控系统.md"
@@ -511,7 +515,7 @@
         "风险控制",
         "投资"
       ],
-      "note_count": 32
+      "note_count": 30
     },
     "基金": {
       "notes": [
@@ -1056,8 +1060,8 @@
     },
     "管理": {
       "notes": [
-        "ICM Architect 文件式智能体架构.md",
-        "Infisical 开源安全基础设施平台.md",
+        "Rancher 开源容器管理平台概览.md",
+        "icm-architect：用目录结构构建智能体工作区.md",
         "七年自建趋势跟踪交易系统实战复盘.md",
         "大跌复盘三件事与组合沙箱工具.md",
         "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1142,10 +1146,26 @@
       ],
       "note_count": 6
     },
+    "大语言模型": {
+      "notes": [
+        "AI 时代个人量化交易可行路径与核心铁律.md",
+        "AI时代个人量化生存指南.md",
+        "Basalt：Blackwell 本地大模型推理引擎.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "OpenUI 流式生成式界面框架.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
+      ],
+      "subtopics": [
+        "量化交易",
+        "投资",
+        "开源项目"
+      ],
+      "note_count": 6
+    },
     "自动化": {
       "notes": [
-        "Chrome DevTools MCP 浏览器代理指南.md",
-        "OpenCLI：面向 AI 智能体的浏览器自动化命令层.md",
+        "Chrome DevTools MCP 使用指南.md",
+        "OpenCLI：面向 AI Agent 的浏览器自动化 CLI.md",
         "用 OpenClaw 搭建个人股票分析 Agent.md",
         "用OpenClaw搭建个人股票分析Agent.md",
         "移动应用商店合规预提交检查.md",
@@ -1154,7 +1174,23 @@
       "subtopics": [
         "开源项目",
         "AI",
-        "OpenClaw"
+        "Agent"
+      ],
+      "note_count": 6
+    },
+    "Agent": {
+      "notes": [
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "OpenCLI：面向 AI Agent 的浏览器自动化 CLI.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "用 OpenClaw 搭建个人股票分析 Agent.md",
+        "用OpenClaw搭建个人股票分析Agent.md"
+      ],
+      "subtopics": [
+        "量化交易",
+        "股票研究",
+        "开源项目"
       ],
       "note_count": 6
     },
@@ -1190,21 +1226,6 @@
       ],
       "note_count": 6
     },
-    "大语言模型": {
-      "notes": [
-        "AI 时代个人量化交易可行路径与核心铁律.md",
-        "AI时代个人量化生存指南.md",
-        "Basalt：NVIDIA Blackwell 本地大模型推理引擎.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
-      ],
-      "subtopics": [
-        "量化交易",
-        "投资",
-        "开源项目"
-      ],
-      "note_count": 5
-    },
     "量化因子": {
       "notes": [
         "CH4 因子模型 A股四因子实战拆解.md",
@@ -1217,21 +1238,6 @@
         "量化交易",
         "A股",
         "投资"
-      ],
-      "note_count": 5
-    },
-    "Agent": {
-      "notes": [
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "用 OpenClaw 搭建个人股票分析 Agent.md",
-        "用OpenClaw搭建个人股票分析Agent.md"
-      ],
-      "subtopics": [
-        "量化交易",
-        "股票研究",
-        "开源项目"
       ],
       "note_count": 5
     },
@@ -1445,11 +1451,24 @@
       ],
       "note_count": 3
     },
+    "数据": {
+      "notes": [
+        "AI 时代个人量化交易可行路径与核心铁律.md",
+        "AI时代个人量化生存指南.md",
+        "Prometheus 云原生监控与时序数据库.md"
+      ],
+      "subtopics": [
+        "量化交易",
+        "大语言模型",
+        "事件驱动策略"
+      ],
+      "note_count": 3
+    },
     "网络安全": {
       "notes": [
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
-        "Decepticon 自主红队智能体.md"
+        "Decepticon 自主红队代理架构与评估.md"
       ],
       "subtopics": [
         "AI",
@@ -1484,16 +1503,29 @@
       ],
       "note_count": 3
     },
-    "本地优先": {
+    "Kubernetes": {
       "notes": [
-        "Flectar Mail 轻量原生邮件客户端.md",
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
+        "Flux 2：基于 GitOps 的 Kubernetes 持续交付.md",
+        "Helm：Kubernetes 应用包管理器.md",
+        "Rancher 开源容器管理平台概览.md"
       ],
       "subtopics": [
         "开源项目",
-        "Rust",
-        "邮件客户端"
+        "GitOps",
+        "持续交付"
+      ],
+      "note_count": 3
+    },
+    "云原生": {
+      "notes": [
+        "Grafana Loki 日志聚合系统.md",
+        "Harbor 云原生容器制品仓库.md",
+        "Helm：Kubernetes 应用包管理器.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "日志聚合",
+        "可观测性"
       ],
       "note_count": 3
     },
@@ -1742,18 +1774,6 @@
       ],
       "note_count": 2
     },
-    "数据": {
-      "notes": [
-        "AI 时代个人量化交易可行路径与核心铁律.md",
-        "AI时代个人量化生存指南.md"
-      ],
-      "subtopics": [
-        "量化交易",
-        "大语言模型",
-        "事件驱动策略"
-      ],
-      "note_count": 2
-    },
     "事件驱动策略": {
       "notes": [
         "AI 时代个人量化交易可行路径与核心铁律.md",
@@ -1862,18 +1882,6 @@
       ],
       "note_count": 2
     },
-    "本地推理": {
-      "notes": [
-        "Basalt：NVIDIA Blackwell 本地大模型推理引擎.md",
-        "Magnitude 分层本地模型推理.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "大语言模型"
-      ],
-      "note_count": 2
-    },
     "区块链": {
       "notes": [
         "Bitcoin Core 开发与测试体系.md",
@@ -1898,27 +1906,39 @@
       ],
       "note_count": 2
     },
-    "红队测试": {
+    "MCP": {
       "notes": [
-        "Claude-BugHunter 开源安全技能包.md",
-        "Decepticon 自主红队智能体.md"
+        "Chrome DevTools MCP 使用指南.md",
+        "Ruflo：面向 Claude Code 与 Codex 的智能体编排框架.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "网络安全"
+        "AI",
+        "自动化"
       ],
       "note_count": 2
     },
     "上下文工程": {
       "notes": [
         "ECC：AI 编程代理工程系统.md",
-        "ICM Architect 文件式智能体架构.md"
+        "icm-architect：用目录结构构建智能体工作区.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
         "风险控制"
+      ],
+      "note_count": 2
+    },
+    "向量检索": {
+      "notes": [
+        "Elasticsearch 分布式搜索与向量数据库.md",
+        "Ruflo：面向 Claude Code 与 Codex 的智能体编排框架.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "Elasticsearch"
       ],
       "note_count": 2
     },
@@ -1934,15 +1954,15 @@
       ],
       "note_count": 2
     },
-    "Rust": {
+    "供应链安全": {
       "notes": [
-        "Flectar Mail 轻量原生邮件客户端.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
+        "Harbor 云原生容器制品仓库.md",
+        "SkillSpector：AI Agent 技能安全扫描器.md"
       ],
       "subtopics": [
         "开源项目",
-        "本地优先",
-        "邮件客户端"
+        "云原生",
+        "容器镜像仓库"
       ],
       "note_count": 2
     },
@@ -1982,27 +2002,15 @@
       ],
       "note_count": 2
     },
-    "模型部署": {
+    "本地优先": {
       "notes": [
-        "Magnitude 分层本地模型推理.md",
-        "Strata 本地 AI 推理引擎.md"
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "本地推理"
-      ],
-      "note_count": 2
-    },
-    "模型推理": {
-      "notes": [
-        "Unsloth 本地模型训练与部署平台.md",
-        "oMLX Mac 本地大模型推理服务器.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "本地大模型"
+        "风险控制"
       ],
       "note_count": 2
     },
@@ -2793,6 +2801,16 @@
       ],
       "note_count": 1
     },
+    "智能体工程": {
+      "notes": [
+        "AI Engineering from Scratch 开源课程.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目"
+      ],
+      "note_count": 1
+    },
     "卡脖子环节": {
       "notes": [
         "AI 供应链卡脖子环节投资框架.md"
@@ -2834,94 +2852,6 @@
         "AI",
         "投资",
         "卡脖子"
-      ],
-      "note_count": 1
-    },
-    "交互式图表": {
-      "notes": [
-        "Archify：AI Agent 驱动的交互式架构图与诊断.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "架构诊断"
-      ],
-      "note_count": 1
-    },
-    "架构诊断": {
-      "notes": [
-        "Archify：AI Agent 驱动的交互式架构图与诊断.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "交互式图表"
-      ],
-      "note_count": 1
-    },
-    "开发者工具": {
-      "notes": [
-        "Archify：AI Agent 驱动的交互式架构图与诊断.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "交互式图表"
-      ],
-      "note_count": 1
-    },
-    "Go生态": {
-      "notes": [
-        "Awesome Go 生态精选索引.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "技术选型"
-      ],
-      "note_count": 1
-    },
-    "技术选型": {
-      "notes": [
-        "Awesome Go 生态精选索引.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "Go生态"
-      ],
-      "note_count": 1
-    },
-    "远程工作": {
-      "notes": [
-        "Awesome Remote Job 远程工作资源导航.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "求职资源",
-        "数字游民"
-      ],
-      "note_count": 1
-    },
-    "求职资源": {
-      "notes": [
-        "Awesome Remote Job 远程工作资源导航.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "远程工作",
-        "数字游民"
-      ],
-      "note_count": 1
-    },
-    "数字游民": {
-      "notes": [
-        "Awesome Remote Job 远程工作资源导航.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "远程工作",
-        "求职资源"
       ],
       "note_count": 1
     },
@@ -3024,9 +2954,20 @@
       ],
       "note_count": 1
     },
-    "GPU推理": {
+    "本地推理": {
       "notes": [
-        "Basalt：NVIDIA Blackwell 本地大模型推理引擎.md"
+        "Basalt：Blackwell 本地大模型推理引擎.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "大语言模型"
+      ],
+      "note_count": 1
+    },
+    "模型部署": {
+      "notes": [
+        "Basalt：Blackwell 本地大模型推理引擎.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3079,20 +3020,9 @@
       ],
       "note_count": 1
     },
-    "MCP": {
+    "前端调试": {
       "notes": [
-        "Chrome DevTools MCP 浏览器代理指南.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "自动化"
-      ],
-      "note_count": 1
-    },
-    "性能分析": {
-      "notes": [
-        "Chrome DevTools MCP 浏览器代理指南.md"
+        "Chrome DevTools MCP 使用指南.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3102,6 +3032,17 @@
       "note_count": 1
     },
     "漏洞赏金": {
+      "notes": [
+        "Claude-BugHunter 开源安全技能包.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "风险控制"
+      ],
+      "note_count": 1
+    },
+    "红队测试": {
       "notes": [
         "Claude-BugHunter 开源安全技能包.md"
       ],
@@ -3134,14 +3075,47 @@
       ],
       "note_count": 1
     },
-    "渗透测试": {
+    "自主代理": {
       "notes": [
-        "Decepticon 自主红队智能体.md"
+        "Decepticon 自主红队代理架构与评估.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "网络安全"
+        "风险控制"
+      ],
+      "note_count": 1
+    },
+    "红队演练": {
+      "notes": [
+        "Decepticon 自主红队代理架构与评估.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "风险控制"
+      ],
+      "note_count": 1
+    },
+    "Elasticsearch": {
+      "notes": [
+        "Elasticsearch 分布式搜索与向量数据库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "向量检索"
+      ],
+      "note_count": 1
+    },
+    "全文搜索": {
+      "notes": [
+        "Elasticsearch 分布式搜索与向量数据库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "Elasticsearch"
       ],
       "note_count": 1
     },
@@ -3187,31 +3161,86 @@
       ],
       "note_count": 1
     },
-    "邮件客户端": {
+    "GitOps": {
       "notes": [
-        "Flectar Mail 轻量原生邮件客户端.md"
+        "Flux 2：基于 GitOps 的 Kubernetes 持续交付.md"
       ],
       "subtopics": [
         "开源项目",
-        "Rust",
-        "本地优先"
+        "Kubernetes",
+        "持续交付"
       ],
       "note_count": 1
     },
-    "隐私安全": {
+    "持续交付": {
       "notes": [
-        "Flectar Mail 轻量原生邮件客户端.md"
+        "Flux 2：基于 GitOps 的 Kubernetes 持续交付.md"
       ],
       "subtopics": [
         "开源项目",
-        "邮件客户端",
-        "Rust"
+        "GitOps",
+        "Kubernetes"
+      ],
+      "note_count": 1
+    },
+    "日志聚合": {
+      "notes": [
+        "Grafana Loki 日志聚合系统.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "可观测性",
+        "云原生"
+      ],
+      "note_count": 1
+    },
+    "可观测性": {
+      "notes": [
+        "Grafana Loki 日志聚合系统.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "日志聚合",
+        "云原生"
+      ],
+      "note_count": 1
+    },
+    "Grafana": {
+      "notes": [
+        "Grafana Loki 日志聚合系统.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "日志聚合",
+        "可观测性"
+      ],
+      "note_count": 1
+    },
+    "容器镜像仓库": {
+      "notes": [
+        "Harbor 云原生容器制品仓库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "云原生",
+        "供应链安全"
+      ],
+      "note_count": 1
+    },
+    "Helm": {
+      "notes": [
+        "Helm：Kubernetes 应用包管理器.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "Kubernetes",
+        "云原生"
       ],
       "note_count": 1
     },
     "智能体架构": {
       "notes": [
-        "ICM Architect 文件式智能体架构.md"
+        "icm-architect：用目录结构构建智能体工作区.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3297,36 +3326,102 @@
       ],
       "note_count": 1
     },
-    "MoE": {
-      "notes": [
-        "Magnitude 分层本地模型推理.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "本地推理"
-      ],
-      "note_count": 1
-    },
     "本地大模型": {
       "notes": [
-        "oMLX Mac 本地大模型推理服务器.md"
+        "Magnitude 本地大模型推理引擎.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
+        "AI",
         "模型推理"
       ],
       "note_count": 1
     },
-    "苹果芯片": {
+    "模型推理": {
       "notes": [
-        "oMLX Mac 本地大模型推理服务器.md"
+        "Magnitude 本地大模型推理引擎.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
+        "AI",
         "本地大模型"
+      ],
+      "note_count": 1
+    },
+    "异构计算": {
+      "notes": [
+        "Magnitude 本地大模型推理引擎.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "本地大模型"
+      ],
+      "note_count": 1
+    },
+    "网格优化": {
+      "notes": [
+        "meshoptimizer 网格优化库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "GPU渲染",
+        "C++"
+      ],
+      "note_count": 1
+    },
+    "GPU渲染": {
+      "notes": [
+        "meshoptimizer 网格优化库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "网格优化",
+        "C++"
+      ],
+      "note_count": 1
+    },
+    "C++": {
+      "notes": [
+        "meshoptimizer 网格优化库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "网格优化",
+        "GPU渲染"
+      ],
+      "note_count": 1
+    },
+    "Node.js": {
+      "notes": [
+        "Node.js 发布体系与治理机制.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "版本发布",
+        "开源治理"
+      ],
+      "note_count": 1
+    },
+    "版本发布": {
+      "notes": [
+        "Node.js 发布体系与治理机制.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "Node.js",
+        "开源治理"
+      ],
+      "note_count": 1
+    },
+    "开源治理": {
+      "notes": [
+        "Node.js 发布体系与治理机制.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "Node.js",
+        "版本发布"
       ],
       "note_count": 1
     },
@@ -3352,9 +3447,9 @@
       ],
       "note_count": 1
     },
-    "Chrome 扩展": {
+    "CLI工具": {
       "notes": [
-        "OpenCLI：面向 AI 智能体的浏览器自动化命令层.md"
+        "OpenCLI：面向 AI Agent 的浏览器自动化 CLI.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3387,33 +3482,22 @@
     },
     "生成式UI": {
       "notes": [
-        "OpenUI：生成式 UI 标准与跨端框架.md"
+        "OpenUI 流式生成式界面框架.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "流式渲染"
+        "开源项目",
+        "大语言模型"
       ],
       "note_count": 1
     },
-    "流式渲染": {
+    "组件库": {
       "notes": [
-        "OpenUI：生成式 UI 标准与跨端框架.md"
+        "OpenUI 流式生成式界面框架.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "生成式UI"
-      ],
-      "note_count": 1
-    },
-    "跨平台": {
-      "notes": [
-        "OpenUI：生成式 UI 标准与跨端框架.md"
-      ],
-      "subtopics": [
         "开源项目",
-        "AI",
         "生成式UI"
       ],
       "note_count": 1
@@ -3473,6 +3557,61 @@
       ],
       "note_count": 1
     },
+    "代码格式化": {
+      "notes": [
+        "Prettier 强制风格代码格式化工具.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "开发工具",
+        "JavaScript"
+      ],
+      "note_count": 1
+    },
+    "开发工具": {
+      "notes": [
+        "Prettier 强制风格代码格式化工具.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "代码格式化",
+        "JavaScript"
+      ],
+      "note_count": 1
+    },
+    "JavaScript": {
+      "notes": [
+        "Prettier 强制风格代码格式化工具.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "代码格式化",
+        "开发工具"
+      ],
+      "note_count": 1
+    },
+    "监控系统": {
+      "notes": [
+        "Prometheus 云原生监控与时序数据库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "数据",
+        "云原生监控"
+      ],
+      "note_count": 1
+    },
+    "云原生监控": {
+      "notes": [
+        "Prometheus 云原生监控与时序数据库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "监控系统",
+        "数据"
+      ],
+      "note_count": 1
+    },
     "GitHub": {
       "notes": [
         "Qbot 开源量化交易闭环系统.md"
@@ -3492,6 +3631,28 @@
         "量化交易",
         "backtrader",
         "MACD"
+      ],
+      "note_count": 1
+    },
+    "DevOps": {
+      "notes": [
+        "Rancher 开源容器管理平台概览.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "Kubernetes",
+        "管理"
+      ],
+      "note_count": 1
+    },
+    "智能体编排": {
+      "notes": [
+        "Ruflo：面向 Claude Code 与 Codex 的智能体编排框架.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "MCP"
       ],
       "note_count": 1
     },
@@ -3539,28 +3700,6 @@
       ],
       "note_count": 1
     },
-    "供应链安全": {
-      "notes": [
-        "SkillSpector：AI Agent 技能安全扫描器.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "风险控制"
-      ],
-      "note_count": 1
-    },
-    "推理引擎": {
-      "notes": [
-        "Strata 本地 AI 推理引擎.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "模型部署"
-      ],
-      "note_count": 1
-    },
     "自托管": {
       "notes": [
         "Sure 开源个人理财应用.md"
@@ -3583,25 +3722,36 @@
       ],
       "note_count": 1
     },
-    "大模型微调": {
+    "大模型": {
       "notes": [
-        "Unsloth 本地模型训练与部署平台.md"
+        "Unsloth 本地大模型运行与训练平台.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "本地部署"
+        "AI",
+        "模型训练"
+      ],
+      "note_count": 1
+    },
+    "模型训练": {
+      "notes": [
+        "Unsloth 本地大模型运行与训练平台.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "大模型"
       ],
       "note_count": 1
     },
     "本地部署": {
       "notes": [
-        "Unsloth 本地模型训练与部署平台.md"
+        "Unsloth 本地大模型运行与训练平台.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "大模型微调"
+        "AI",
+        "大模型"
       ],
       "note_count": 1
     },
@@ -3646,6 +3796,17 @@
         "V2EX",
         "Nodeseek",
         "Linux.do"
+      ],
+      "note_count": 1
+    },
+    "Rust": {
+      "notes": [
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "资产配置",
+        "个人理财"
       ],
       "note_count": 1
     },
@@ -5853,5 +6014,5 @@
       "note_count": 1
     }
   },
-  "last_rebuilt": "2026-12-07T23:41:08"
+  "last_rebuilt": "2026-12-08T23:43:41"
 }

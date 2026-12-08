@@ -3,7 +3,7 @@ title: OpenWorker：本地优先的桌面智能体与 Harness SDK
 source: raw_20261204_233137_c8107f57
 source_url: https://github.com/andrewyng/openworker
 created: '2026-12-04'
-updated: '2026-12-07'
+updated: '2026-12-08'
 tags:
 - 开源项目
 - AI
@@ -18,11 +18,11 @@ related:
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
+- Decepticon 自主红队代理架构与评估
 - ECC：AI 编程代理工程系统
 - OpenBot：自托管 AI 同事平台
 - SkillSpector：AI Agent 技能安全扫描器
 - 移动应用商店合规预提交检查
-- Wealthfolio：本地优先的个人财务追踪开源工具
 ---
 
 # OpenWorker：本地优先的桌面智能体与 Harness SDK
@@ -108,8 +108,8 @@ Desktop App 的本地服务器提供 25 个以上连接器，并统一访问文�
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
+- [[Decepticon 自主红队代理架构与评估]]
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[移动应用商店合规预提交检查]]
-- [[Wealthfolio：本地优先的个人财务追踪开源工具]]

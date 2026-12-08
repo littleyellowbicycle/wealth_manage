@@ -3,7 +3,7 @@ title: OpenBot：自托管 AI 同事平台
 source: raw_20261029_233117_d0a86411
 source_url: https://github.com/CopilotKit/OpenBot
 created: '2026-10-29'
-updated: '2026-12-07'
+updated: '2026-12-08'
 tags:
 - 开源项目
 - AI
@@ -20,9 +20,9 @@ related:
 - 闲鱼 AI 智能监控系统
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
+- Decepticon 自主红队代理架构与评估
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - 移动应用商店合规预提交检查
-- Archify：AI Agent 驱动的交互式架构图与诊断
 ---
 
 # OpenBot：自托管 AI 同事平台
@@ -113,6 +113,6 @@ related:
 - [[闲鱼 AI 智能监控系统]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
+- [[Decepticon 自主红队代理架构与评估]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[移动应用商店合规预提交检查]]
-- [[Archify：AI Agent 驱动的交互式架构图与诊断]]

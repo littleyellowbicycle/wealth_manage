@@ -3,7 +3,7 @@ title: TradingAgents 多智能体金融交易框架
 source: raw_20261025_233117_89ef9221
 source_url: https://github.com/TauricResearch/TradingAgents
 created: '2026-10-25'
-updated: '2026-12-07'
+updated: '2026-12-08'
 tags:
 - AI
 - 开源项目
@@ -15,14 +15,14 @@ note_type: content
 related:
 - Kronos：面向金融K线序列的首个开源基础模型
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- Decepticon 自主红队智能体
-- ICM Architect 文件式智能体架构
-- OpenCLI：面向 AI 智能体的浏览器自动化命令层
+- Ruflo：面向 Claude Code 与 Codex 的智能体编排框架
+- icm-architect：用目录结构构建智能体工作区
 - OpenShell 自主 AI 智能体安全运行时
-- OpenUI：生成式 UI 标准与跨端框架
+- OpenUI 流式生成式界面框架
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - 基于 bt 与 alphalens 的多因子回测框架实践
 - 纳指ETF策略选择方法论：数据驱动的回测决策框架
+- 闲鱼 AI 智能监控系统
 ---
 
 # TradingAgents 多智能体金融交易框架
@@ -126,11 +126,11 @@ Python 中可调用 `TradingAgentsGraph().propagate()` 获得状态与决策，�
 ## 相关笔记
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[Decepticon 自主红队智能体]]
-- [[ICM Architect 文件式智能体架构]]
-- [[OpenCLI：面向 AI 智能体的浏览器自动化命令层]]
+- [[Ruflo：面向 Claude Code 与 Codex 的智能体编排框架]]
+- [[icm-architect：用目录结构构建智能体工作区]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
-- [[OpenUI：生成式 UI 标准与跨端框架]]
+- [[OpenUI 流式生成式界面框架]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[基于 bt 与 alphalens 的多因子回测框架实践]]
 - [[纳指ETF策略选择方法论：数据驱动的回测决策框架]]
+- [[闲鱼 AI 智能监控系统]]
