@@ -3,7 +3,7 @@ title: Claude Trading Skills：个人投资者 AI 交易工作流
 source: raw_20261113_233155_da42709b
 source_url: https://github.com/tradermonty/claude-trading-skills
 created: '2026-11-13'
-updated: '2026-12-08'
+updated: '2026-12-09'
 tags:
 - 开源项目
 - AI
@@ -12,6 +12,7 @@ tags:
 status: processed
 note_type: content
 related:
+- AI 副业变现方法与资源地图
 - Claude-BugHunter 开源安全技能包
 - ECC：AI 编程代理工程系统
 - OpenBot：自托管 AI 同事平台
@@ -21,7 +22,6 @@ related:
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - Kronos：面向金融K线序列的首个开源基础模型
-- OpenWorker：本地优先的桌面智能体与 Harness SDK
 ---
 
 # Claude Trading Skills：个人投资者 AI 交易工作流
@@ -122,6 +122,7 @@ related:
 - 文档站：https://tradermonty.github.io/claude-trading-skills/
 
 ## 相关笔记
+- [[AI 副业变现方法与资源地图]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenBot：自托管 AI 同事平台]]
@@ -131,4 +132,3 @@ related:
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
-- [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]

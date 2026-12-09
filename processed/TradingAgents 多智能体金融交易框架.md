@@ -3,7 +3,7 @@ title: TradingAgents 多智能体金融交易框架
 source: raw_20261025_233117_89ef9221
 source_url: https://github.com/TauricResearch/TradingAgents
 created: '2026-10-25'
-updated: '2026-12-08'
+updated: '2026-12-09'
 tags:
 - AI
 - 开源项目
@@ -14,15 +14,15 @@ status: processed
 note_type: content
 related:
 - Kronos：面向金融K线序列的首个开源基础模型
+- Ruflo 多智能体编排与执行框架
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- Ruflo：面向 Claude Code 与 Codex 的智能体编排框架
-- icm-architect：用目录结构构建智能体工作区
 - OpenShell 自主 AI 智能体安全运行时
-- OpenUI 流式生成式界面框架
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - 基于 bt 与 alphalens 的多因子回测框架实践
 - 纳指ETF策略选择方法论：数据驱动的回测决策框架
 - 闲鱼 AI 智能监控系统
+- AI 副业变现方法与资源地图
+- Chrome DevTools MCP 浏览器代理能力
 ---
 
 # TradingAgents 多智能体金融交易框架
@@ -125,12 +125,12 @@ Python 中可调用 `TradingAgentsGraph().propagate()` 获得状态与决策，�
 
 ## 相关笔记
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
+- [[Ruflo 多智能体编排与执行框架]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[Ruflo：面向 Claude Code 与 Codex 的智能体编排框架]]
-- [[icm-architect：用目录结构构建智能体工作区]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
-- [[OpenUI 流式生成式界面框架]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[基于 bt 与 alphalens 的多因子回测框架实践]]
 - [[纳指ETF策略选择方法论：数据驱动的回测决策框架]]
 - [[闲鱼 AI 智能监控系统]]
+- [[AI 副业变现方法与资源地图]]
+- [[Chrome DevTools MCP 浏览器代理能力]]

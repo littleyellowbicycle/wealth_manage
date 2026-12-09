@@ -3,7 +3,7 @@ title: OpenBot：自托管 AI 同事平台
 source: raw_20261029_233117_d0a86411
 source_url: https://github.com/CopilotKit/OpenBot
 created: '2026-10-29'
-updated: '2026-12-08'
+updated: '2026-12-09'
 tags:
 - 开源项目
 - AI
@@ -13,6 +13,7 @@ tags:
 status: processed
 note_type: content
 related:
+- AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - ECC：AI 编程代理工程系统
 - OpenShell 自主 AI 智能体安全运行时
@@ -22,7 +23,6 @@ related:
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
-- 移动应用商店合规预提交检查
 ---
 
 # OpenBot：自托管 AI 同事平台
@@ -106,6 +106,7 @@ related:
 - 原始材料采集时：约 7,879 Stars，并曾位列当日仓库趋势第 3；该数据仅反映当时热度，不代表生产成熟度。
 
 ## 相关笔记
+- [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
@@ -115,4 +116,3 @@ related:
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
-- [[移动应用商店合规预提交检查]]
