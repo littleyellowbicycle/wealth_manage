@@ -3,7 +3,7 @@ title: AI 副业变现方法与资源地图
 source: raw_20261209_233138_911b2ec8
 source_url: https://github.com/XiaomingX/ai-money-maker-handbook
 created: '2026-12-09'
-updated: '2026-12-09'
+updated: '2026-12-10'
 tags:
 - AI
 - 开源项目

@@ -3,7 +3,7 @@ title: Cloudflare 多阶段安全审计 Skill
 source: raw_20261020_233106_054929c5
 source_url: https://github.com/cloudflare/security-audit-skill
 created: '2026-10-20'
-updated: '2026-12-09'
+updated: '2026-12-10'
 tags:
 - 开源项目
 - AI
@@ -23,7 +23,7 @@ related:
 - ECC：AI 编程代理工程系统
 - OpenBot：自托管 AI 同事平台
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
-- 移动应用商店合规预提交检查
+- World Monitor 开源全球态势感知平台
 ---
 
 # Cloudflare 多阶段安全审计 Skill
@@ -105,4 +105,4 @@ Cloudflare 的 security-audit-skill 将编码代理编排成一套六阶段、�
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
-- [[移动应用商店合规预提交检查]]
+- [[World Monitor 开源全球态势感知平台]]

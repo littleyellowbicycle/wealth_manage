@@ -3,7 +3,7 @@ title: OpenWorker：本地优先的桌面智能体与 Harness SDK
 source: raw_20261204_233137_c8107f57
 source_url: https://github.com/andrewyng/openworker
 created: '2026-12-04'
-updated: '2026-12-09'
+updated: '2026-12-10'
 tags:
 - 开源项目
 - AI
@@ -21,8 +21,8 @@ related:
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - ECC：AI 编程代理工程系统
-- LangBot：生产级多平台 AI 机器人平台
 - OpenBot：自托管 AI 同事平台
+- SkillSpector：AI Agent 技能安全扫描器
 ---
 
 # OpenWorker：本地优先的桌面智能体与 Harness SDK
@@ -111,5 +111,5 @@ Desktop App 的本地服务器提供 25 个以上连接器，并统一访问文�
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[ECC：AI 编程代理工程系统]]
-- [[LangBot：生产级多平台 AI 机器人平台]]
 - [[OpenBot：自托管 AI 同事平台]]
+- [[SkillSpector：AI Agent 技能安全扫描器]]

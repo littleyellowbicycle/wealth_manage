@@ -3,7 +3,7 @@ title: Claude-BugHunter 开源安全技能包
 source: raw_20261117_233107_6110015a
 source_url: https://github.com/elementalsouls/Claude-BugHunter
 created: '2026-11-17'
-updated: '2026-12-09'
+updated: '2026-12-10'
 tags:
 - AI
 - 开源项目
@@ -19,11 +19,11 @@ related:
 - SkillSpector：AI Agent 技能安全扫描器
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - OpenShell 自主 AI 智能体安全运行时
+- World Monitor 开源全球态势感知平台
 - AI 副业变现方法与资源地图
 - ECC：AI 编程代理工程系统
 - OpenBot：自托管 AI 同事平台
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
-- 移动应用商店合规预提交检查
 ---
 
 # Claude-BugHunter 开源安全技能包
@@ -114,8 +114,8 @@ Anthropic 的运行时网络安全策略可能拒绝部分漏洞利用或进攻�
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
+- [[World Monitor 开源全球态势感知平台]]
 - [[AI 副业变现方法与资源地图]]
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
-- [[移动应用商店合规预提交检查]]

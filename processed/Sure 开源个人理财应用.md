@@ -3,7 +3,7 @@ title: Sure 开源个人理财应用
 source: raw_20261110_233132_692bb41e
 source_url: https://github.com/we-promise/sure
 created: '2026-11-10'
-updated: '2026-12-09'
+updated: '2026-12-10'
 tags:
 - 开源项目
 - 个人理财
@@ -14,15 +14,15 @@ status: processed
 note_type: content
 related:
 - Kronos：面向金融K线序列的首个开源基础模型
+- World Monitor 开源全球态势感知平台
 - Wealthfolio：本地优先的个人财务追踪开源工具
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
-- Sellbird 开源 AI 外联工作流
+- MiniMax Code 开源编程智能体框架
 - 移动应用商店合规预提交检查
 - AI 副业变现方法与资源地图
-- Chrome DevTools MCP 浏览器代理能力
 - Cloudflare 多阶段安全审计 Skill
-- Context Mode 编程助手本地上下文管理
+- Context Mode 编程代理上下文管理
 ---
 
 # Sure 开源个人理财应用
@@ -107,12 +107,12 @@ Sure 已被明确描述为数据密集型应用，复杂请求可能出现性能
 
 ## 相关笔记
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
+- [[World Monitor 开源全球态势感知平台]]
 - [[Wealthfolio：本地优先的个人财务追踪开源工具]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[Sellbird 开源 AI 外联工作流]]
+- [[MiniMax Code 开源编程智能体框架]]
 - [[移动应用商店合规预提交检查]]
 - [[AI 副业变现方法与资源地图]]
-- [[Chrome DevTools MCP 浏览器代理能力]]
 - [[Cloudflare 多阶段安全审计 Skill]]
-- [[Context Mode 编程助手本地上下文管理]]
+- [[Context Mode 编程代理上下文管理]]
