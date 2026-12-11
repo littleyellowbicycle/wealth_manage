@@ -3,7 +3,7 @@ title: Decepticon 自主红队代理架构与评估
 source: raw_20261208_233124_0d8aff09
 source_url: https://github.com/BitterSecurity/Decepticon
 created: '2026-12-08'
-updated: '2026-12-10'
+updated: '2026-12-11'
 tags:
 - 开源项目
 - AI

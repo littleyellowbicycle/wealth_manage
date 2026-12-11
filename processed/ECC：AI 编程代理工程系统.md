@@ -3,7 +3,7 @@ title: ECC：AI 编程代理工程系统
 source: raw_20261117_233130_40b45467
 source_url: https://github.com/affaan-m/ECC
 created: '2026-11-17'
-updated: '2026-12-10'
+updated: '2026-12-11'
 tags:
 - 开源项目
 - AI
@@ -12,11 +12,11 @@ tags:
 status: processed
 note_type: content
 related:
+- Context Mode 编程代理上下文外部化方案
 - 闲鱼 AI 智能监控系统
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Decepticon 自主红队代理架构与评估
-- MiniMax Code 开源编程智能体框架
 - OpenBot：自托管 AI 同事平台
 - OpenShell 自主 AI 智能体安全运行时
 - SkillSpector：AI Agent 技能安全扫描器
@@ -109,11 +109,11 @@ npx ecc-universal@2.2.3 install --guided
 仓库采用 MIT 许可证，核心开源版本可持续免费使用；ECC Pro 则是面向私有仓库的托管 GitHub App。赞助者和 Pro 订阅用于支持项目维护，官方称其由单一维护者按周跨多个 Harness 交付。
 
 ## 相关笔记
+- [[Context Mode 编程代理上下文外部化方案]]
 - [[闲鱼 AI 智能监控系统]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Decepticon 自主红队代理架构与评估]]
-- [[MiniMax Code 开源编程智能体框架]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]

@@ -3,7 +3,7 @@ title: TradingAgents 多智能体金融交易框架
 source: raw_20261025_233117_89ef9221
 source_url: https://github.com/TauricResearch/TradingAgents
 created: '2026-10-25'
-updated: '2026-12-10'
+updated: '2026-12-11'
 tags:
 - AI
 - 开源项目
@@ -14,15 +14,15 @@ status: processed
 note_type: content
 related:
 - Kronos：面向金融K线序列的首个开源基础模型
+- PraisonAI：本地优先的开源 AI Agent 框架
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- MiniMax Code 开源编程智能体框架
-- Hermes Agent 自改进智能体架构与实践
-- Hindsight 智能体记忆系统
-- LangBot：生产级多平台 AI 智能体平台
+- MiniMax Code：开源智能体编程框架
+- Hindsight：可学习的智能体记忆系统
+- LangBot：多平台 AI 智能体平台
 - OpenShell 自主 AI 智能体安全运行时
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
+- Ponytail：AI Agent 最小实现与审查框架
 - 基于 bt 与 alphalens 的多因子回测框架实践
-- 纳指ETF策略选择方法论：数据驱动的回测决策框架
 ---
 
 # TradingAgents 多智能体金融交易框架
@@ -125,12 +125,12 @@ Python 中可调用 `TradingAgentsGraph().propagate()` 获得状态与决策，�
 
 ## 相关笔记
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
+- [[PraisonAI：本地优先的开源 AI Agent 框架]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[MiniMax Code 开源编程智能体框架]]
-- [[Hermes Agent 自改进智能体架构与实践]]
-- [[Hindsight 智能体记忆系统]]
-- [[LangBot：生产级多平台 AI 智能体平台]]
+- [[MiniMax Code：开源智能体编程框架]]
+- [[Hindsight：可学习的智能体记忆系统]]
+- [[LangBot：多平台 AI 智能体平台]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
+- [[Ponytail：AI Agent 最小实现与审查框架]]
 - [[基于 bt 与 alphalens 的多因子回测框架实践]]
-- [[纳指ETF策略选择方法论：数据驱动的回测决策框架]]

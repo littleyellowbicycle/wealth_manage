@@ -15,28 +15,28 @@
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
-    "Context Mode 编程代理上下文管理.md",
+    "Context Mode 编程代理上下文外部化方案.md",
     "Decepticon 自主红队代理架构与评估.md",
     "ECC：AI 编程代理工程系统.md",
-    "Elasticsearch：分布式搜索与向量检索引擎.md",
-    "Hermes Agent 自改进智能体架构与实践.md",
-    "Hindsight 智能体记忆系统.md",
+    "Hindsight：可学习的智能体记忆系统.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
-    "LangBot：生产级多平台 AI 智能体平台.md",
-    "Locally Uncensored 本地 AI 一体化工作台.md",
-    "Magnitude 本地大模型推理引擎.md",
-    "MiniMax Code 开源编程智能体框架.md",
+    "LangBot：多平台 AI 智能体平台.md",
+    "MiniMax Code：开源智能体编程框架.md",
     "OpenBot：自托管 AI 同事平台.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+    "Ponytail：AI Agent 最小实现与审查框架.md",
+    "PraisonAI：本地优先的开源 AI Agent 框架.md",
     "Salesforce Agent Skills 开发资源库.md",
     "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
     "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
+    "Weave Router 模型路由与部署.md",
     "World Monitor 开源全球态势感知平台.md",
+    "卡兹克 AI Skills 开源合集.md",
     "移动应用商店合规预提交检查.md",
     "财报分析框架蒸馏为 AI Skill 的实践.md",
     "闲鱼 AI 智能监控系统.md"
@@ -44,8 +44,12 @@
   "Agent": [
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+    "Ponytail：AI Agent 最小实现与审查框架.md",
+    "PraisonAI：本地优先的开源 AI Agent 框架.md",
     "Salesforce Agent Skills 开发资源库.md",
+    "Weave Router 模型路由与部署.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+    "卡兹克 AI Skills 开源合集.md",
     "用 OpenClaw 搭建个人股票分析 Agent.md",
     "用OpenClaw搭建个人股票分析Agent.md"
   ],
@@ -175,11 +179,11 @@
     "PB-ROE框架复现：GARP策略的量化实证.md",
     "PB-ROE框架复现：基于招商量化精选的GARP策略拆解.md"
   ],
-  "GPUI": [
-    "GPUI：Rust 高性能跨平台 UI 框架.md"
-  ],
   "GPU加速": [
-    "GPUI：Rust 高性能跨平台 UI 框架.md"
+    "GPUI：Rust 跨平台 GPU 加速 UI 框架.md"
+  ],
+  "GUI框架": [
+    "GPUI：Rust 跨平台 GPU 加速 UI 框架.md"
   ],
   "GitHub": [
     "Qbot 开源量化交易闭环系统.md"
@@ -206,7 +210,7 @@
     "Qbot 量化交易平台与均线类策略实现.md"
   ],
   "MCP": [
-    "Context Mode 编程代理上下文管理.md"
+    "Context Mode 编程代理上下文外部化方案.md"
   ],
   "MR Dang": [
     "知乎与支付宝开源投资博主汇总与抄作业哲学.md"
@@ -246,17 +250,23 @@
     "股票投资中的周期研究与自学路径.md"
   ],
   "Rust": [
-    "GPUI：Rust 高性能跨平台 UI 框架.md",
+    "GPUI：Rust 跨平台 GPU 加速 UI 框架.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md"
   ],
   "SaaS变现": [
     "AI 副业变现方法与资源地图.md"
   ],
-  "Salesforce开发": [
+  "Salesforce": [
     "Salesforce Agent Skills 开发资源库.md"
   ],
   "Serenity": [
     "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md"
+  ],
+  "Swift开发": [
+    "xtool 跨平台 iOS 构建部署工具.md"
+  ],
+  "Token效率": [
+    "MiniMax Code：开源智能体编程框架.md"
   ],
   "Transformer": [
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
@@ -272,9 +282,12 @@
     "Qbot 量化交易平台与均线类策略实现.md",
     "轻量级 Alpha 多因子回测框架实践与量化系统本质思考.md"
   ],
+  "iOS开发": [
+    "xtool 跨平台 iOS 构建部署工具.md"
+  ],
   "上下文工程": [
-    "ECC：AI 编程代理工程系统.md",
-    "MiniMax Code 开源编程智能体框架.md"
+    "Context Mode 编程代理上下文外部化方案.md",
+    "ECC：AI 编程代理工程系统.md"
   ],
   "下沉市场": [
     "环南京都市圈的极致性价比生活图景.md"
@@ -476,6 +489,9 @@
   "代操盘教训": [
     "散户投资的人性困境：追涨杀跌与代操盘教训.md"
   ],
+  "代码审查": [
+    "Ponytail：AI Agent 最小实现与审查框架.md"
+  ],
   "代码审计": [
     "Cloudflare 多阶段安全审计 Skill.md"
   ],
@@ -554,9 +570,6 @@
   "几何化分析": [
     "K线圆弧角度理论 金融市场的半圆数学.md"
   ],
-  "分布式搜索": [
-    "Elasticsearch：分布式搜索与向量检索引擎.md"
-  ],
   "分散持仓": [
     "沃尔特·施洛斯：普通人可复制的价值投资大师.md"
   ],
@@ -585,9 +598,6 @@
   ],
   "卡脖子环节": [
     "AI 供应链卡脖子环节投资框架.md"
-  ],
-  "即时通讯": [
-    "LangBot：生产级多平台 AI 智能体平台.md"
   ],
   "去杠杆": [
     "国家队去杠杆操盘手法与沪深300ETF成交量观察策略.md",
@@ -815,6 +825,7 @@
     "科技股B浪反弹前的仓位与盘面复盘.md"
   ],
   "多智能体": [
+    "PraisonAI：本地优先的开源 AI Agent 框架.md",
     "TradingAgents 多智能体金融交易框架.md"
   ],
   "大盘股": [
@@ -929,10 +940,7 @@
     "中国房价周期与资产折旧陷阱.md"
   ],
   "工作流编排": [
-    "LangBot：生产级多平台 AI 智能体平台.md"
-  ],
-  "工具调用": [
-    "Hermes Agent 自改进智能体架构与实践.md"
+    "LangBot：多平台 AI 智能体平台.md"
   ],
   "差异化经营": [
     "县城产业兴衰研究与差异化经营案例.md"
@@ -980,6 +988,9 @@
   "应用商店合规": [
     "移动应用商店合规预提交检查.md"
   ],
+  "开发者工具": [
+    "MiniMax Code：开源智能体编程框架.md"
+  ],
   "开源博主": [
     "知乎开源投资博主跟单指南.md"
   ],
@@ -989,23 +1000,22 @@
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
-    "Context Mode 编程代理上下文管理.md",
+    "Context Mode 编程代理上下文外部化方案.md",
     "Decepticon 自主红队代理架构与评估.md",
     "ECC：AI 编程代理工程系统.md",
-    "Elasticsearch：分布式搜索与向量检索引擎.md",
-    "GPUI：Rust 高性能跨平台 UI 框架.md",
-    "Hermes Agent 自改进智能体架构与实践.md",
-    "Hindsight 智能体记忆系统.md",
+    "GPUI：Rust 跨平台 GPU 加速 UI 框架.md",
+    "Hindsight：可学习的智能体记忆系统.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-    "LangBot：生产级多平台 AI 智能体平台.md",
-    "Locally Uncensored 本地 AI 一体化工作台.md",
-    "Magnitude 本地大模型推理引擎.md",
-    "MiniMax Code 开源编程智能体框架.md",
+    "LangBot：多平台 AI 智能体平台.md",
+    "MiniMax Code：开源智能体编程框架.md",
     "OpenBot：自托管 AI 同事平台.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+    "Path of Building 2 社区版功能概览.md",
+    "Ponytail：AI Agent 最小实现与审查框架.md",
+    "PraisonAI：本地优先的开源 AI Agent 框架.md",
     "Qbot 开源量化交易平台与经典技术指标策略实现.md",
     "Qbot 开源量化交易闭环系统.md",
     "Qbot 量化交易平台与均线类策略实现.md",
@@ -1014,9 +1024,12 @@
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md",
+    "Weave Router 模型路由与部署.md",
     "World Monitor 开源全球态势感知平台.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+    "xtool 跨平台 iOS 构建部署工具.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
+    "卡兹克 AI Skills 开源合集.md",
     "移动应用商店合规预提交检查.md",
     "闲鱼 AI 智能监控系统.md"
   ],
@@ -1289,9 +1302,6 @@
   "护城河": [
     "个股基本面分析三步框架.md"
   ],
-  "持久化记忆": [
-    "Hermes Agent 自改进智能体架构与实践.md"
-  ],
   "持续学习": [
     "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md"
   ],
@@ -1337,8 +1347,7 @@
   ],
   "数据": [
     "AI 时代个人量化交易可行路径与核心铁律.md",
-    "AI时代个人量化生存指南.md",
-    "Elasticsearch：分布式搜索与向量检索引擎.md"
+    "AI时代个人量化生存指南.md"
   ],
   "新加坡": [
     "新加坡学生签作为海外金融账户入口.md"
@@ -1372,15 +1381,21 @@
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
   ],
   "智能体平台": [
-    "Hermes Agent 自改进智能体架构与实践.md",
-    "LangBot：生产级多平台 AI 智能体平台.md",
     "OpenBot：自托管 AI 同事平台.md"
   ],
+  "智能体开发": [
+    "Salesforce Agent Skills 开发资源库.md"
+  ],
   "智能体框架": [
-    "OpenWorker：本地优先的桌面智能体与 Harness SDK.md"
+    "LangBot：多平台 AI 智能体平台.md",
+    "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+    "卡兹克 AI Skills 开源合集.md"
+  ],
+  "智能体编程": [
+    "MiniMax Code：开源智能体编程框架.md"
   ],
   "智能体记忆": [
-    "Hindsight 智能体记忆系统.md"
+    "Hindsight：可学习的智能体记忆系统.md"
   ],
   "智能网格": [
     "ETF 网格交易实战：标的选择、不对称网格与费率优势.md"
@@ -1396,7 +1411,7 @@
     "Wealthfolio：本地优先的个人财务追踪开源工具.md"
   ],
   "本地部署": [
-    "Magnitude 本地大模型推理引擎.md"
+    "PraisonAI：本地优先的开源 AI Agent 框架.md"
   ],
   "本金安全": [
     "20万现金的阶梯式资产配置方案.md"
@@ -1419,6 +1434,9 @@
     "A股本轮牛市的内外部结构与板块轮动节奏.md",
     "股票投资中的周期研究与自学路径.md"
   ],
+  "构筑规划": [
+    "Path of Building 2 社区版功能概览.md"
+  ],
   "标普500": [
     "ETF懒人组合实战 中美港三地红利配置.md",
     "懒人ETF组合：中港美红利三足鼎立配置法.md",
@@ -1430,12 +1448,6 @@
   ],
   "案例分析": [
     "县城产业兴衰研究与差异化经营案例.md"
-  ],
-  "桌面应用": [
-    "Locally Uncensored 本地 AI 一体化工作台.md"
-  ],
-  "检索增强生成": [
-    "Elasticsearch：分布式搜索与向量检索引擎.md"
   ],
   "棉花": [
     "津巴布韦锂矿禁令与世界杯题材 2026 年春季投资机会梳理.md"
@@ -1451,8 +1463,8 @@
     "连跌反弹概率策略与1124建仓法.md",
     "连跌反弹统计策略与1124建仓法.md"
   ],
-  "模型推理": [
-    "Magnitude 本地大模型推理引擎.md"
+  "模型路由": [
+    "Weave Router 模型路由与部署.md"
   ],
   "止损": [
     "BOLL短线两种高胜率策略与仓位管理.md",
@@ -1512,6 +1524,9 @@
   "流动性": [
     "主力猎取的是流动性而非散户本身.md"
   ],
+  "流放之路2": [
+    "Path of Building 2 社区版功能概览.md"
+  ],
   "海外券商": [
     "新加坡野鸡大学套利：低成本获取海外金融账户的灰色路径.md"
   ],
@@ -1535,12 +1550,15 @@
     "游资庄家的真实赚钱逻辑.md"
   ],
   "混合检索": [
-    "Hindsight 智能体记忆系统.md"
+    "Hindsight：可学习的智能体记忆系统.md"
   ],
   "港股": [
     "ETF懒人组合实战 中美港三地红利配置.md",
     "懒人ETF组合：中港美红利三足鼎立配置法.md",
     "高股息ETF精选清单：按分红频率分层配置.md"
+  ],
+  "游戏工具": [
+    "Path of Building 2 社区版功能概览.md"
   ],
   "游资庄家": [
     "游资庄家的真实赚钱逻辑.md",
@@ -1650,6 +1668,9 @@
     "付费股票投教内容价值评估：以某B站价投UP主为例.md",
     "股票付费内容的定价与价值审视.md"
   ],
+  "知识库": [
+    "LangBot：多平台 AI 智能体平台.md"
+  ],
   "知识归档": [
     "寒武纪的鳄鱼知乎内容归档.md"
   ],
@@ -1719,7 +1740,6 @@
     "国产科技主升浪在即，锂电五月迎加速段.md"
   ],
   "管理": [
-    "Context Mode 编程代理上下文管理.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "大跌复盘三件事与组合沙箱工具.md",
     "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1755,12 +1775,6 @@
   ],
   "经验分享": [
     "知乎高资金量交易者推荐三人.md"
-  ],
-  "编程助手": [
-    "Context Mode 编程代理上下文管理.md"
-  ],
-  "编程智能体": [
-    "MiniMax Code 开源编程智能体框架.md"
   ],
   "网络安全": [
     "Claude-BugHunter 开源安全技能包.md",
@@ -2055,8 +2069,14 @@
   "趣味科普": [
     "股票市场术语民间图解.md"
   ],
+  "跨平台开发": [
+    "xtool 跨平台 iOS 构建部署工具.md"
+  ],
   "身份规划": [
     "新加坡学生签作为海外金融账户入口.md"
+  ],
+  "软件工程": [
+    "Ponytail：AI Agent 最小实现与审查框架.md"
   ],
   "软件测试": [
     "Bitcoin Core 开发与测试体系.md"
@@ -2192,9 +2212,6 @@
   "长期主义": [
     "大包厢：用三个月工资做长期严肃观察的训练法.md",
     "开窍与交易认知跃迁 从归因错误到95322规律.md"
-  ],
-  "长期记忆": [
-    "Hindsight 智能体记忆系统.md"
   ],
   "长江电力": [
     "高红利白马股均线买卖策略.md"

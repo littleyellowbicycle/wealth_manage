@@ -3,7 +3,7 @@ title: World Monitor 开源全球态势感知平台
 source: raw_20261210_233141_20cc6490
 source_url: https://github.com/koala73/worldmonitor
 created: '2026-12-10'
-updated: '2026-12-10'
+updated: '2026-12-11'
 tags:
 - 开源项目
 - AI
