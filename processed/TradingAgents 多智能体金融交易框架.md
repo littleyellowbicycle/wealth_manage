@@ -3,7 +3,7 @@ title: TradingAgents 多智能体金融交易框架
 source: raw_20261025_233117_89ef9221
 source_url: https://github.com/TauricResearch/TradingAgents
 created: '2026-10-25'
-updated: '2026-12-12'
+updated: '2026-12-13'
 tags:
 - AI
 - 开源项目
@@ -14,15 +14,15 @@ status: processed
 note_type: content
 related:
 - Kronos：面向金融K线序列的首个开源基础模型
-- ARTEX 自主渗透测试架构与实践
+- PraisonAI：离线优先的开源智能体框架
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- Hermes Agent：自托管持续学习型 AI 代理
-- LangBot 多平台 AI Agent 编排平台
-- Context Mode：编程智能体的本地上下文管理
 - OpenShell 自主 AI 智能体安全运行时
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - 基于 bt 与 alphalens 的多因子回测框架实践
 - 纳指ETF策略选择方法论：数据驱动的回测决策框架
+- 闲鱼 AI 智能监控系统
+- AI 副业变现方法与资源地图
+- Blackbird：跨平台账号检索与 AI 画像工具
 ---
 
 # TradingAgents 多智能体金融交易框架
@@ -125,12 +125,12 @@ Python 中可调用 `TradingAgentsGraph().propagate()` 获得状态与决策，�
 
 ## 相关笔记
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
-- [[ARTEX 自主渗透测试架构与实践]]
+- [[PraisonAI：离线优先的开源智能体框架]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[Hermes Agent：自托管持续学习型 AI 代理]]
-- [[LangBot 多平台 AI Agent 编排平台]]
-- [[Context Mode：编程智能体的本地上下文管理]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[基于 bt 与 alphalens 的多因子回测框架实践]]
 - [[纳指ETF策略选择方法论：数据驱动的回测决策框架]]
+- [[闲鱼 AI 智能监控系统]]
+- [[AI 副业变现方法与资源地图]]
+- [[Blackbird：跨平台账号检索与 AI 画像工具]]
