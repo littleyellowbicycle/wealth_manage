@@ -3,7 +3,7 @@ title: Decepticon 自主红队代理架构与评估
 source: raw_20261208_233124_0d8aff09
 source_url: https://github.com/BitterSecurity/Decepticon
 created: '2026-12-08'
-updated: '2026-12-13'
+updated: '2026-12-14'
 tags:
 - 开源项目
 - AI
@@ -16,7 +16,6 @@ note_type: content
 related:
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
-- Shannon 自主 AI 渗透测试代理
 - ECC：AI 编程代理工程系统
 - OpenShell 自主 AI 智能体安全运行时
 - AI 副业变现方法与资源地图
@@ -24,6 +23,7 @@ related:
 - OpenBot：自托管 AI 同事平台
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - SkillSpector：AI Agent 技能安全扫描器
+- World Monitor 开源全球态势感知平台
 ---
 
 # Decepticon 自主红队代理架构与评估
@@ -131,7 +131,6 @@ Decepticon 适合经授权的内部红队演练、完整攻击链验证、紫队
 ## 相关笔记
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
-- [[Shannon 自主 AI 渗透测试代理]]
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[AI 副业变现方法与资源地图]]
@@ -139,3 +138,4 @@ Decepticon 适合经授权的内部红队演练、完整攻击链验证、紫队
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
+- [[World Monitor 开源全球态势感知平台]]
