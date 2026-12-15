@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-14'
+updated: '2026-12-15'
 tags:
 - AI
 - 股票研究
@@ -13,7 +13,6 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- Codex 技能目录迁移与安装
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
@@ -21,7 +20,8 @@ related:
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
-- Context Mode 本地化压缩编程智能体上下文
+- Context Mode：编码智能体的本地上下文外置插件
+- Decepticon 自主红队代理架构与评估
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,7 +160,6 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[Codex 技能目录迁移与安装]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
@@ -168,4 +167,5 @@ python main.py --serve-only
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
-- [[Context Mode 本地化压缩编程智能体上下文]]
+- [[Context Mode：编码智能体的本地上下文外置插件]]
+- [[Decepticon 自主红队代理架构与评估]]

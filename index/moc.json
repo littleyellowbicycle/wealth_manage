@@ -382,54 +382,6 @@
       ],
       "note_count": 40
     },
-    "开源项目": {
-      "notes": [
-        "AI 副业变现方法与资源地图.md",
-        "Bitcoin Core 开发与测试体系.md",
-        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
-        "Claude-BugHunter 开源安全技能包.md",
-        "Cloudflare 多阶段安全审计 Skill.md",
-        "Codex 技能目录迁移与安装.md",
-        "Context Mode 本地化压缩编程智能体上下文.md",
-        "Decepticon 自主红队代理架构与评估.md",
-        "ECC：AI 编程代理工程系统.md",
-        "Free Claude Code 多模型网关.md",
-        "HentaiPark 跨平台成人内容聚合客户端.md",
-        "Hermes Agent 自我改进型 AI 智能体.md",
-        "Horizon：用 Rust 重写的 Minecraft 客户端.md",
-        "HyperFrames 开源 AI 视频编辑与渲染框架.md",
-        "Kronos：面向金融K线序列的首个开源基础模型.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "LibreDesk 开源自托管客服系统.md",
-        "OpenAI Cookbook API 示例指南.md",
-        "OpenBot：自托管 AI 同事平台.md",
-        "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
-        "Qbot 开源量化交易闭环系统.md",
-        "Qbot 量化交易平台与均线类策略实现.md",
-        "Shannon 开源 AI 渗透测试代理.md",
-        "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Sure 开源个人理财应用.md",
-        "TradingAgents 多智能体金融交易框架.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
-        "World Monitor 开源全球态势感知平台.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "llmfit 本地大模型硬件适配评估工具.md",
-        "qBittorrent 开源 BitTorrent 客户端.md",
-        "scrcpy Android 屏幕镜像与设备控制.md",
-        "七年自建趋势跟踪交易系统实战复盘.md",
-        "移动应用商店合规预提交检查.md",
-        "闲鱼 AI 智能监控系统.md"
-      ],
-      "subtopics": [
-        "AI",
-        "风险控制",
-        "量化交易"
-      ],
-      "note_count": 38
-    },
     "风险控制": {
       "notes": [
         "20万现金的阶梯式资产配置方案.md",
@@ -475,6 +427,50 @@
       ],
       "note_count": 35
     },
+    "开源项目": {
+      "notes": [
+        "AI 副业变现方法与资源地图.md",
+        "Bitcoin Core 开发与测试体系.md",
+        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
+        "Claude-BugHunter 开源安全技能包.md",
+        "Cloudflare 多阶段安全审计 Skill.md",
+        "Context Mode：编码智能体的本地上下文外置插件.md",
+        "Decepticon 自主红队代理架构与评估.md",
+        "ECC：AI 编程代理工程系统.md",
+        "HentaiPark 跨平台成人内容聚合客户端.md",
+        "Hermes Agent 自学习智能体.md",
+        "Horizon：用 Rust 重写的 Minecraft 客户端.md",
+        "HyperFrames：面向智能体的开源视频编辑器.md",
+        "Kronos：面向金融K线序列的首个开源基础模型.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "OpenAI Codex 插件示例仓库.md",
+        "OpenBot：自托管 AI 同事平台.md",
+        "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
+        "Qbot 开源量化交易闭环系统.md",
+        "Qbot 量化交易平台与均线类策略实现.md",
+        "Rusty Teams：原生跨平台 Microsoft Teams 客户端.md",
+        "SkillSpector：AI Agent 技能安全扫描器.md",
+        "Superpowers 编程代理技能框架与开发方法论.md",
+        "Sure 开源个人理财应用.md",
+        "TradingAgents 多智能体金融交易框架.md",
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
+        "World Monitor 开源全球态势感知平台.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "mattpocock skills 工程实践方法集.md",
+        "七年自建趋势跟踪交易系统实战复盘.md",
+        "移动应用商店合规预提交检查.md",
+        "闲鱼 AI 智能监控系统.md"
+      ],
+      "subtopics": [
+        "AI",
+        "风险控制",
+        "量化交易"
+      ],
+      "note_count": 34
+    },
     "AI": {
       "notes": [
         "AI 供应链卡脖子环节投资框架.md",
@@ -483,29 +479,27 @@
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
-        "Codex 技能目录迁移与安装.md",
-        "Context Mode 本地化压缩编程智能体上下文.md",
+        "Context Mode：编码智能体的本地上下文外置插件.md",
         "Decepticon 自主红队代理架构与评估.md",
         "ECC：AI 编程代理工程系统.md",
-        "Free Claude Code 多模型网关.md",
         "HentaiPark 跨平台成人内容聚合客户端.md",
-        "Hermes Agent 自我改进型 AI 智能体.md",
-        "HyperFrames 开源 AI 视频编辑与渲染框架.md",
+        "Hermes Agent 自学习智能体.md",
+        "HyperFrames：面向智能体的开源视频编辑器.md",
         "Kronos：面向金融K线序列的首个开源基础模型.md",
         "LLM 驱动的多市场股票分析工作台.md",
-        "LibreDesk 开源自托管客服系统.md",
-        "OpenAI Cookbook API 示例指南.md",
+        "OpenAI Codex 插件示例仓库.md",
         "OpenBot：自托管 AI 同事平台.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "Rusty Teams：原生跨平台 Microsoft Teams 客户端.md",
         "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
         "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
-        "Shannon 开源 AI 渗透测试代理.md",
         "SkillSpector：AI Agent 技能安全扫描器.md",
+        "Superpowers 编程代理技能框架与开发方法论.md",
         "Sure 开源个人理财应用.md",
         "TradingAgents 多智能体金融交易框架.md",
         "World Monitor 开源全球态势感知平台.md",
-        "llmfit 本地大模型硬件适配评估工具.md",
+        "mattpocock skills 工程实践方法集.md",
         "移动应用商店合规预提交检查.md",
         "财报分析框架蒸馏为 AI Skill 的实践.md",
         "闲鱼 AI 智能监控系统.md"
@@ -515,7 +509,7 @@
         "风险控制",
         "投资"
       ],
-      "note_count": 32
+      "note_count": 30
     },
     "基金": {
       "notes": [
@@ -1145,22 +1139,6 @@
       ],
       "note_count": 6
     },
-    "Agent": {
-      "notes": [
-        "Codex 技能目录迁移与安装.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "用 OpenClaw 搭建个人股票分析 Agent.md",
-        "用OpenClaw搭建个人股票分析Agent.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "量化交易",
-        "股票研究"
-      ],
-      "note_count": 6
-    },
     "周期理论": {
       "notes": [
         "K线圆弧角度分析的核心观点.md",
@@ -1205,6 +1183,21 @@
         "量化交易",
         "A股",
         "投资"
+      ],
+      "note_count": 5
+    },
+    "Agent": {
+      "notes": [
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "用 OpenClaw 搭建个人股票分析 Agent.md",
+        "用OpenClaw搭建个人股票分析Agent.md"
+      ],
+      "subtopics": [
+        "量化交易",
+        "股票研究",
+        "开源项目"
       ],
       "note_count": 5
     },
@@ -1473,6 +1466,19 @@
       ],
       "note_count": 3
     },
+    "MCP": {
+      "notes": [
+        "Context Mode：编码智能体的本地上下文外置插件.md",
+        "OpenAI Codex 插件示例仓库.md",
+        "Rusty Teams：原生跨平台 Microsoft Teams 客户端.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "上下文工程"
+      ],
+      "note_count": 3
+    },
     "港股": {
       "notes": [
         "ETF懒人组合实战 中美港三地红利配置.md",
@@ -1496,6 +1502,32 @@
         "ETF",
         "定投",
         "投资"
+      ],
+      "note_count": 3
+    },
+    "Rust": {
+      "notes": [
+        "Horizon：用 Rust 重写的 Minecraft 客户端.md",
+        "Rusty Teams：原生跨平台 Microsoft Teams 客户端.md",
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "Minecraft",
+        "游戏开发"
+      ],
+      "note_count": 3
+    },
+    "智能体框架": {
+      "notes": [
+        "HyperFrames：面向智能体的开源视频编辑器.md",
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "mattpocock skills 工程实践方法集.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "视频编辑"
       ],
       "note_count": 3
     },
@@ -1561,6 +1593,19 @@
         "量化交易",
         "Qbot",
         "backtrader"
+      ],
+      "note_count": 3
+    },
+    "方法论": {
+      "notes": [
+        "Superpowers 编程代理技能框架与开发方法论.md",
+        "知乎三位投资领域高影响力答主风格速览.md",
+        "知乎三位高价值投资内容创作者推荐.md"
+      ],
+      "subtopics": [
+        "知乎",
+        "投资",
+        "散户"
       ],
       "note_count": 3
     },
@@ -1877,12 +1922,12 @@
     },
     "上下文工程": {
       "notes": [
-        "Context Mode 本地化压缩编程智能体上下文.md",
+        "Context Mode：编码智能体的本地上下文外置插件.md",
         "ECC：AI 编程代理工程系统.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
+        "AI",
         "开发者工具"
       ],
       "note_count": 2
@@ -1896,54 +1941,6 @@
         "交易",
         "ETF",
         "不对称网格"
-      ],
-      "note_count": 2
-    },
-    "模型路由": {
-      "notes": [
-        "Free Claude Code 多模型网关.md",
-        "Hermes Agent 自我改进型 AI 智能体.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "API网关"
-      ],
-      "note_count": 2
-    },
-    "多智能体": {
-      "notes": [
-        "Hermes Agent 自我改进型 AI 智能体.md",
-        "TradingAgents 多智能体金融交易框架.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "持续学习"
-      ],
-      "note_count": 2
-    },
-    "持续学习": {
-      "notes": [
-        "Hermes Agent 自我改进型 AI 智能体.md",
-        "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "多智能体"
-      ],
-      "note_count": 2
-    },
-    "Rust": {
-      "notes": [
-        "Horizon：用 Rust 重写的 Minecraft 客户端.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "Minecraft",
-        "游戏客户端"
       ],
       "note_count": 2
     },
@@ -1980,18 +1977,6 @@
         "技术分析",
         "K线理论",
         "金融"
-      ],
-      "note_count": 2
-    },
-    "自托管": {
-      "notes": [
-        "LibreDesk 开源自托管客服系统.md",
-        "Sure 开源个人理财应用.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "客服系统"
       ],
       "note_count": 2
     },
@@ -2448,18 +2433,6 @@
         "量化交易",
         "Agent",
         "股票研究"
-      ],
-      "note_count": 2
-    },
-    "方法论": {
-      "notes": [
-        "知乎三位投资领域高影响力答主风格速览.md",
-        "知乎三位高价值投资内容创作者推荐.md"
-      ],
-      "subtopics": [
-        "知乎",
-        "投资",
-        "散户"
       ],
       "note_count": 2
     },
@@ -3047,47 +3020,14 @@
       ],
       "note_count": 1
     },
-    "Codex": {
-      "notes": [
-        "Codex 技能目录迁移与安装.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "Agent"
-      ],
-      "note_count": 1
-    },
-    "插件开发": {
-      "notes": [
-        "Codex 技能目录迁移与安装.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "Codex"
-      ],
-      "note_count": 1
-    },
     "开发者工具": {
       "notes": [
-        "Context Mode 本地化压缩编程智能体上下文.md"
+        "Context Mode：编码智能体的本地上下文外置插件.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
+        "AI",
         "上下文工程"
-      ],
-      "note_count": 1
-    },
-    "MCP": {
-      "notes": [
-        "Context Mode 本地化压缩编程智能体上下文.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "开发者工具"
       ],
       "note_count": 1
     },
@@ -3155,18 +3095,7 @@
       ],
       "note_count": 1
     },
-    "API网关": {
-      "notes": [
-        "Free Claude Code 多模型网关.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "模型路由"
-      ],
-      "note_count": 1
-    },
-    "跨平台应用": {
+    "成人内容": {
       "notes": [
         "HentaiPark 跨平台成人内容聚合客户端.md"
       ],
@@ -3184,7 +3113,7 @@
       "subtopics": [
         "开源项目",
         "AI",
-        "跨平台应用"
+        "成人内容"
       ],
       "note_count": 1
     },
@@ -3195,7 +3124,29 @@
       "subtopics": [
         "开源项目",
         "AI",
-        "跨平台应用"
+        "成人内容"
+      ],
+      "note_count": 1
+    },
+    "自学习智能体": {
+      "notes": [
+        "Hermes Agent 自学习智能体.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "工具调用"
+      ],
+      "note_count": 1
+    },
+    "工具调用": {
+      "notes": [
+        "Hermes Agent 自学习智能体.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "自学习智能体"
       ],
       "note_count": 1
     },
@@ -3206,35 +3157,35 @@
       "subtopics": [
         "开源项目",
         "Rust",
-        "游戏客户端"
+        "游戏开发"
       ],
       "note_count": 1
     },
-    "游戏客户端": {
+    "游戏开发": {
       "notes": [
         "Horizon：用 Rust 重写的 Minecraft 客户端.md"
       ],
       "subtopics": [
         "开源项目",
-        "Rust",
-        "Minecraft"
+        "Minecraft",
+        "Rust"
       ],
       "note_count": 1
     },
     "视频编辑": {
       "notes": [
-        "HyperFrames 开源 AI 视频编辑与渲染框架.md"
+        "HyperFrames：面向智能体的开源视频编辑器.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "确定性渲染"
+        "智能体框架"
       ],
       "note_count": 1
     },
-    "确定性渲染": {
+    "HTML渲染": {
       "notes": [
-        "HyperFrames 开源 AI 视频编辑与渲染框架.md"
+        "HyperFrames：面向智能体的开源视频编辑器.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3287,61 +3238,6 @@
       ],
       "note_count": 1
     },
-    "客服系统": {
-      "notes": [
-        "LibreDesk 开源自托管客服系统.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "自托管"
-      ],
-      "note_count": 1
-    },
-    "多渠道客服": {
-      "notes": [
-        "LibreDesk 开源自托管客服系统.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "客服系统"
-      ],
-      "note_count": 1
-    },
-    "大模型": {
-      "notes": [
-        "llmfit 本地大模型硬件适配评估工具.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "量化推理"
-      ],
-      "note_count": 1
-    },
-    "量化推理": {
-      "notes": [
-        "llmfit 本地大模型硬件适配评估工具.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "大模型"
-      ],
-      "note_count": 1
-    },
-    "工具推荐": {
-      "notes": [
-        "llmfit 本地大模型硬件适配评估工具.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "大模型"
-      ],
-      "note_count": 1
-    },
     "抓妖模式": {
       "notes": [
         "MACD与布林线实战：短线中线技术形态选股框架.md"
@@ -3375,13 +3271,36 @@
       ],
       "note_count": 1
     },
-    "Jupyter Notebook": {
+    "软件工程": {
       "notes": [
-        "OpenAI Cookbook API 示例指南.md"
+        "mattpocock skills 工程实践方法集.md"
       ],
       "subtopics": [
         "AI",
-        "开源项目"
+        "开源项目",
+        "智能体框架"
+      ],
+      "note_count": 1
+    },
+    "Codex": {
+      "notes": [
+        "OpenAI Codex 插件示例仓库.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "插件生态"
+      ],
+      "note_count": 1
+    },
+    "插件生态": {
+      "notes": [
+        "OpenAI Codex 插件示例仓库.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "Codex"
       ],
       "note_count": 1
     },
@@ -3421,17 +3340,6 @@
     "形式化验证": {
       "notes": [
         "OpenShell 自主 AI 智能体安全运行时.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "风险控制"
-      ],
-      "note_count": 1
-    },
-    "智能体框架": {
-      "notes": [
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3484,39 +3392,6 @@
       ],
       "note_count": 1
     },
-    "BitTorrent客户端": {
-      "notes": [
-        "qBittorrent 开源 BitTorrent 客户端.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "qBittorrent",
-        "C++"
-      ],
-      "note_count": 1
-    },
-    "qBittorrent": {
-      "notes": [
-        "qBittorrent 开源 BitTorrent 客户端.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "BitTorrent客户端",
-        "C++"
-      ],
-      "note_count": 1
-    },
-    "C++": {
-      "notes": [
-        "qBittorrent 开源 BitTorrent 客户端.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "BitTorrent客户端",
-        "qBittorrent"
-      ],
-      "note_count": 1
-    },
     "GitHub": {
       "notes": [
         "Qbot 开源量化交易闭环系统.md"
@@ -3539,36 +3414,14 @@
       ],
       "note_count": 1
     },
-    "Android": {
+    "Microsoft Teams": {
       "notes": [
-        "scrcpy Android 屏幕镜像与设备控制.md"
+        "Rusty Teams：原生跨平台 Microsoft Teams 客户端.md"
       ],
       "subtopics": [
         "开源项目",
-        "屏幕镜像",
-        "设备控制"
-      ],
-      "note_count": 1
-    },
-    "屏幕镜像": {
-      "notes": [
-        "scrcpy Android 屏幕镜像与设备控制.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "Android",
-        "设备控制"
-      ],
-      "note_count": 1
-    },
-    "设备控制": {
-      "notes": [
-        "scrcpy Android 屏幕镜像与设备控制.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "Android",
-        "屏幕镜像"
+        "AI",
+        "Rust"
       ],
       "note_count": 1
     },
@@ -3616,39 +3469,6 @@
       ],
       "note_count": 1
     },
-    "渗透测试": {
-      "notes": [
-        "Shannon 开源 AI 渗透测试代理.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "应用安全"
-      ],
-      "note_count": 1
-    },
-    "应用安全": {
-      "notes": [
-        "Shannon 开源 AI 渗透测试代理.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "渗透测试"
-      ],
-      "note_count": 1
-    },
-    "DevSecOps": {
-      "notes": [
-        "Shannon 开源 AI 渗透测试代理.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "渗透测试"
-      ],
-      "note_count": 1
-    },
     "供应链安全": {
       "notes": [
         "SkillSpector：AI Agent 技能安全扫描器.md"
@@ -3657,6 +3477,50 @@
         "AI",
         "开源项目",
         "风险控制"
+      ],
+      "note_count": 1
+    },
+    "编程代理": {
+      "notes": [
+        "Superpowers 编程代理技能框架与开发方法论.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "技能框架"
+      ],
+      "note_count": 1
+    },
+    "技能框架": {
+      "notes": [
+        "Superpowers 编程代理技能框架与开发方法论.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "编程代理"
+      ],
+      "note_count": 1
+    },
+    "自托管": {
+      "notes": [
+        "Sure 开源个人理财应用.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "个人理财",
+        "AI"
+      ],
+      "note_count": 1
+    },
+    "多智能体": {
+      "notes": [
+        "TradingAgents 多智能体金融交易框架.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "交易"
       ],
       "note_count": 1
     },
@@ -4152,6 +4016,17 @@
         "管理",
         "风险对冲",
         "持续学习"
+      ],
+      "note_count": 1
+    },
+    "持续学习": {
+      "notes": [
+        "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md"
+      ],
+      "subtopics": [
+        "家庭经营",
+        "管理",
+        "风险对冲"
       ],
       "note_count": 1
     },
@@ -5908,5 +5783,5 @@
       "note_count": 1
     }
   },
-  "last_rebuilt": "2026-12-14T23:38:32"
+  "last_rebuilt": "2026-12-15T23:37:30"
 }
