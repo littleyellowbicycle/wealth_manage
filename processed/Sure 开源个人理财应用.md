@@ -3,7 +3,7 @@ title: Sure 开源个人理财应用
 source: raw_20261110_233132_692bb41e
 source_url: https://github.com/we-promise/sure
 created: '2026-11-10'
-updated: '2026-12-15'
+updated: '2026-12-16'
 tags:
 - 开源项目
 - 个人理财
@@ -18,11 +18,11 @@ related:
 - Wealthfolio：本地优先的个人财务追踪开源工具
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
-- HyperFrames：面向智能体的开源视频编辑器
+- HyperFrames：智能体驱动的开源 AI 视频编辑器
+- Passenger：跨平台 C# 与 .NET 开源 IDE
 - 移动应用商店合规预提交检查
 - AI 副业变现方法与资源地图
-- Cloudflare 多阶段安全审计 Skill
-- Context Mode：编码智能体的本地上下文外置插件
+- Claude Code 智能体工程最佳实践
 ---
 
 # Sure 开源个人理财应用
@@ -111,8 +111,8 @@ Sure 已被明确描述为数据密集型应用，复杂请求可能出现性能
 - [[Wealthfolio：本地优先的个人财务追踪开源工具]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[HyperFrames：面向智能体的开源视频编辑器]]
+- [[HyperFrames：智能体驱动的开源 AI 视频编辑器]]
+- [[Passenger：跨平台 C# 与 .NET 开源 IDE]]
 - [[移动应用商店合规预提交检查]]
 - [[AI 副业变现方法与资源地图]]
-- [[Cloudflare 多阶段安全审计 Skill]]
-- [[Context Mode：编码智能体的本地上下文外置插件]]
+- [[Claude Code 智能体工程最佳实践]]

@@ -3,7 +3,7 @@ title: TradingAgents 多智能体金融交易框架
 source: raw_20261025_233117_89ef9221
 source_url: https://github.com/TauricResearch/TradingAgents
 created: '2026-10-25'
-updated: '2026-12-15'
+updated: '2026-12-16'
 tags:
 - AI
 - 开源项目
@@ -15,14 +15,14 @@ note_type: content
 related:
 - Kronos：面向金融K线序列的首个开源基础模型
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- Context Mode：编码智能体的本地上下文外置插件
-- Hermes Agent 自学习智能体
-- HyperFrames：面向智能体的开源视频编辑器
+- Claude Code 智能体工程最佳实践
+- HyperFrames：智能体驱动的开源 AI 视频编辑器
 - OpenShell 自主 AI 智能体安全运行时
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
-- Superpowers 编程代理技能框架与开发方法论
 - 基于 bt 与 alphalens 的多因子回测框架实践
 - 纳指ETF策略选择方法论：数据驱动的回测决策框架
+- 闲鱼 AI 智能监控系统
+- AI 副业变现方法与资源地图
 ---
 
 # TradingAgents 多智能体金融交易框架
@@ -126,11 +126,11 @@ Python 中可调用 `TradingAgentsGraph().propagate()` 获得状态与决策，�
 ## 相关笔记
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[Context Mode：编码智能体的本地上下文外置插件]]
-- [[Hermes Agent 自学习智能体]]
-- [[HyperFrames：面向智能体的开源视频编辑器]]
+- [[Claude Code 智能体工程最佳实践]]
+- [[HyperFrames：智能体驱动的开源 AI 视频编辑器]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
-- [[Superpowers 编程代理技能框架与开发方法论]]
 - [[基于 bt 与 alphalens 的多因子回测框架实践]]
 - [[纳指ETF策略选择方法论：数据驱动的回测决策框架]]
+- [[闲鱼 AI 智能监控系统]]
+- [[AI 副业变现方法与资源地图]]

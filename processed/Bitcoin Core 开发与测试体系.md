@@ -3,7 +3,7 @@ title: Bitcoin Core 开发与测试体系
 source: raw_20261207_233114_2b2ca72d
 source_url: https://github.com/bitcoin/bitcoin
 created: '2026-12-07'
-updated: '2026-12-09'
+updated: '2026-12-16'
 tags:
 - 开源项目
 - 风险控制
