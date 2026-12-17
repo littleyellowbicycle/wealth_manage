@@ -3,7 +3,7 @@ title: World Monitor 开源全球态势感知平台
 source: raw_20261210_233141_20cc6490
 source_url: https://github.com/koala73/worldmonitor
 created: '2026-12-10'
-updated: '2026-12-16'
+updated: '2026-12-17'
 tags:
 - 开源项目
 - AI
@@ -17,13 +17,13 @@ related:
 - Claude-BugHunter 开源安全技能包
 - Kronos：面向金融K线序列的首个开源基础模型
 - OpenBot：自托管 AI 同事平台
+- openpilot 开源机器人操作系统
 - Sure 开源个人理财应用
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - ECC：AI 编程代理工程系统
-- OpenShell 自主 AI 智能体安全运行时
 ---
 
 # World Monitor 开源全球态势感知平台
@@ -125,10 +125,10 @@ AI 简报、风险分数和信号关联属于二次加工结果，不能替代�
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
 - [[OpenBot：自托管 AI 同事平台]]
+- [[openpilot 开源机器人操作系统]]
 - [[Sure 开源个人理财应用]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[ECC：AI 编程代理工程系统]]
-- [[OpenShell 自主 AI 智能体安全运行时]]

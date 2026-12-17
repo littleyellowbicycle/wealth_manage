@@ -3,7 +3,7 @@ title: Trivy 开源一体化安全扫描器
 source: raw_20261216_233157_280356ab
 source_url: https://github.com/aquasecurity/trivy
 created: '2026-12-16'
-updated: '2026-12-16'
+updated: '2026-12-17'
 tags:
 - 开源项目
 - 风险控制
@@ -16,13 +16,13 @@ related:
 - SkillSpector：AI Agent 技能安全扫描器
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
+- openpilot 开源机器人操作系统
 - OpenShell 自主 AI 智能体安全运行时
 - World Monitor 开源全球态势感知平台
 - AI 副业变现方法与资源地图
 - Bitcoin Core 开发与测试体系
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Decepticon 自主红队代理架构与评估
-- ECC：AI 编程代理工程系统
 ---
 
 # Trivy 开源一体化安全扫描器
@@ -110,10 +110,10 @@ Trivy 适合用于以下场景：
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
+- [[openpilot 开源机器人操作系统]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[World Monitor 开源全球态势感知平台]]
 - [[AI 副业变现方法与资源地图]]
 - [[Bitcoin Core 开发与测试体系]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Decepticon 自主红队代理架构与评估]]
-- [[ECC：AI 编程代理工程系统]]

@@ -3,7 +3,7 @@ title: ECC：AI 编程代理工程系统
 source: raw_20261117_233130_40b45467
 source_url: https://github.com/affaan-m/ECC
 created: '2026-11-17'
-updated: '2026-12-16'
+updated: '2026-12-17'
 tags:
 - 开源项目
 - AI
@@ -21,7 +21,7 @@ related:
 - SkillSpector：AI Agent 技能安全扫描器
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
-- OpenWorker：本地优先的桌面智能体与 Harness SDK
+- mattpocock skills：面向真实工程的 AI 编程技能集
 ---
 
 # ECC：AI 编程代理工程系统
@@ -118,4 +118,4 @@ npx ecc-universal@2.2.3 install --guided
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
-- [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
+- [[mattpocock skills：面向真实工程的 AI 编程技能集]]
