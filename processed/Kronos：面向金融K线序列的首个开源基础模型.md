@@ -3,7 +3,7 @@ title: Kronos：面向金融K线序列的首个开源基础模型
 source: raw_20261020_014255_c4757d03
 source_url: https://github.com/shiyu-coder/Kronos
 created: '2026-10-20'
-updated: '2026-12-17'
+updated: '2026-12-18'
 tags:
 - AI
 - 交易
@@ -19,11 +19,11 @@ related:
 - World Monitor 开源全球态势感知平台
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - 基于 bt 与 alphalens 的多因子回测框架实践
+- Anarlog：本地优先的开源 AI 会议笔记
 - Claude-BugHunter 开源安全技能包
-- Google Gemini Skills 开源技能库
 - K线圆弧角度分析的核心观点
 - K线圆弧角度理论 金融市场的半圆数学
-- mattpocock skills：面向真实工程的 AI 编程技能集
+- mattpocock skills：面向真实工程师的可组合 Agent Skills
 ---
 
 # Kronos：面向金融K线序列的首个开源基础模型
@@ -102,8 +102,8 @@ License：MIT。
 - [[World Monitor 开源全球态势感知平台]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[基于 bt 与 alphalens 的多因子回测框架实践]]
+- [[Anarlog：本地优先的开源 AI 会议笔记]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[Google Gemini Skills 开源技能库]]
 - [[K线圆弧角度分析的核心观点]]
 - [[K线圆弧角度理论 金融市场的半圆数学]]
-- [[mattpocock skills：面向真实工程的 AI 编程技能集]]
+- [[mattpocock skills：面向真实工程师的可组合 Agent Skills]]

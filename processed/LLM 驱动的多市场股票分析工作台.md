@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-17'
+updated: '2026-12-18'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- Google Gemini Skills 开源技能库
+- Claude Code 最佳实践与 Agent 编排
+- Gemini API Agent Skills 技能库
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
 - AI 副业变现方法与资源地图
-- Claude Code 智能体工程最佳实践
+- Anarlog：本地优先的开源 AI 会议笔记
+- Cinetic v3 编码智能体动态影片工作流
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- Claude-BugHunter 开源安全技能包
-- Cloudflare 多阶段安全审计 Skill
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[Google Gemini Skills 开源技能库]]
+- [[Claude Code 最佳实践与 Agent 编排]]
+- [[Gemini API Agent Skills 技能库]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
 - [[AI 副业变现方法与资源地图]]
-- [[Claude Code 智能体工程最佳实践]]
+- [[Anarlog：本地优先的开源 AI 会议笔记]]
+- [[Cinetic v3 编码智能体动态影片工作流]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[Claude-BugHunter 开源安全技能包]]
-- [[Cloudflare 多阶段安全审计 Skill]]

@@ -3,7 +3,7 @@ title: openpilot 开源机器人操作系统
 source: raw_20261217_233246_f15400e1
 source_url: https://github.com/commaai/openpilot
 created: '2026-12-17'
-updated: '2026-12-17'
+updated: '2026-12-18'
 tags:
 - AI
 - 开源项目
@@ -14,6 +14,7 @@ tags:
 status: processed
 note_type: content
 related:
+- Anarlog：本地优先的开源 AI 会议笔记
 - Claude-BugHunter 开源安全技能包
 - World Monitor 开源全球态势感知平台
 - AI 副业变现方法与资源地图
@@ -23,7 +24,6 @@ related:
 - ECC：AI 编程代理工程系统
 - OpenBot：自托管 AI 同事平台
 - OpenShell 自主 AI 智能体安全运行时
-- OpenWorker：本地优先的桌面智能体与 Harness SDK
 ---
 
 # openpilot 开源机器人操作系统
@@ -112,6 +112,7 @@ openpilot 默认将驾驶数据上传至 comma.ai 的服务器，用户可通过
 - [官方文档](https://docs.comma.ai)
 
 ## 相关笔记
+- [[Anarlog：本地优先的开源 AI 会议笔记]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[World Monitor 开源全球态势感知平台]]
 - [[AI 副业变现方法与资源地图]]
@@ -121,4 +122,3 @@ openpilot 默认将驾驶数据上传至 comma.ai 的服务器，用户可通过
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
-- [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
