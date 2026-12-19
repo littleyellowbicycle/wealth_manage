@@ -3,7 +3,7 @@ title: Claude Trading Skills：个人投资者 AI 交易工作流
 source: raw_20261113_233155_da42709b
 source_url: https://github.com/tradermonty/claude-trading-skills
 created: '2026-11-13'
-updated: '2026-12-18'
+updated: '2026-12-19'
 tags:
 - 开源项目
 - AI
@@ -12,16 +12,16 @@ tags:
 status: processed
 note_type: content
 related:
+- Vibe-Trading 个人量化交易智能体
 - AI 副业变现方法与资源地图
 - Claude-BugHunter 开源安全技能包
 - ECC：AI 编程代理工程系统
+- HexStrike AI：MCP 驱动的渗透测试自动化平台
 - OpenBot：自托管 AI 同事平台
 - OpenShell 自主 AI 智能体安全运行时
 - SkillSpector：AI Agent 技能安全扫描器
 - 闲鱼 AI 智能监控系统
 - Cloudflare 多阶段安全审计 Skill
-- Decepticon 自主红队代理架构与评估
-- Kronos：面向金融K线序列的首个开源基础模型
 ---
 
 # Claude Trading Skills：个人投资者 AI 交易工作流
@@ -122,13 +122,13 @@ related:
 - 文档站：https://tradermonty.github.io/claude-trading-skills/
 
 ## 相关笔记
+- [[Vibe-Trading 个人量化交易智能体]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[ECC：AI 编程代理工程系统]]
+- [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[闲鱼 AI 智能监控系统]]
 - [[Cloudflare 多阶段安全审计 Skill]]
-- [[Decepticon 自主红队代理架构与评估]]
-- [[Kronos：面向金融K线序列的首个开源基础模型]]

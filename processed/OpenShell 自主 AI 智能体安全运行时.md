@@ -3,7 +3,7 @@ title: OpenShell 自主 AI 智能体安全运行时
 source: raw_20261023_233106_90e2b0e8
 source_url: https://github.com/NVIDIA/OpenShell
 created: '2026-10-23'
-updated: '2026-12-18'
+updated: '2026-12-19'
 tags:
 - 开源项目
 - AI
@@ -21,8 +21,8 @@ related:
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - ECC：AI 编程代理工程系统
+- HexStrike AI：MCP 驱动的渗透测试自动化平台
 - OpenBot：自托管 AI 同事平台
-- OpenWorker：本地优先的桌面智能体与 Harness SDK
 ---
 
 # OpenShell 自主 AI 智能体安全运行时
@@ -139,5 +139,5 @@ OpenShell 特别适合需要读取业务文件、调用外部 API 或使用服�
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[ECC：AI 编程代理工程系统]]
+- [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[OpenBot：自托管 AI 同事平台]]
-- [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]

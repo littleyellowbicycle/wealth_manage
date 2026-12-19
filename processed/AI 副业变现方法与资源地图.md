@@ -3,7 +3,7 @@ title: AI 副业变现方法与资源地图
 source: raw_20261209_233138_911b2ec8
 source_url: https://github.com/XiaomingX/ai-money-maker-handbook
 created: '2026-12-09'
-updated: '2026-12-18'
+updated: '2026-12-19'
 tags:
 - AI
 - 开源项目
@@ -15,6 +15,7 @@ note_type: content
 related:
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - ECC：AI 编程代理工程系统
+- HexStrike AI：MCP 驱动的渗透测试自动化平台
 - OpenBot：自托管 AI 同事平台
 - OpenShell 自主 AI 智能体安全运行时
 - SkillSpector：AI Agent 技能安全扫描器
@@ -22,7 +23,6 @@ related:
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
-- openpilot 开源机器人操作系统
 ---
 
 # AI 副业变现方法与资源地图
@@ -119,6 +119,7 @@ related:
 ## 相关笔记
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[ECC：AI 编程代理工程系统]]
+- [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
@@ -126,4 +127,3 @@ related:
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
-- [[openpilot 开源机器人操作系统]]

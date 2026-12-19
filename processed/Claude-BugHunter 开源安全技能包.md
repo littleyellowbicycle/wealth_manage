@@ -3,7 +3,7 @@ title: Claude-BugHunter 开源安全技能包
 source: raw_20261117_233107_6110015a
 source_url: https://github.com/elementalsouls/Claude-BugHunter
 created: '2026-11-17'
-updated: '2026-12-18'
+updated: '2026-12-19'
 tags:
 - AI
 - 开源项目
@@ -16,6 +16,7 @@ note_type: content
 related:
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
+- HexStrike AI：MCP 驱动的渗透测试自动化平台
 - SkillSpector：AI Agent 技能安全扫描器
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - openpilot 开源机器人操作系统
@@ -23,7 +24,6 @@ related:
 - World Monitor 开源全球态势感知平台
 - AI 副业变现方法与资源地图
 - ECC：AI 编程代理工程系统
-- OpenBot：自托管 AI 同事平台
 ---
 
 # Claude-BugHunter 开源安全技能包
@@ -111,6 +111,7 @@ Anthropic 的运行时网络安全策略可能拒绝部分漏洞利用或进攻�
 ## 相关笔记
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
+- [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[openpilot 开源机器人操作系统]]
@@ -118,4 +119,3 @@ Anthropic 的运行时网络安全策略可能拒绝部分漏洞利用或进攻�
 - [[World Monitor 开源全球态势感知平台]]
 - [[AI 副业变现方法与资源地图]]
 - [[ECC：AI 编程代理工程系统]]
-- [[OpenBot：自托管 AI 同事平台]]
