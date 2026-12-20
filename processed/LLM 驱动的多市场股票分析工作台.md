@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-19'
+updated: '2026-12-20'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- Gemini API Agent Skills 技能库
-- Matt Pocock Agent 工程技能集
+- Agentic Awesome Skills 技能库与 AAS Core
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
+- Cinetic v3：编码智能体驱动的视频动效工作流
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
-- Agentic Awesome Skills：面向 AI Agent 的技能库与 AAS Core
+- VoiceStudio 本地 AI 语音工作台
+- AG-UI 智能体交互协议
 - AI 副业变现方法与资源地图
-- Anarlog 本地优先 AI 会议笔记工具
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[Gemini API Agent Skills 技能库]]
-- [[Matt Pocock Agent 工程技能集]]
+- [[Agentic Awesome Skills 技能库与 AAS Core]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
+- [[Cinetic v3：编码智能体驱动的视频动效工作流]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
-- [[Agentic Awesome Skills：面向 AI Agent 的技能库与 AAS Core]]
+- [[VoiceStudio 本地 AI 语音工作台]]
+- [[AG-UI 智能体交互协议]]
 - [[AI 副业变现方法与资源地图]]
-- [[Anarlog 本地优先 AI 会议笔记工具]]

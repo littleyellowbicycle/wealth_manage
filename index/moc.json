@@ -333,6 +333,59 @@
       ],
       "note_count": 45
     },
+    "开源项目": {
+      "notes": [
+        "AG-UI 智能体交互协议.md",
+        "AI 副业变现方法与资源地图.md",
+        "Agentic Awesome Skills 技能库与 AAS Core.md",
+        "Anarlog 本地优先开源 AI 会议笔记.md",
+        "Bitcoin Core 开发与测试体系.md",
+        "Cinetic v3：编码智能体驱动的视频动效工作流.md",
+        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
+        "Claude-BugHunter 开源安全技能包.md",
+        "Claude-Red 红队技能库.md",
+        "Cloudflare 多阶段安全审计 Skill.md",
+        "Decepticon 自主红队代理架构与评估.md",
+        "DwarfStar 本地大模型推理引擎.md",
+        "ECC：AI 编程代理工程系统.md",
+        "Google GNM 参数化人体模型生态.md",
+        "Harness² 递归智能体优化框架.md",
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+        "Immich 自托管影音管理方案.md",
+        "Knolo 可验证 AI 知识运行时.md",
+        "Kronos：面向金融K线序列的首个开源基础模型.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "OpenBot：自托管 AI 同事平台.md",
+        "OpenHack 本地 AI 安全扫描与渗透测试工具.md",
+        "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "PS5 14.00–14.23 越狱研究与 MarHEN 进展.md",
+        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
+        "Qbot 开源量化交易闭环系统.md",
+        "Qbot 量化交易平台与均线类策略实现.md",
+        "SkillSpector：AI Agent 技能安全扫描器.md",
+        "Sure 开源个人理财应用.md",
+        "TradingAgents 多智能体金融交易框架.md",
+        "Trivy 开源一体化安全扫描器.md",
+        "Vibe-Trading 个人量化交易智能体.md",
+        "VoiceStudio 本地 AI 语音工作台.md",
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
+        "World Monitor 开源全球态势感知平台.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "jcode 多智能体编程代理框架.md",
+        "openpilot 开源机器人操作系统.md",
+        "七年自建趋势跟踪交易系统实战复盘.md",
+        "移动应用商店合规预提交检查.md",
+        "闲鱼 AI 智能监控系统.md"
+      ],
+      "subtopics": [
+        "AI",
+        "风险控制",
+        "网络安全"
+      ],
+      "note_count": 43
+    },
     "资产配置": {
       "notes": [
         "20万现金的阶梯式资产配置方案.md",
@@ -380,56 +433,6 @@
         "投资",
         "基金",
         "ETF"
-      ],
-      "note_count": 40
-    },
-    "开源项目": {
-      "notes": [
-        "AI 副业变现方法与资源地图.md",
-        "Agentic Awesome Skills：面向 AI Agent 的技能库与 AAS Core.md",
-        "Anarlog 本地优先 AI 会议笔记工具.md",
-        "Bitcoin Core 开发与测试体系.md",
-        "Cinetic v3：编码智能体动效工作流.md",
-        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
-        "Claude-BugHunter 开源安全技能包.md",
-        "Cloudflare 多阶段安全审计 Skill.md",
-        "Decepticon 自主红队代理架构与评估.md",
-        "DwarfStar 本地大模型推理引擎.md",
-        "ECC：AI 编程代理工程系统.md",
-        "GNM 参数化人体模型生态.md",
-        "Gemini API Agent Skills 技能库.md",
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "Immich 自托管照片与视频管理.md",
-        "Knolo 可验证知识运行时.md",
-        "Kronos：面向金融K线序列的首个开源基础模型.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "Matt Pocock Agent 工程技能集.md",
-        "NVIDIA PhysicsNeMo 物理 AI 框架.md",
-        "OpenBot：自托管 AI 同事平台.md",
-        "OpenHaystack 个人蓝牙追踪框架.md",
-        "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
-        "Qbot 开源量化交易闭环系统.md",
-        "Qbot 量化交易平台与均线类策略实现.md",
-        "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Sure 开源个人理财应用.md",
-        "TradingAgents 多智能体金融交易框架.md",
-        "Trivy 开源一体化安全扫描器.md",
-        "Vibe-Trading 个人量化交易智能体.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
-        "World Monitor 开源全球态势感知平台.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "openpilot 开源机器人操作系统.md",
-        "七年自建趋势跟踪交易系统实战复盘.md",
-        "移动应用商店合规预提交检查.md",
-        "闲鱼 AI 智能监控系统.md"
-      ],
-      "subtopics": [
-        "AI",
-        "风险控制",
-        "量化交易"
       ],
       "note_count": 40
     },
@@ -483,28 +486,29 @@
     },
     "AI": {
       "notes": [
+        "AG-UI 智能体交互协议.md",
         "AI 供应链卡脖子环节投资框架.md",
         "AI 副业变现方法与资源地图.md",
         "AI供应链卡脖子环节挖掘框架.md",
-        "Agentic Awesome Skills：面向 AI Agent 的技能库与 AAS Core.md",
-        "Anarlog 本地优先 AI 会议笔记工具.md",
-        "Cinetic v3：编码智能体动效工作流.md",
+        "Agentic Awesome Skills 技能库与 AAS Core.md",
+        "Anarlog 本地优先开源 AI 会议笔记.md",
+        "Cinetic v3：编码智能体驱动的视频动效工作流.md",
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
+        "Claude-Red 红队技能库.md",
         "Cloudflare 多阶段安全审计 Skill.md",
         "Decepticon 自主红队代理架构与评估.md",
         "DwarfStar 本地大模型推理引擎.md",
         "ECC：AI 编程代理工程系统.md",
-        "GNM 参数化人体模型生态.md",
-        "Gemini API Agent Skills 技能库.md",
+        "Google GNM 参数化人体模型生态.md",
+        "Harness² 递归智能体优化框架.md",
         "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "Immich 自托管照片与视频管理.md",
-        "Knolo 可验证知识运行时.md",
+        "Immich 自托管影音管理方案.md",
+        "Knolo 可验证 AI 知识运行时.md",
         "Kronos：面向金融K线序列的首个开源基础模型.md",
         "LLM 驱动的多市场股票分析工作台.md",
-        "Matt Pocock Agent 工程技能集.md",
-        "NVIDIA PhysicsNeMo 物理 AI 框架.md",
         "OpenBot：自托管 AI 同事平台.md",
+        "OpenHack 本地 AI 安全扫描与渗透测试工具.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
         "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
@@ -513,7 +517,9 @@
         "Sure 开源个人理财应用.md",
         "TradingAgents 多智能体金融交易框架.md",
         "Vibe-Trading 个人量化交易智能体.md",
+        "VoiceStudio 本地 AI 语音工作台.md",
         "World Monitor 开源全球态势感知平台.md",
+        "jcode 多智能体编程代理框架.md",
         "openpilot 开源机器人操作系统.md",
         "移动应用商店合规预提交检查.md",
         "财报分析框架蒸馏为 AI Skill 的实践.md",
@@ -522,9 +528,9 @@
       "subtopics": [
         "开源项目",
         "风险控制",
-        "交易"
+        "网络安全"
       ],
-      "note_count": 35
+      "note_count": 38
     },
     "基金": {
       "notes": [
@@ -1071,8 +1077,8 @@
     },
     "管理": {
       "notes": [
-        "Immich 自托管照片与视频管理.md",
-        "Knolo 可验证知识运行时.md",
+        "Immich 自托管影音管理方案.md",
+        "Knolo 可验证 AI 知识运行时.md",
         "七年自建趋势跟踪交易系统实战复盘.md",
         "大跌复盘三件事与组合沙箱工具.md",
         "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1106,23 +1112,6 @@
         "板块轮动"
       ],
       "note_count": 8
-    },
-    "Agent": {
-      "notes": [
-        "Gemini API Agent Skills 技能库.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "Matt Pocock Agent 工程技能集.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "用 OpenClaw 搭建个人股票分析 Agent.md",
-        "用OpenClaw搭建个人股票分析Agent.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "量化交易",
-        "股票研究"
-      ],
-      "note_count": 7
     },
     "筹码分布": {
       "notes": [
@@ -1171,6 +1160,38 @@
         "投资",
         "个人理财",
         "财务自由"
+      ],
+      "note_count": 6
+    },
+    "Agent": {
+      "notes": [
+        "Agentic Awesome Skills 技能库与 AAS Core.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "用 OpenClaw 搭建个人股票分析 Agent.md",
+        "用OpenClaw搭建个人股票分析Agent.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "量化交易",
+        "股票研究"
+      ],
+      "note_count": 6
+    },
+    "网络安全": {
+      "notes": [
+        "Claude-BugHunter 开源安全技能包.md",
+        "Claude-Red 红队技能库.md",
+        "Cloudflare 多阶段安全审计 Skill.md",
+        "Decepticon 自主红队代理架构与评估.md",
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+        "OpenHack 本地 AI 安全扫描与渗透测试工具.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "风险控制"
       ],
       "note_count": 6
     },
@@ -1304,20 +1325,6 @@
         "投资",
         "A股",
         "金融"
-      ],
-      "note_count": 4
-    },
-    "网络安全": {
-      "notes": [
-        "Claude-BugHunter 开源安全技能包.md",
-        "Cloudflare 多阶段安全审计 Skill.md",
-        "Decepticon 自主红队代理架构与评估.md",
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "风险控制"
       ],
       "note_count": 4
     },
@@ -1502,14 +1509,27 @@
     },
     "本地优先": {
       "notes": [
-        "Anarlog 本地优先 AI 会议笔记工具.md",
+        "Anarlog 本地优先开源 AI 会议笔记.md",
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
         "Wealthfolio：本地优先的个人财务追踪开源工具.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "Rust"
+        "会议笔记"
+      ],
+      "note_count": 3
+    },
+    "MCP": {
+      "notes": [
+        "Anarlog 本地优先开源 AI 会议笔记.md",
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+        "Knolo 可验证 AI 知识运行时.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "本地优先"
       ],
       "note_count": 3
     },
@@ -1536,19 +1556,6 @@
         "ETF",
         "定投",
         "投资"
-      ],
-      "note_count": 3
-    },
-    "机器学习": {
-      "notes": [
-        "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md",
-        "NVIDIA PhysicsNeMo 物理 AI 框架.md",
-        "机器学习在量化交易中的应用要点.md"
-      ],
-      "subtopics": [
-        "量化交易",
-        "时序预测",
-        "Transformer"
       ],
       "note_count": 3
     },
@@ -1772,18 +1779,6 @@
       ],
       "note_count": 2
     },
-    "MCP": {
-      "notes": [
-        "Agentic Awesome Skills：面向 AI Agent 的技能库与 AAS Core.md",
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "技能库"
-      ],
-      "note_count": 2
-    },
     "科技股": {
       "notes": [
         "AI 供应链卡脖子环节投资框架.md",
@@ -1805,18 +1800,6 @@
         "量化交易",
         "大语言模型",
         "数据"
-      ],
-      "note_count": 2
-    },
-    "Rust": {
-      "notes": [
-        "Anarlog 本地优先 AI 会议笔记工具.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "本地优先",
-        "AI"
       ],
       "note_count": 2
     },
@@ -1940,6 +1923,18 @@
       ],
       "note_count": 2
     },
+    "红队测试": {
+      "notes": [
+        "Claude-BugHunter 开源安全技能包.md",
+        "Claude-Red 红队技能库.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "网络安全"
+      ],
+      "note_count": 2
+    },
     "条件单": {
       "notes": [
         "ETF 网格交易实战：标的选择、不对称网格与费率优势.md",
@@ -1952,15 +1947,75 @@
       ],
       "note_count": 2
     },
+    "智能体平台": {
+      "notes": [
+        "Harness² 递归智能体优化框架.md",
+        "OpenBot：自托管 AI 同事平台.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "递归优化"
+      ],
+      "note_count": 2
+    },
+    "渗透测试": {
+      "notes": [
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+        "OpenHack 本地 AI 安全扫描与渗透测试工具.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "网络安全"
+      ],
+      "note_count": 2
+    },
     "自托管": {
       "notes": [
-        "Immich 自托管照片与视频管理.md",
+        "Immich 自托管影音管理方案.md",
         "Sure 开源个人理财应用.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
         "管理"
+      ],
+      "note_count": 2
+    },
+    "多智能体": {
+      "notes": [
+        "TradingAgents 多智能体金融交易框架.md",
+        "jcode 多智能体编程代理框架.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "编程智能体"
+      ],
+      "note_count": 2
+    },
+    "Rust": {
+      "notes": [
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
+        "jcode 多智能体编程代理框架.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "编程智能体"
+      ],
+      "note_count": 2
+    },
+    "机器学习": {
+      "notes": [
+        "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md",
+        "机器学习在量化交易中的应用要点.md"
+      ],
+      "subtopics": [
+        "量化交易",
+        "时序预测",
+        "Transformer"
       ],
       "note_count": 2
     },
@@ -2787,14 +2842,36 @@
       ],
       "note_count": 1
     },
-    "技能库": {
+    "智能体协议": {
       "notes": [
-        "Agentic Awesome Skills：面向 AI Agent 的技能库与 AAS Core.md"
+        "AG-UI 智能体交互协议.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "MCP"
+        "开源项目",
+        "事件流协议"
+      ],
+      "note_count": 1
+    },
+    "事件流协议": {
+      "notes": [
+        "AG-UI 智能体交互协议.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "智能体协议"
+      ],
+      "note_count": 1
+    },
+    "前端集成": {
+      "notes": [
+        "AG-UI 智能体交互协议.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "智能体协议"
       ],
       "note_count": 1
     },
@@ -2866,11 +2943,11 @@
     },
     "会议笔记": {
       "notes": [
-        "Anarlog 本地优先 AI 会议笔记工具.md"
+        "Anarlog 本地优先开源 AI 会议笔记.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
+        "开源项目",
         "本地优先"
       ],
       "note_count": 1
@@ -3018,25 +3095,36 @@
       ],
       "note_count": 1
     },
-    "编码智能体": {
+    "程序化视频": {
       "notes": [
-        "Cinetic v3：编码智能体动效工作流.md"
+        "Cinetic v3：编码智能体驱动的视频动效工作流.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "视频动效"
+        "开源项目",
+        "动效设计"
       ],
       "note_count": 1
     },
-    "视频动效": {
+    "动效设计": {
       "notes": [
-        "Cinetic v3：编码智能体动效工作流.md"
+        "Cinetic v3：编码智能体驱动的视频动效工作流.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "编码智能体"
+        "开源项目",
+        "程序化视频"
+      ],
+      "note_count": 1
+    },
+    "编码智能体": {
+      "notes": [
+        "Cinetic v3：编码智能体驱动的视频动效工作流.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "程序化视频"
       ],
       "note_count": 1
     },
@@ -3051,14 +3139,14 @@
       ],
       "note_count": 1
     },
-    "红队测试": {
+    "Claude技能": {
       "notes": [
-        "Claude-BugHunter 开源安全技能包.md"
+        "Claude-Red 红队技能库.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "风险控制"
+        "网络安全"
       ],
       "note_count": 1
     },
@@ -3106,25 +3194,14 @@
       ],
       "note_count": 1
     },
-    "大模型推理": {
+    "本地推理": {
       "notes": [
         "DwarfStar 本地大模型推理引擎.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "本地部署"
-      ],
-      "note_count": 1
-    },
-    "本地部署": {
-      "notes": [
-        "DwarfStar 本地大模型推理引擎.md"
-      ],
-      "subtopics": [
         "开源项目",
-        "AI",
-        "大模型推理"
+        "模型量化"
       ],
       "note_count": 1
     },
@@ -3133,9 +3210,20 @@
         "DwarfStar 本地大模型推理引擎.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "大模型推理"
+        "开源项目",
+        "本地推理"
+      ],
+      "note_count": 1
+    },
+    "分布式推理": {
+      "notes": [
+        "DwarfStar 本地大模型推理引擎.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "本地推理"
       ],
       "note_count": 1
     },
@@ -3192,64 +3280,53 @@
       ],
       "note_count": 1
     },
-    "Gemini API": {
+    "三维人体模型": {
       "notes": [
-        "Gemini API Agent Skills 技能库.md"
+        "Google GNM 参数化人体模型生态.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "Agent"
+        "AI",
+        "计算机视觉"
       ],
       "note_count": 1
     },
     "计算机视觉": {
       "notes": [
-        "GNM 参数化人体模型生态.md"
+        "Google GNM 参数化人体模型生态.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "3D人体建模"
+        "三维人体模型"
       ],
       "note_count": 1
     },
-    "3D人体建模": {
+    "参数化建模": {
       "notes": [
-        "GNM 参数化人体模型生态.md"
+        "Google GNM 参数化人体模型生态.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "计算机视觉"
+        "三维人体模型"
       ],
       "note_count": 1
     },
-    "生成式模型": {
+    "递归优化": {
       "notes": [
-        "GNM 参数化人体模型生态.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "计算机视觉"
-      ],
-      "note_count": 1
-    },
-    "渗透测试": {
-      "notes": [
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
+        "Harness² 递归智能体优化框架.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "风险控制"
+        "智能体平台"
       ],
       "note_count": 1
     },
     "人脸识别": {
       "notes": [
-        "Immich 自托管照片与视频管理.md"
+        "Immich 自托管影音管理方案.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3258,13 +3335,24 @@
       ],
       "note_count": 1
     },
-    "可验证性": {
+    "编程智能体": {
       "notes": [
-        "Knolo 可验证知识运行时.md"
+        "jcode 多智能体编程代理框架.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
+        "多智能体"
+      ],
+      "note_count": 1
+    },
+    "可验证性": {
+      "notes": [
+        "Knolo 可验证 AI 知识运行时.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
         "管理"
       ],
       "note_count": 1
@@ -3346,39 +3434,6 @@
       ],
       "note_count": 1
     },
-    "软件工程": {
-      "notes": [
-        "Matt Pocock Agent 工程技能集.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "Agent"
-      ],
-      "note_count": 1
-    },
-    "PyTorch": {
-      "notes": [
-        "NVIDIA PhysicsNeMo 物理 AI 框架.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "机器学习"
-      ],
-      "note_count": 1
-    },
-    "智能体平台": {
-      "notes": [
-        "OpenBot：自托管 AI 同事平台.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "风险控制"
-      ],
-      "note_count": 1
-    },
     "私有化部署": {
       "notes": [
         "OpenBot：自托管 AI 同事平台.md"
@@ -3390,36 +3445,14 @@
       ],
       "note_count": 1
     },
-    "蓝牙追踪": {
+    "代码安全": {
       "notes": [
-        "OpenHaystack 个人蓝牙追踪框架.md"
+        "OpenHack 本地 AI 安全扫描与渗透测试工具.md"
       ],
       "subtopics": [
         "开源项目",
-        "众包定位",
-        "隐私安全"
-      ],
-      "note_count": 1
-    },
-    "众包定位": {
-      "notes": [
-        "OpenHaystack 个人蓝牙追踪框架.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "蓝牙追踪",
-        "隐私安全"
-      ],
-      "note_count": 1
-    },
-    "隐私安全": {
-      "notes": [
-        "OpenHaystack 个人蓝牙追踪框架.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "蓝牙追踪",
-        "众包定位"
+        "AI",
+        "网络安全"
       ],
       "note_count": 1
     },
@@ -3522,6 +3555,39 @@
       ],
       "note_count": 1
     },
+    "PS5越狱": {
+      "notes": [
+        "PS5 14.00–14.23 越狱研究与 MarHEN 进展.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "内核漏洞研究",
+        "WebKit漏洞利用"
+      ],
+      "note_count": 1
+    },
+    "内核漏洞研究": {
+      "notes": [
+        "PS5 14.00–14.23 越狱研究与 MarHEN 进展.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "PS5越狱",
+        "WebKit漏洞利用"
+      ],
+      "note_count": 1
+    },
+    "WebKit漏洞利用": {
+      "notes": [
+        "PS5 14.00–14.23 越狱研究与 MarHEN 进展.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "PS5越狱",
+        "内核漏洞研究"
+      ],
+      "note_count": 1
+    },
     "GitHub": {
       "notes": [
         "Qbot 开源量化交易闭环系统.md"
@@ -3588,17 +3654,6 @@
       ],
       "note_count": 1
     },
-    "多智能体": {
-      "notes": [
-        "TradingAgents 多智能体金融交易框架.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "交易"
-      ],
-      "note_count": 1
-    },
     "漏洞扫描": {
       "notes": [
         "Trivy 开源一体化安全扫描器.md"
@@ -3662,6 +3717,39 @@
         "V2EX",
         "Nodeseek",
         "Linux.do"
+      ],
+      "note_count": 1
+    },
+    "语音生成": {
+      "notes": [
+        "VoiceStudio 本地 AI 语音工作台.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "语音克隆"
+      ],
+      "note_count": 1
+    },
+    "语音克隆": {
+      "notes": [
+        "VoiceStudio 本地 AI 语音工作台.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "语音生成"
+      ],
+      "note_count": 1
+    },
+    "本地部署": {
+      "notes": [
+        "VoiceStudio 本地 AI 语音工作台.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "语音生成"
       ],
       "note_count": 1
     },
@@ -5880,5 +5968,5 @@
       "note_count": 1
     }
   },
-  "last_rebuilt": "2026-12-19T23:39:20"
+  "last_rebuilt": "2026-12-20T23:39:03"
 }
