@@ -3,7 +3,7 @@ title: Vibe-Trading 个人量化交易智能体
 source: raw_20261219_233210_66b1489c
 source_url: https://github.com/HKUDS/Vibe-Trading
 created: '2026-12-19'
-updated: '2026-12-20'
+updated: '2026-12-21'
 tags:
 - 开源项目
 - AI
@@ -15,13 +15,13 @@ related:
 - TradingAgents 多智能体金融交易框架
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Kronos：面向金融K线序列的首个开源基础模型
-- AG-UI 智能体交互协议
-- Cinetic v3：编码智能体驱动的视频动效工作流
 - ETF网格交易实战：标的选择与策略优化
-- Harness² 递归智能体优化框架
-- jcode 多智能体编程代理框架
+- jcode 高性能多智能体编码代理
 - OpenShell 自主 AI 智能体安全运行时
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
+- Sure 开源个人理财应用
+- 闲鱼 AI 智能监控系统
+- Agentic Awesome Skills 与 AAS Core
 ---
 
 # Vibe-Trading 个人量化交易智能体
@@ -129,10 +129,10 @@ Vibe-Trading 由 HKUDS 开放，目标是让用户通过一个智能体完成从
 - [[TradingAgents 多智能体金融交易框架]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
-- [[AG-UI 智能体交互协议]]
-- [[Cinetic v3：编码智能体驱动的视频动效工作流]]
 - [[ETF网格交易实战：标的选择与策略优化]]
-- [[Harness² 递归智能体优化框架]]
-- [[jcode 多智能体编程代理框架]]
+- [[jcode 高性能多智能体编码代理]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
+- [[Sure 开源个人理财应用]]
+- [[闲鱼 AI 智能监控系统]]
+- [[Agentic Awesome Skills 与 AAS Core]]

@@ -3,7 +3,7 @@ title: Bitcoin Core 开发与测试体系
 source: raw_20261207_233114_2b2ca72d
 source_url: https://github.com/bitcoin/bitcoin
 created: '2026-12-07'
-updated: '2026-12-19'
+updated: '2026-12-21'
 tags:
 - 开源项目
 - 风险控制
@@ -14,6 +14,7 @@ status: processed
 note_type: content
 related:
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
+- NVIDIA garak：LLM 漏洞扫描与红队测试框架
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
@@ -22,7 +23,6 @@ related:
 - ECC：AI 编程代理工程系统
 - OpenBot：自托管 AI 同事平台
 - openpilot 开源机器人操作系统
-- OpenShell 自主 AI 智能体安全运行时
 ---
 
 # Bitcoin Core 开发与测试体系
@@ -90,6 +90,7 @@ Bitcoin Core 采用 [[MIT 许可证]]，具体条款见仓库中的 `COPYING` �
 
 ## 相关笔记
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
+- [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
@@ -98,4 +99,3 @@ Bitcoin Core 采用 [[MIT 许可证]]，具体条款见仓库中的 `COPYING` �
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[openpilot 开源机器人操作系统]]
-- [[OpenShell 自主 AI 智能体安全运行时]]

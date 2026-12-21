@@ -3,7 +3,7 @@ title: Claude-BugHunter 开源安全技能包
 source: raw_20261117_233107_6110015a
 source_url: https://github.com/elementalsouls/Claude-BugHunter
 created: '2026-11-17'
-updated: '2026-12-20'
+updated: '2026-12-21'
 tags:
 - AI
 - 开源项目
@@ -14,13 +14,13 @@ tags:
 status: processed
 note_type: content
 related:
-- Claude-Red 红队技能库
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
+- NVIDIA garak：LLM 漏洞扫描与红队测试框架
 - SkillSpector：AI Agent 技能安全扫描器
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- OpenHack 本地 AI 安全扫描与渗透测试工具
+- OpenHack 本地 AI 安全扫描与渗透测试
 - openpilot 开源机器人操作系统
 - OpenShell 自主 AI 智能体安全运行时
 - World Monitor 开源全球态势感知平台
@@ -109,13 +109,13 @@ Anthropic 的运行时网络安全策略可能拒绝部分漏洞利用或进攻�
 后续计划包括 HackerOne MCP 集成、跨项目参与记忆、项目规则自动解析器、行业专用技能、企业平台扩展和季度漏洞矩阵更新。当前已发布金融 GraphQL 专用技能，而医疗 FHIR、政府合规、部分商业 VPN 与 AD CS 能力仍在路线图中。
 
 ## 相关笔记
-- [[Claude-Red 红队技能库]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
+- [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[OpenHack 本地 AI 安全扫描与渗透测试工具]]
+- [[OpenHack 本地 AI 安全扫描与渗透测试]]
 - [[openpilot 开源机器人操作系统]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[World Monitor 开源全球态势感知平台]]

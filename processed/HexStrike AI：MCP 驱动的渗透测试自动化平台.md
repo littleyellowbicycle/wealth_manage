@@ -3,7 +3,7 @@ title: HexStrike AI：MCP 驱动的渗透测试自动化平台
 source: raw_20261219_233202_78b581e9
 source_url: https://github.com/0x4m4/hexstrike-ai
 created: '2026-12-19'
-updated: '2026-12-20'
+updated: '2026-12-21'
 tags:
 - AI
 - 开源项目
@@ -14,16 +14,16 @@ tags:
 status: processed
 note_type: content
 related:
-- OpenHack 本地 AI 安全扫描与渗透测试工具
+- OpenHack 本地 AI 安全扫描与渗透测试
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - OpenBot：自托管 AI 同事平台
 - AI 副业变现方法与资源地图
-- Anarlog 本地优先开源 AI 会议笔记
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - ECC：AI 编程代理工程系统
 - Knolo 可验证 AI 知识运行时
+- NVIDIA garak：LLM 漏洞扫描与红队测试框架
 ---
 
 # HexStrike AI：MCP 驱动的渗透测试自动化平台
@@ -183,13 +183,13 @@ HexStrike AI 的实际价值高度依赖操作边界。建议至少落实以下�
 - 文档许可证：MIT
 
 ## 相关笔记
-- [[OpenHack 本地 AI 安全扫描与渗透测试工具]]
+- [[OpenHack 本地 AI 安全扫描与渗透测试]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[AI 副业变现方法与资源地图]]
-- [[Anarlog 本地优先开源 AI 会议笔记]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[ECC：AI 编程代理工程系统]]
 - [[Knolo 可验证 AI 知识运行时]]
+- [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
