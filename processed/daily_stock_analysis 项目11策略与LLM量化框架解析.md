@@ -3,7 +3,7 @@ title: daily_stock_analysis 项目11策略与LLM量化框架解析
 source: raw_20260624_162121_42f38fe1
 source_url: https://www.zhihu.com/question/548674391/answer/2032467444133009175
 created: '2026-06-29'
-updated: '2026-12-20'
+updated: '2026-12-22'
 tags:
 - 量化交易
 - 大语言模型
@@ -18,11 +18,11 @@ related:
 - AI时代个人量化生存指南
 - LLM 驱动的多市场股票分析工作台
 - PB-ROE框架复现：GARP策略的量化实证
+- Pi：可扩展的 AI Agent 工具包
 - 七年自建趋势跟踪交易系统实战复盘
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
 - Qbot 开源量化交易平台与经典技术指标策略实现
-- Qbot 量化交易平台与均线类策略实现
 note_type: content
 ---
 
@@ -120,8 +120,8 @@ note_type: content
 - [[AI时代个人量化生存指南]]
 - [[LLM 驱动的多市场股票分析工作台]]
 - [[PB-ROE框架复现：GARP策略的量化实证]]
+- [[Pi：可扩展的 AI Agent 工具包]]
 - [[七年自建趋势跟踪交易系统实战复盘]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
 - [[Qbot 开源量化交易平台与经典技术指标策略实现]]
-- [[Qbot 量化交易平台与均线类策略实现]]

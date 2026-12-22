@@ -3,7 +3,7 @@ title: NVIDIA garak：LLM 漏洞扫描与红队测试框架
 source: raw_20261221_233155_e274d3ee
 source_url: https://github.com/NVIDIA/garak
 created: '2026-12-21'
-updated: '2026-12-21'
+updated: '2026-12-22'
 tags:
 - AI
 - 开源项目

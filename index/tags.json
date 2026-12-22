@@ -5,6 +5,9 @@
   "2015股灾": [
     "A股牛市见顶信号对照 2015与2025的多维比较.md"
   ],
+  "3D人体建模": [
+    "GNM 参数化人体模型生态.md"
+  ],
   "4000点": [
     "A股三次冲关4000点的逻辑变迁与策略比较.md"
   ],
@@ -12,48 +15,63 @@
     "AI 供应链卡脖子环节投资框架.md",
     "AI 副业变现方法与资源地图.md",
     "AI供应链卡脖子环节挖掘框架.md",
-    "Agentic Awesome Skills 与 AAS Core.md",
-    "Cinetic v3：编码代理驱动的动效设计工作流.md",
+    "Agentic Awesome Skills 技能库与 AAS Core.md",
+    "Cinetic v3：面向编码智能体的电影级动效工具.md",
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
     "Decepticon 自主红队代理架构与评估.md",
-    "DeepSeek 3FS 架构与实践.md",
+    "Deep-Live-Cam 实时换脸项目概览.md",
+    "DeepSeek 3FS 分布式文件系统.md",
     "ECC：AI 编程代理工程系统.md",
     "GNM 参数化人体模型生态.md",
+    "Harness² 递归智能体优化框架.md",
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "Knolo 可验证 AI 知识运行时.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
-    "MengTo Agent Skills 开源技能库.md",
+    "MengTo Skills AI 代理技能库.md",
+    "NOCA：隔离式计算机使用代理实验框架.md",
     "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
     "OpenBot：自托管 AI 同事平台.md",
-    "OpenHack 本地 AI 安全扫描与渗透测试.md",
+    "OpenCodeReview 混合架构代码审查.md",
+    "OpenHack 本地 AI 代码审计与渗透测试工具.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-    "Scenario Agent Skills 多模态创作技能库.md",
+    "Pi：可扩展的 AI Agent 工具包.md",
+    "Reverse API Engineer 网站流量逆向与客户端生成.md",
     "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
     "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
     "Sure 开源个人理财应用.md",
-    "TECHO5：将 Echo 改造成 Home Assistant 终端.md",
     "TradingAgents 多智能体金融交易框架.md",
+    "Transitions.dev：CSS 动效与 Agent 工具链.md",
+    "UI UX Pro Max v2 设计系统生成指南.md",
     "Vibe-Trading 个人量化交易智能体.md",
-    "VoiceStudio：完全本地化的开源 AI 语音工作室.md",
     "World Monitor 开源全球态势感知平台.md",
-    "anarlog：本地优先的开源 AI 会议笔记工具.md",
-    "jcode 高性能多智能体编码代理.md",
+    "anarlog：本地优先的开源 AI 会议笔记.md",
+    "google skills：Google 官方 Agent Skills 技能库.md",
+    "jcode：Rust 并行 Coding Agent 框架.md",
     "openpilot 开源机器人操作系统.md",
     "移动应用商店合规预提交检查.md",
     "财报分析框架蒸馏为 AI Skill 的实践.md",
     "闲鱼 AI 智能监控系统.md"
   ],
+  "API逆向": [
+    "Reverse API Engineer 网站流量逆向与客户端生成.md"
+  ],
   "Agent": [
+    "Cinetic v3：面向编码智能体的电影级动效工具.md",
+    "Harness² 递归智能体优化框架.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-    "MengTo Agent Skills 开源技能库.md",
-    "Scenario Agent Skills 多模态创作技能库.md",
+    "MengTo Skills AI 代理技能库.md",
+    "Pi：可扩展的 AI Agent 工具包.md",
+    "Transitions.dev：CSS 动效与 Agent 工具链.md",
+    "UI UX Pro Max v2 设计系统生成指南.md",
+    "anarlog：本地优先的开源 AI 会议笔记.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+    "google skills：Google 官方 Agent Skills 技能库.md",
+    "jcode：Rust 并行 Coding Agent 框架.md",
     "用 OpenClaw 搭建个人股票分析 Agent.md",
     "用OpenClaw搭建个人股票分析Agent.md"
   ],
@@ -133,6 +151,12 @@
   "CRS税务": [
     "新加坡学生签作为海外金融账户入口.md"
   ],
+  "CSS动效": [
+    "Transitions.dev：CSS 动效与 Agent 工具链.md"
+  ],
+  "CSS框架": [
+    "Bootstrap 6 项目与使用概览.md"
+  ],
   "CoCo助手": [
     "预期股息率投资助手CoCo：自动化解决股息率追踪与买点提醒.md"
   ],
@@ -189,14 +213,14 @@
   "GitHub开源": [
     "个人趋势跟踪量化交易系统七年实践.md"
   ],
-  "Home Assistant": [
-    "TECHO5：将 Echo 改造成 Home Assistant 终端.md"
+  "Google Cloud": [
+    "google skills：Google 官方 Agent Skills 技能库.md"
   ],
   "KDJ": [
     "Qbot 量化交易平台与均线类策略实现.md"
   ],
   "KVCache": [
-    "DeepSeek 3FS 架构与实践.md"
+    "DeepSeek 3FS 分布式文件系统.md"
   ],
   "Kronos": [
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
@@ -217,10 +241,9 @@
     "Qbot 量化交易平台与均线类策略实现.md"
   ],
   "MCP": [
-    "Agentic Awesome Skills 与 AAS Core.md",
+    "Agentic Awesome Skills 技能库与 AAS Core.md",
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "Knolo 可验证 AI 知识运行时.md",
-    "Scenario Agent Skills 多模态创作技能库.md"
+    "google skills：Google 官方 Agent Skills 技能库.md"
   ],
   "MR Dang": [
     "知乎与支付宝开源投资博主汇总与抄作业哲学.md"
@@ -261,8 +284,7 @@
   ],
   "Rust": [
     "Wealthfolio：本地优先的个人财务追踪开源工具.md",
-    "anarlog：本地优先的开源 AI 会议笔记工具.md",
-    "jcode 高性能多智能体编码代理.md"
+    "jcode：Rust 并行 Coding Agent 框架.md"
   ],
   "SaaS变现": [
     "AI 副业变现方法与资源地图.md"
@@ -271,10 +293,17 @@
     "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md"
   ],
   "Three.js": [
-    "MengTo Agent Skills 开源技能库.md"
+    "MengTo Skills AI 代理技能库.md"
   ],
   "Transformer": [
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
+  ],
+  "TypeScript": [
+    "Pi：可扩展的 AI Agent 工具包.md",
+    "Vite 现代前端开发与构建工具.md"
+  ],
+  "UI设计": [
+    "UI UX Pro Max v2 设计系统生成指南.md"
   ],
   "V2EX": [
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
@@ -443,9 +472,6 @@
   "人事变动": [
     "散户低价国企股的舆情调研与人事博弈策略.md"
   ],
-  "人体建模": [
-    "GNM 参数化人体模型生态.md"
-  ],
   "人口结构": [
     "时代十字路口：日德美对东大的经济警示.md"
   ],
@@ -461,6 +487,9 @@
   "人情世故": [
     "县城产业兴衰研究与差异化经营案例.md",
     "县城产业兴衰研究法与多元商业逻辑.md"
+  ],
+  "人脸交换": [
+    "Deep-Live-Cam 实时换脸项目概览.md"
   ],
   "仓位管理": [
     "A股平台突破实战策略.md",
@@ -494,15 +523,24 @@
   "代操盘教训": [
     "散户投资的人性困境：追涨杀跌与代操盘教训.md"
   ],
+  "代码审查": [
+    "OpenCodeReview 混合架构代码审查.md"
+  ],
   "代码审计": [
     "Cloudflare 多阶段安全审计 Skill.md",
-    "OpenHack 本地 AI 安全扫描与渗透测试.md"
+    "OpenHack 本地 AI 代码审计与渗透测试工具.md"
+  ],
+  "代码生成": [
+    "Reverse API Engineer 网站流量逆向与客户端生成.md"
+  ],
+  "代码质量": [
+    "OpenCodeReview 混合架构代码审查.md"
   ],
   "价值投资": [
     "价值投资.md"
   ],
   "会议笔记": [
-    "anarlog：本地优先的开源 AI 会议笔记工具.md"
+    "anarlog：本地优先的开源 AI 会议笔记.md"
   ],
   "估值": [
     "A股本轮牛市的内外部结构与板块轮动节奏.md",
@@ -578,7 +616,7 @@
     "K线圆弧角度理论 金融市场的半圆数学.md"
   ],
   "分布式文件系统": [
-    "DeepSeek 3FS 架构与实践.md"
+    "DeepSeek 3FS 分布式文件系统.md"
   ],
   "分散持仓": [
     "沃尔特·施洛斯：普通人可复制的价值投资大师.md"
@@ -592,8 +630,16 @@
   "创业思考": [
     "县城产业兴衰研究法与多元商业逻辑.md"
   ],
+  "前端工程化": [
+    "Vite 现代前端开发与构建工具.md"
+  ],
+  "前端开发": [
+    "Bootstrap 6 项目与使用概览.md",
+    "Transitions.dev：CSS 动效与 Agent 工具链.md",
+    "Vite 现代前端开发与构建工具.md"
+  ],
   "动效设计": [
-    "Cinetic v3：编码代理驱动的动效设计工作流.md"
+    "Cinetic v3：面向编码智能体的电影级动效工具.md"
   ],
   "区块链": [
     "Bitcoin Core 开发与测试体系.md",
@@ -626,7 +672,7 @@
   "县域经济": [
     "县城产业兴衰研究法与多元商业逻辑.md"
   ],
-  "参数化模型": [
+  "参数化统计模型": [
     "GNM 参数化人体模型生态.md"
   ],
   "反弹与反转": [
@@ -657,6 +703,9 @@
   ],
   "哈利布朗": [
     "改良版永久投资组合 五资产等权配置方案.md"
+  ],
+  "响应式设计": [
+    "Bootstrap 6 项目与使用概览.md"
   ],
   "商业思维": [
     "县城产业兴衰研究与差异化经营案例.md"
@@ -842,14 +891,10 @@
     "科技股B浪反弹前的仓位与盘面复盘.md"
   ],
   "多智能体": [
+    "Harness² 递归智能体优化框架.md",
+    "NOCA：隔离式计算机使用代理实验框架.md",
     "TradingAgents 多智能体金融交易框架.md",
-    "jcode 高性能多智能体编码代理.md"
-  ],
-  "多模态生成": [
-    "Scenario Agent Skills 多模态创作技能库.md"
-  ],
-  "大模型推理": [
-    "DeepSeek 3FS 架构与实践.md"
+    "jcode：Rust 并行 Coding Agent 框架.md"
   ],
   "大盘股": [
     "矿股永续增长与大盘低估的本质.md",
@@ -862,6 +907,8 @@
     "AI 时代个人量化交易可行路径与核心铁律.md",
     "AI时代个人量化生存指南.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+    "OpenCodeReview 混合架构代码审查.md",
+    "Pi：可扩展的 AI Agent 工具包.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
   ],
   "大额存单": [
@@ -1011,51 +1058,58 @@
   "应用商店合规": [
     "移动应用商店合规预提交检查.md"
   ],
+  "开发工具": [
+    "Pi：可扩展的 AI Agent 工具包.md"
+  ],
   "开源博主": [
     "知乎开源投资博主跟单指南.md"
   ],
-  "开源固件": [
-    "TECHO5：将 Echo 改造成 Home Assistant 终端.md"
-  ],
   "开源项目": [
     "AI 副业变现方法与资源地图.md",
-    "Agentic Awesome Skills 与 AAS Core.md",
+    "Agentic Awesome Skills 技能库与 AAS Core.md",
     "Bitcoin Core 开发与测试体系.md",
-    "Cinetic v3：编码代理驱动的动效设计工作流.md",
+    "Bootstrap 6 项目与使用概览.md",
+    "Cinetic v3：面向编码智能体的电影级动效工具.md",
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
     "Decepticon 自主红队代理架构与评估.md",
-    "DeepSeek 3FS 架构与实践.md",
+    "Deep-Live-Cam 实时换脸项目概览.md",
+    "DeepSeek 3FS 分布式文件系统.md",
     "ECC：AI 编程代理工程系统.md",
     "GNM 参数化人体模型生态.md",
+    "Harness² 递归智能体优化框架.md",
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "Knolo 可验证 AI 知识运行时.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-    "MengTo Agent Skills 开源技能库.md",
+    "MengTo Skills AI 代理技能库.md",
+    "NOCA：隔离式计算机使用代理实验框架.md",
     "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
     "OpenBot：自托管 AI 同事平台.md",
-    "OpenHack 本地 AI 安全扫描与渗透测试.md",
+    "OpenCodeReview 混合架构代码审查.md",
+    "OpenHack 本地 AI 代码审计与渗透测试工具.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+    "Pi：可扩展的 AI Agent 工具包.md",
     "Qbot 开源量化交易平台与经典技术指标策略实现.md",
     "Qbot 开源量化交易闭环系统.md",
     "Qbot 量化交易平台与均线类策略实现.md",
-    "Scenario Agent Skills 多模态创作技能库.md",
+    "Reverse API Engineer 网站流量逆向与客户端生成.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
     "Sure 开源个人理财应用.md",
-    "TECHO5：将 Echo 改造成 Home Assistant 终端.md",
     "TradingAgents 多智能体金融交易框架.md",
+    "Transitions.dev：CSS 动效与 Agent 工具链.md",
     "Trivy 开源一体化安全扫描器.md",
+    "UI UX Pro Max v2 设计系统生成指南.md",
     "Vibe-Trading 个人量化交易智能体.md",
-    "VoiceStudio：完全本地化的开源 AI 语音工作室.md",
+    "Vite 现代前端开发与构建工具.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md",
     "World Monitor 开源全球态势感知平台.md",
-    "anarlog：本地优先的开源 AI 会议笔记工具.md",
+    "anarlog：本地优先的开源 AI 会议笔记.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-    "jcode 高性能多智能体编码代理.md",
+    "google skills：Google 官方 Agent Skills 技能库.md",
+    "jcode：Rust 并行 Coding Agent 框架.md",
     "openpilot 开源机器人操作系统.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "移动应用商店合规预提交检查.md",
@@ -1161,6 +1215,9 @@
     "超跌反弹战法：30日均线偏离度筛选与地天板操作.md",
     "趋势与反转：交易者必须敬畏惯性.md",
     "趋势与反转：先顺势后反转的交易纪律.md"
+  ],
+  "技能库": [
+    "Agentic Awesome Skills 技能库与 AAS Core.md"
   ],
   "抄作业": [
     "散户炒股简化框架：看宏观、抄基金经理作业.md",
@@ -1400,6 +1457,9 @@
     "无脑执行投资策略：三段式仓位管理法.md",
     "极简化投资策略 年线触M5与巨无霸回撤建仓.md"
   ],
+  "无障碍": [
+    "UI UX Pro Max v2 设计系统生成指南.md"
+  ],
   "日本经验": [
     "央行放水为何引发通缩：中日美三种应对模式的对比与启示.md"
   ],
@@ -1412,14 +1472,8 @@
   "智能体平台": [
     "OpenBot：自托管 AI 同事平台.md"
   ],
-  "智能体技能": [
-    "Agentic Awesome Skills 与 AAS Core.md"
-  ],
   "智能体框架": [
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md"
-  ],
-  "智能家居": [
-    "TECHO5：将 Echo 改造成 Home Assistant 终端.md"
   ],
   "智能网格": [
     "ETF 网格交易实战：标的选择、不对称网格与费率优势.md"
@@ -1433,10 +1487,10 @@
   "本地优先": [
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md",
-    "anarlog：本地优先的开源 AI 会议笔记工具.md"
+    "anarlog：本地优先的开源 AI 会议笔记.md"
   ],
   "本地部署": [
-    "VoiceStudio：完全本地化的开源 AI 语音工作室.md"
+    "OpenHack 本地 AI 代码审计与渗透测试工具.md"
   ],
   "本金安全": [
     "20万现金的阶梯式资产配置方案.md"
@@ -1461,6 +1515,9 @@
     "A股散户投资策略与ETF及板块标的梳理.md",
     "A股本轮牛市的内外部结构与板块轮动节奏.md",
     "股票投资中的周期研究与自学路径.md"
+  ],
+  "构建工具": [
+    "Vite 现代前端开发与构建工具.md"
   ],
   "标普500": [
     "ETF懒人组合实战 中美港三地红利配置.md",
@@ -1523,6 +1580,9 @@
     "沃尔特·施洛斯 简单可复制的价值投资大师.md",
     "沃尔特·施洛斯：普通人可复制的价值投资大师.md"
   ],
+  "沙箱安全": [
+    "NOCA：隔离式计算机使用代理实验框架.md"
+  ],
   "沙箱隔离": [
     "OpenShell 自主 AI 智能体安全运行时.md"
   ],
@@ -1568,9 +1628,12 @@
     "涨停板操盘密码：10种形态的主力意图与留走策略.md",
     "游资庄家的真实赚钱逻辑.md"
   ],
+  "深度伪造": [
+    "Deep-Live-Cam 实时换脸项目概览.md"
+  ],
   "渗透测试": [
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "OpenHack 本地 AI 安全扫描与渗透测试.md"
+    "OpenHack 本地 AI 代码审计与渗透测试工具.md"
   ],
   "港股": [
     "ETF懒人组合实战 中美港三地红利配置.md",
@@ -1578,7 +1641,7 @@
     "高股息ETF精选清单：按分红频率分层配置.md"
   ],
   "游戏开发": [
-    "MengTo Agent Skills 开源技能库.md"
+    "MengTo Skills AI 代理技能库.md"
   ],
   "游资庄家": [
     "游资庄家的真实赚钱逻辑.md",
@@ -1730,9 +1793,6 @@
   "移动应用": [
     "移动应用商店合规预提交检查.md"
   ],
-  "程序化视频": [
-    "Cinetic v3：编码代理驱动的动效设计工作流.md"
-  ],
   "穷人翻身": [
     "穷人翻身的最大可能性：用30万存款撬动财务自由.md",
     "穷人翻身路径：以30万为起点的财富自由策略.md"
@@ -1763,7 +1823,6 @@
     "国产科技主升浪在即，锂电五月迎加速段.md"
   ],
   "管理": [
-    "Knolo 可验证 AI 知识运行时.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "大跌复盘三件事与组合沙箱工具.md",
     "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1801,16 +1860,11 @@
   "经验分享": [
     "知乎高资金量交易者推荐三人.md"
   ],
-  "编码代理": [
-    "Cinetic v3：编码代理驱动的动效设计工作流.md",
-    "jcode 高性能多智能体编码代理.md"
-  ],
   "网络安全": [
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
     "Decepticon 自主红队代理架构与评估.md",
-    "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "OpenHack 本地 AI 安全扫描与渗透测试.md"
+    "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
   ],
   "美股": [
     "无脑执行投资策略：三段式仓位管理法.md",
@@ -1872,6 +1926,7 @@
     "Decepticon 自主红队代理架构与评估.md"
   ],
   "自动化": [
+    "Reverse API Engineer 网站流量逆向与客户端生成.md",
     "用 OpenClaw 搭建个人股票分析 Agent.md",
     "用OpenClaw搭建个人股票分析Agent.md",
     "移动应用商店合规预提交检查.md",
@@ -1924,6 +1979,12 @@
   "见顶信号": [
     "牛市见顶信号对比框架 2015 vs 2025.md"
   ],
+  "视频生成": [
+    "Cinetic v3：面向编码智能体的电影级动效工具.md"
+  ],
+  "计算机操作": [
+    "NOCA：隔离式计算机使用代理实验框架.md"
+  ],
   "计算机视觉": [
     "GNM 参数化人体模型生态.md"
   ],
@@ -1939,11 +2000,8 @@
   "认知迭代": [
     "股票投资的学习门槛与能力自检.md"
   ],
-  "语音克隆": [
-    "VoiceStudio：完全本地化的开源 AI 语音工作室.md"
-  ],
-  "语音合成": [
-    "VoiceStudio：完全本地化的开源 AI 语音工作室.md"
+  "设计系统": [
+    "UI UX Pro Max v2 设计系统生成指南.md"
   ],
   "读书笔记": [
     "索罗斯与金融炼金术的阅读感受.md",
@@ -2141,6 +2199,9 @@
     "超跌反弹战法：30日均线偏离度筛选与地天板操作.md",
     "锂矿禁令与世界杯题材投资机会梳理.md"
   ],
+  "递归优化": [
+    "Harness² 递归智能体优化框架.md"
+  ],
   "通缩": [
     "中国房价与债务周期：顶部不可维持的底层逻辑.md"
   ],
@@ -2261,6 +2322,9 @@
   ],
   "阶层跨越": [
     "穷富差距的本质：时间、砸钱与使用权的三重分野.md"
+  ],
+  "隐私安全": [
+    "anarlog：本地优先的开源 AI 会议笔记.md"
   ],
   "雪球网": [
     "沃尔特·施洛斯 简单可复制的价值投资大师.md"

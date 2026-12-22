@@ -3,7 +3,7 @@ title: Decepticon 自主红队代理架构与评估
 source: raw_20261208_233124_0d8aff09
 source_url: https://github.com/BitterSecurity/Decepticon
 created: '2026-12-08'
-updated: '2026-12-21'
+updated: '2026-12-22'
 tags:
 - 开源项目
 - AI
@@ -23,7 +23,7 @@ related:
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - OpenBot：自托管 AI 同事平台
-- OpenHack 本地 AI 安全扫描与渗透测试
+- openpilot 开源机器人操作系统
 ---
 
 # Decepticon 自主红队代理架构与评估
@@ -138,4 +138,4 @@ Decepticon 适合经授权的内部红队演练、完整攻击链验证、紫队
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[OpenBot：自托管 AI 同事平台]]
-- [[OpenHack 本地 AI 安全扫描与渗透测试]]
+- [[openpilot 开源机器人操作系统]]

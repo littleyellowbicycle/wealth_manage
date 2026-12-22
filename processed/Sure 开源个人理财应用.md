@@ -3,7 +3,7 @@ title: Sure 开源个人理财应用
 source: raw_20261110_233132_692bb41e
 source_url: https://github.com/we-promise/sure
 created: '2026-11-10'
-updated: '2026-12-21'
+updated: '2026-12-22'
 tags:
 - 开源项目
 - 个人理财
@@ -16,13 +16,13 @@ related:
 - Kronos：面向金融K线序列的首个开源基础模型
 - World Monitor 开源全球态势感知平台
 - Wealthfolio：本地优先的个人财务追踪开源工具
-- anarlog：本地优先的开源 AI 会议笔记工具
+- anarlog：本地优先的开源 AI 会议笔记
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
-- MengTo Agent Skills 开源技能库
 - openpilot 开源机器人操作系统
 - Vibe-Trading 个人量化交易智能体
-- VoiceStudio：完全本地化的开源 AI 语音工作室
+- 移动应用商店合规预提交检查
+- Agentic Awesome Skills 技能库与 AAS Core
 ---
 
 # Sure 开源个人理财应用
@@ -109,10 +109,10 @@ Sure 已被明确描述为数据密集型应用，复杂请求可能出现性能
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
 - [[World Monitor 开源全球态势感知平台]]
 - [[Wealthfolio：本地优先的个人财务追踪开源工具]]
-- [[anarlog：本地优先的开源 AI 会议笔记工具]]
+- [[anarlog：本地优先的开源 AI 会议笔记]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[MengTo Agent Skills 开源技能库]]
 - [[openpilot 开源机器人操作系统]]
 - [[Vibe-Trading 个人量化交易智能体]]
-- [[VoiceStudio：完全本地化的开源 AI 语音工作室]]
+- [[移动应用商店合规预提交检查]]
+- [[Agentic Awesome Skills 技能库与 AAS Core]]

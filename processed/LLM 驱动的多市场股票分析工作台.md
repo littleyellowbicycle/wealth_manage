@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-21'
+updated: '2026-12-22'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- MengTo Agent Skills 开源技能库
-- Scenario Agent Skills 多模态创作技能库
-- 用 OpenClaw 搭建个人股票分析 Agent
-- 用OpenClaw搭建个人股票分析Agent
-- Cinetic v3：编码代理驱动的动效设计工作流
-- HexStrike AI：MCP 驱动的渗透测试自动化平台
-- LLM辅助量化交易 daily_stock_analysis 11策略解析
-- NVIDIA garak：LLM 漏洞扫描与红队测试框架
-- Agentic Awesome Skills 与 AAS Core
+- anarlog：本地优先的开源 AI 会议笔记
+- Cinetic v3：面向编码智能体的电影级动效工具
+- google skills：Google 官方 Agent Skills 技能库
+- Harness² 递归智能体优化框架
+- jcode：Rust 并行 Coding Agent 框架
+- MengTo Skills AI 代理技能库
+- Pi：可扩展的 AI Agent 工具包
+- Transitions.dev：CSS 动效与 Agent 工具链
+- UI UX Pro Max v2 设计系统生成指南
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[MengTo Agent Skills 开源技能库]]
-- [[Scenario Agent Skills 多模态创作技能库]]
-- [[用 OpenClaw 搭建个人股票分析 Agent]]
-- [[用OpenClaw搭建个人股票分析Agent]]
-- [[Cinetic v3：编码代理驱动的动效设计工作流]]
-- [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
-- [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
-- [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
-- [[Agentic Awesome Skills 与 AAS Core]]
+- [[anarlog：本地优先的开源 AI 会议笔记]]
+- [[Cinetic v3：面向编码智能体的电影级动效工具]]
+- [[google skills：Google 官方 Agent Skills 技能库]]
+- [[Harness² 递归智能体优化框架]]
+- [[jcode：Rust 并行 Coding Agent 框架]]
+- [[MengTo Skills AI 代理技能库]]
+- [[Pi：可扩展的 AI Agent 工具包]]
+- [[Transitions.dev：CSS 动效与 Agent 工具链]]
+- [[UI UX Pro Max v2 设计系统生成指南]]
