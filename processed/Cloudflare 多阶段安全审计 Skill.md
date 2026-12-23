@@ -3,7 +3,7 @@ title: Cloudflare 多阶段安全审计 Skill
 source: raw_20261020_233106_054929c5
 source_url: https://github.com/cloudflare/security-audit-skill
 created: '2026-10-20'
-updated: '2026-12-22'
+updated: '2026-12-23'
 tags:
 - 开源项目
 - AI
@@ -17,7 +17,7 @@ related:
 - Claude-BugHunter 开源安全技能包
 - Decepticon 自主红队代理架构与评估
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
-- OpenHack 本地 AI 代码审计与渗透测试工具
+- OpenHack：AI 安全扫描与授权渗透测试工具
 - OpenShell 自主 AI 智能体安全运行时
 - SkillSpector：AI Agent 技能安全扫描器
 - AI 副业变现方法与资源地图
@@ -99,7 +99,7 @@ Cloudflare 的 security-audit-skill 将编码代理编排成一套六阶段、�
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
-- [[OpenHack 本地 AI 代码审计与渗透测试工具]]
+- [[OpenHack：AI 安全扫描与授权渗透测试工具]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[AI 副业变现方法与资源地图]]

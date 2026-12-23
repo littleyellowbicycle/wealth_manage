@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-22'
+updated: '2026-12-23'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
+- Agentic Awesome Skills 与 AAS Core
 - anarlog：本地优先的开源 AI 会议笔记
-- Cinetic v3：面向编码智能体的电影级动效工具
-- google skills：Google 官方 Agent Skills 技能库
-- Harness² 递归智能体优化框架
-- jcode：Rust 并行 Coding Agent 框架
-- MengTo Skills AI 代理技能库
-- Pi：可扩展的 AI Agent 工具包
-- Transitions.dev：CSS 动效与 Agent 工具链
-- UI UX Pro Max v2 设计系统生成指南
+- Cinetic v3：用编码代理制作动态影片
+- Google Skills 开源技能库
+- jcode：Rust 高性能多智能体编程代理
+- MengTo Agent Skills 开源技能库
+- OpenCodeReview 混合式 AI 代码审查架构
+- OpenHack：AI 安全扫描与授权渗透测试工具
+- Pi 可扩展 AI Agent 工具链
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
+- [[Agentic Awesome Skills 与 AAS Core]]
 - [[anarlog：本地优先的开源 AI 会议笔记]]
-- [[Cinetic v3：面向编码智能体的电影级动效工具]]
-- [[google skills：Google 官方 Agent Skills 技能库]]
-- [[Harness² 递归智能体优化框架]]
-- [[jcode：Rust 并行 Coding Agent 框架]]
-- [[MengTo Skills AI 代理技能库]]
-- [[Pi：可扩展的 AI Agent 工具包]]
-- [[Transitions.dev：CSS 动效与 Agent 工具链]]
-- [[UI UX Pro Max v2 设计系统生成指南]]
+- [[Cinetic v3：用编码代理制作动态影片]]
+- [[Google Skills 开源技能库]]
+- [[jcode：Rust 高性能多智能体编程代理]]
+- [[MengTo Agent Skills 开源技能库]]
+- [[OpenCodeReview 混合式 AI 代码审查架构]]
+- [[OpenHack：AI 安全扫描与授权渗透测试工具]]
+- [[Pi 可扩展 AI Agent 工具链]]

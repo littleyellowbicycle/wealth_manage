@@ -3,7 +3,7 @@ title: TradingAgents 多智能体金融交易框架
 source: raw_20261025_233117_89ef9221
 source_url: https://github.com/TauricResearch/TradingAgents
 created: '2026-10-25'
-updated: '2026-12-22'
+updated: '2026-12-23'
 tags:
 - AI
 - 开源项目
@@ -15,14 +15,14 @@ note_type: content
 related:
 - Vibe-Trading 个人量化交易智能体
 - Kronos：面向金融K线序列的首个开源基础模型
-- Harness² 递归智能体优化框架
-- jcode：Rust 并行 Coding Agent 框架
-- NOCA：隔离式计算机使用代理实验框架
+- jcode：Rust 高性能多智能体编程代理
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- Cinetic v3：面向编码智能体的电影级动效工具
+- Harness² 递归智能体优化框架
+- NVIDIA NOCA 计算机操作智能体实验框架
 - NVIDIA garak：LLM 漏洞扫描与红队测试框架
 - OpenShell 自主 AI 智能体安全运行时
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
+- UI UX Pro Max 开源设计智能体技能
 ---
 
 # TradingAgents 多智能体金融交易框架
@@ -126,11 +126,11 @@ Python 中可调用 `TradingAgentsGraph().propagate()` 获得状态与决策，�
 ## 相关笔记
 - [[Vibe-Trading 个人量化交易智能体]]
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
-- [[Harness² 递归智能体优化框架]]
-- [[jcode：Rust 并行 Coding Agent 框架]]
-- [[NOCA：隔离式计算机使用代理实验框架]]
+- [[jcode：Rust 高性能多智能体编程代理]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[Cinetic v3：面向编码智能体的电影级动效工具]]
+- [[Harness² 递归智能体优化框架]]
+- [[NVIDIA NOCA 计算机操作智能体实验框架]]
 - [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
+- [[UI UX Pro Max 开源设计智能体技能]]

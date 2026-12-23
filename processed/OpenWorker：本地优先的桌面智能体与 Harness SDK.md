@@ -3,7 +3,7 @@ title: OpenWorker：本地优先的桌面智能体与 Harness SDK
 source: raw_20261204_233137_c8107f57
 source_url: https://github.com/andrewyng/openworker
 created: '2026-12-04'
-updated: '2026-12-22'
+updated: '2026-12-23'
 tags:
 - 开源项目
 - AI
@@ -14,6 +14,7 @@ status: processed
 note_type: content
 related:
 - anarlog：本地优先的开源 AI 会议笔记
+- Harness² 递归智能体优化框架
 - OpenShell 自主 AI 智能体安全运行时
 - 闲鱼 AI 智能监控系统
 - AI 副业变现方法与资源地图
@@ -22,7 +23,6 @@ related:
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - ECC：AI 编程代理工程系统
-- HexStrike AI：MCP 驱动的渗透测试自动化平台
 ---
 
 # OpenWorker：本地优先的桌面智能体与 Harness SDK
@@ -104,6 +104,7 @@ Desktop App 的本地服务器提供 25 个以上连接器，并统一访问文�
 
 ## 相关笔记
 - [[anarlog：本地优先的开源 AI 会议笔记]]
+- [[Harness² 递归智能体优化框架]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[闲鱼 AI 智能监控系统]]
 - [[AI 副业变现方法与资源地图]]
@@ -112,4 +113,3 @@ Desktop App 的本地服务器提供 25 个以上连接器，并统一访问文�
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[ECC：AI 编程代理工程系统]]
-- [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]

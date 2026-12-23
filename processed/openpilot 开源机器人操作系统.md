@@ -3,7 +3,7 @@ title: openpilot 开源机器人操作系统
 source: raw_20261217_233246_f15400e1
 source_url: https://github.com/commaai/openpilot
 created: '2026-12-17'
-updated: '2026-12-21'
+updated: '2026-12-23'
 tags:
 - AI
 - 开源项目

@@ -3,7 +3,7 @@ title: Wealthfolio：本地优先的个人财务追踪开源工具
 source: raw_20260710_162019_0d26dff2
 source_url: ''
 created: '2026-10-17'
-updated: '2026-12-22'
+updated: '2026-12-23'
 tags:
 - 开源项目
 - 资产配置
@@ -18,11 +18,11 @@ related:
 - Sure 开源个人理财应用
 - 知乎理财收藏夹：边城的个人理财资料汇总
 - 20万现金的阶梯式资产配置方案
-- jcode：Rust 并行 Coding Agent 框架
+- jcode：Rust 高性能多智能体编程代理
 - 普通人多元资产配置实战：分红底仓加风险平价增强
 - 普通人投资ETF的胜率逻辑与品种选择
 - 美股长线持仓为主、A股以指数ETF间接配置的实盘思路
-- Cinetic v3：面向编码智能体的电影级动效工具
+- Claude Trading Skills：个人投资者 AI 交易工作流
 ---
 
 # Wealthfolio：本地优先的个人财务追踪开源工具
@@ -61,8 +61,8 @@ related:
 - [[Sure 开源个人理财应用]]
 - [[知乎理财收藏夹：边城的个人理财资料汇总]]
 - [[20万现金的阶梯式资产配置方案]]
-- [[jcode：Rust 并行 Coding Agent 框架]]
+- [[jcode：Rust 高性能多智能体编程代理]]
 - [[普通人多元资产配置实战：分红底仓加风险平价增强]]
 - [[普通人投资ETF的胜率逻辑与品种选择]]
 - [[美股长线持仓为主、A股以指数ETF间接配置的实盘思路]]
-- [[Cinetic v3：面向编码智能体的电影级动效工具]]
+- [[Claude Trading Skills：个人投资者 AI 交易工作流]]
