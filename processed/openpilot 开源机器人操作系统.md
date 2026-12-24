@@ -3,7 +3,7 @@ title: openpilot 开源机器人操作系统
 source: raw_20261217_233246_f15400e1
 source_url: https://github.com/commaai/openpilot
 created: '2026-12-17'
-updated: '2026-12-23'
+updated: '2026-12-24'
 tags:
 - AI
 - 开源项目
@@ -23,7 +23,7 @@ related:
 - ECC：AI 编程代理工程系统
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
 - NVIDIA garak：LLM 漏洞扫描与红队测试框架
-- OpenBot：自托管 AI 同事平台
+- NVIDIA NOCA：隔离式计算机使用智能体实验框架
 ---
 
 # openpilot 开源机器人操作系统
@@ -121,4 +121,4 @@ openpilot 默认将驾驶数据上传至 comma.ai 的服务器，用户可通过
 - [[ECC：AI 编程代理工程系统]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
-- [[OpenBot：自托管 AI 同事平台]]
+- [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]

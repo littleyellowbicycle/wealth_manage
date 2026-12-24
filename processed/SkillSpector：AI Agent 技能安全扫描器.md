@@ -3,7 +3,7 @@ title: SkillSpector：AI Agent 技能安全扫描器
 source: raw_20261026_233111_d019ff65
 source_url: https://github.com/NVIDIA/SkillSpector
 created: '2026-10-26'
-updated: '2026-12-23'
+updated: '2026-12-24'
 tags:
 - AI
 - 开源项目
@@ -14,7 +14,6 @@ note_type: content
 related:
 - Claude-BugHunter 开源安全技能包
 - OpenShell 自主 AI 智能体安全运行时
-- Pi 可扩展 AI Agent 工具链
 - Trivy 开源一体化安全扫描器
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
@@ -22,6 +21,7 @@ related:
 - ECC：AI 编程代理工程系统
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
 - OpenBot：自托管 AI 同事平台
+- 闲鱼 AI 智能监控系统
 ---
 
 # SkillSpector：AI Agent 技能安全扫描器
@@ -133,7 +133,6 @@ HTTP 模式没有内置身份认证，因此只允许绑定 `127.0.0.1` 或 `::1
 ## 相关笔记
 - [[Claude-BugHunter 开源安全技能包]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
-- [[Pi 可扩展 AI Agent 工具链]]
 - [[Trivy 开源一体化安全扫描器]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
@@ -141,3 +140,4 @@ HTTP 模式没有内置身份认证，因此只允许绑定 `127.0.0.1` 或 `::1
 - [[ECC：AI 编程代理工程系统]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[OpenBot：自托管 AI 同事平台]]
+- [[闲鱼 AI 智能监控系统]]

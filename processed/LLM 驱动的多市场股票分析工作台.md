@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-23'
+updated: '2026-12-24'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- Agentic Awesome Skills 与 AAS Core
-- anarlog：本地优先的开源 AI 会议笔记
-- Cinetic v3：用编码代理制作动态影片
-- Google Skills 开源技能库
-- jcode：Rust 高性能多智能体编程代理
-- MengTo Agent Skills 开源技能库
-- OpenCodeReview 混合式 AI 代码审查架构
-- OpenHack：AI 安全扫描与授权渗透测试工具
-- Pi 可扩展 AI Agent 工具链
+- Anthropic Agent Skills 开源技能库
+- Google Agent Skills 技术技能库
+- Horizon：个性化 AI 新闻简报系统
+- Monty：AI 代码安全沙箱
+- Pi：可扩展的开源 AI 智能体框架
+- T3 Code：编码代理统一控制平面
+- 用 OpenClaw 搭建个人股票分析 Agent
+- 用OpenClaw搭建个人股票分析Agent
+- HexStrike AI：MCP 驱动的渗透测试自动化平台
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[Agentic Awesome Skills 与 AAS Core]]
-- [[anarlog：本地优先的开源 AI 会议笔记]]
-- [[Cinetic v3：用编码代理制作动态影片]]
-- [[Google Skills 开源技能库]]
-- [[jcode：Rust 高性能多智能体编程代理]]
-- [[MengTo Agent Skills 开源技能库]]
-- [[OpenCodeReview 混合式 AI 代码审查架构]]
-- [[OpenHack：AI 安全扫描与授权渗透测试工具]]
-- [[Pi 可扩展 AI Agent 工具链]]
+- [[Anthropic Agent Skills 开源技能库]]
+- [[Google Agent Skills 技术技能库]]
+- [[Horizon：个性化 AI 新闻简报系统]]
+- [[Monty：AI 代码安全沙箱]]
+- [[Pi：可扩展的开源 AI 智能体框架]]
+- [[T3 Code：编码代理统一控制平面]]
+- [[用 OpenClaw 搭建个人股票分析 Agent]]
+- [[用OpenClaw搭建个人股票分析Agent]]
+- [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]

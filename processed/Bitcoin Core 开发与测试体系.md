@@ -3,7 +3,7 @@ title: Bitcoin Core 开发与测试体系
 source: raw_20261207_233114_2b2ca72d
 source_url: https://github.com/bitcoin/bitcoin
 created: '2026-12-07'
-updated: '2026-12-21'
+updated: '2026-12-24'
 tags:
 - 开源项目
 - 风险控制
@@ -21,8 +21,8 @@ related:
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - ECC：AI 编程代理工程系统
+- NVIDIA NOCA：隔离式计算机使用智能体实验框架
 - OpenBot：自托管 AI 同事平台
-- openpilot 开源机器人操作系统
 ---
 
 # Bitcoin Core 开发与测试体系
@@ -97,5 +97,5 @@ Bitcoin Core 采用 [[MIT 许可证]]，具体条款见仓库中的 `COPYING` �
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[ECC：AI 编程代理工程系统]]
+- [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]
 - [[OpenBot：自托管 AI 同事平台]]
-- [[openpilot 开源机器人操作系统]]

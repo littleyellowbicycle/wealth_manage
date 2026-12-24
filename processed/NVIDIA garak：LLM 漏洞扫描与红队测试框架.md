@@ -3,7 +3,7 @@ title: NVIDIA garak：LLM 漏洞扫描与红队测试框架
 source: raw_20261221_233155_e274d3ee
 source_url: https://github.com/NVIDIA/garak
 created: '2026-12-21'
-updated: '2026-12-23'
+updated: '2026-12-24'
 tags:
 - AI
 - 开源项目
@@ -14,6 +14,7 @@ status: processed
 note_type: content
 related:
 - Claude-BugHunter 开源安全技能包
+- NVIDIA NOCA：隔离式计算机使用智能体实验框架
 - Decepticon 自主红队代理架构与评估
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
 - AI 副业变现方法与资源地图
@@ -22,7 +23,6 @@ related:
 - ECC：AI 编程代理工程系统
 - OpenBot：自托管 AI 同事平台
 - openpilot 开源机器人操作系统
-- OpenShell 自主 AI 智能体安全运行时
 ---
 
 # NVIDIA garak：LLM 漏洞扫描与红队测试框架
@@ -152,6 +152,7 @@ garak 适合用于模型发布前的 [[LLM安全评估]]、护栏有效性验证
 
 ## 相关笔记
 - [[Claude-BugHunter 开源安全技能包]]
+- [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[AI 副业变现方法与资源地图]]
@@ -160,4 +161,3 @@ garak 适合用于模型发布前的 [[LLM安全评估]]、护栏有效性验证
 - [[ECC：AI 编程代理工程系统]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[openpilot 开源机器人操作系统]]
-- [[OpenShell 自主 AI 智能体安全运行时]]

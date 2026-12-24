@@ -3,7 +3,7 @@ title: Sure 开源个人理财应用
 source: raw_20261110_233132_692bb41e
 source_url: https://github.com/we-promise/sure
 created: '2026-11-10'
-updated: '2026-12-23'
+updated: '2026-12-24'
 tags:
 - 开源项目
 - 个人理财
@@ -17,12 +17,12 @@ related:
 - World Monitor 开源全球态势感知平台
 - Wealthfolio：本地优先的个人财务追踪开源工具
 - anarlog：本地优先的开源 AI 会议笔记
+- Anthropic Agent Skills 开源技能库
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
-- Google Skills 开源技能库
-- MengTo Agent Skills 开源技能库
+- LiteLLM 开源 AI 网关概览
 - openpilot 开源机器人操作系统
-- UI UX Pro Max 开源设计智能体技能
+- Orca 开源智能体开发工作台
 ---
 
 # Sure 开源个人理财应用
@@ -110,9 +110,9 @@ Sure 已被明确描述为数据密集型应用，复杂请求可能出现性能
 - [[World Monitor 开源全球态势感知平台]]
 - [[Wealthfolio：本地优先的个人财务追踪开源工具]]
 - [[anarlog：本地优先的开源 AI 会议笔记]]
+- [[Anthropic Agent Skills 开源技能库]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[Google Skills 开源技能库]]
-- [[MengTo Agent Skills 开源技能库]]
+- [[LiteLLM 开源 AI 网关概览]]
 - [[openpilot 开源机器人操作系统]]
-- [[UI UX Pro Max 开源设计智能体技能]]
+- [[Orca 开源智能体开发工作台]]
