@@ -3,7 +3,7 @@ title: Vibe-Trading 个人量化交易智能体
 source: raw_20261219_233210_66b1489c
 source_url: https://github.com/HKUDS/Vibe-Trading
 created: '2026-12-19'
-updated: '2026-12-24'
+updated: '2026-12-25'
 tags:
 - 开源项目
 - AI
@@ -16,12 +16,12 @@ related:
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Kronos：面向金融K线序列的首个开源基础模型
 - ETF网格交易实战：标的选择与策略优化
-- Gemini DemoLab 智能体技能库
 - NVIDIA NOCA：隔离式计算机使用智能体实验框架
 - OpenShell 自主 AI 智能体安全运行时
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
-- Orca 开源智能体开发工作台
-- Pi：可扩展的开源 AI 智能体框架
+- Sure 开源个人理财应用
+- UI UX Pro Max 开源设计智能 Skill
+- 闲鱼 AI 智能监控系统
 ---
 
 # Vibe-Trading 个人量化交易智能体
@@ -130,9 +130,9 @@ Vibe-Trading 由 HKUDS 开放，目标是让用户通过一个智能体完成从
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
 - [[ETF网格交易实战：标的选择与策略优化]]
-- [[Gemini DemoLab 智能体技能库]]
 - [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
-- [[Orca 开源智能体开发工作台]]
-- [[Pi：可扩展的开源 AI 智能体框架]]
+- [[Sure 开源个人理财应用]]
+- [[UI UX Pro Max 开源设计智能 Skill]]
+- [[闲鱼 AI 智能监控系统]]

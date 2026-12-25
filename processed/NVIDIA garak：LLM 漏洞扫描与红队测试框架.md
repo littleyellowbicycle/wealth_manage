@@ -3,7 +3,7 @@ title: NVIDIA garak：LLM 漏洞扫描与红队测试框架
 source: raw_20261221_233155_e274d3ee
 source_url: https://github.com/NVIDIA/garak
 created: '2026-12-21'
-updated: '2026-12-24'
+updated: '2026-12-25'
 tags:
 - AI
 - 开源项目
@@ -21,8 +21,8 @@ related:
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Cloudflare 多阶段安全审计 Skill
 - ECC：AI 编程代理工程系统
+- Monty：面向 AI 生成代码的 Rust 沙箱
 - OpenBot：自托管 AI 同事平台
-- openpilot 开源机器人操作系统
 ---
 
 # NVIDIA garak：LLM 漏洞扫描与红队测试框架
@@ -159,5 +159,5 @@ garak 适合用于模型发布前的 [[LLM安全评估]]、护栏有效性验证
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[ECC：AI 编程代理工程系统]]
+- [[Monty：面向 AI 生成代码的 Rust 沙箱]]
 - [[OpenBot：自托管 AI 同事平台]]
-- [[openpilot 开源机器人操作系统]]

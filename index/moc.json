@@ -281,49 +281,48 @@
     "开源项目": {
       "notes": [
         "AI 副业变现方法与资源地图.md",
-        "Anthropic Agent Skills 开源技能库.md",
+        "Agent Sprite Forge v1.0：AI 2D 游戏生成工作流.md",
+        "Anthropic Sandbox Runtime 架构与安全模型.md",
+        "Arman VPN 跨平台客户端概览.md",
         "Bitcoin Core 开发与测试体系.md",
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
+        "DSH Go 多终端 AI Agent 客户端与协作中枢.md",
         "Decepticon 自主红队代理架构与评估.md",
-        "Deep-Live-Cam 实时换脸项目.md",
         "ECC：AI 编程代理工程系统.md",
-        "Gemini DemoLab 智能体技能库.md",
-        "Google Agent Skills 技术技能库.md",
+        "Gemini DemoLab：Agent Skills 工具库.md",
         "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "Horizon：个性化 AI 新闻简报系统.md",
         "Kronos：面向金融K线序列的首个开源基础模型.md",
         "LLM 驱动的多市场股票分析工作台.md",
         "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "LiteLLM 开源 AI 网关概览.md",
-        "Monty：AI 代码安全沙箱.md",
+        "LiteLLM：统一百种大模型调用的开源 AI 网关.md",
+        "MLflow 开源 AI 工程平台.md",
+        "Monty：面向 AI 生成代码的 Rust 沙箱.md",
         "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
         "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
         "OpenBot：自托管 AI 同事平台.md",
-        "OpenCodeReview：确定性流水线驱动的 AI 代码审查.md",
-        "OpenIHU：沃尔沃 Sensus 车机开源生态.md",
+        "OpenCodeReview 混合架构 AI 代码审查.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenUI：生成式 UI 规范与跨端框架.md",
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Orca 开源智能体开发工作台.md",
-        "Pi：可扩展的开源 AI 智能体框架.md",
         "Qbot 开源量化交易平台与经典技术指标策略实现.md",
         "Qbot 开源量化交易闭环系统.md",
         "Qbot 量化交易平台与均线类策略实现.md",
-        "Reverse API Engineer 网页 API 逆向生成工具.md",
+        "Reverse API Engineer 网页 API 逆向工具.md",
         "SkillSpector：AI Agent 技能安全扫描器.md",
         "Sure 开源个人理财应用.md",
-        "T3 Code：编码代理统一控制平面.md",
+        "T3 Code：跨设备控制编码代理的开源控制平面.md",
         "TradingAgents 多智能体金融交易框架.md",
         "Trivy 开源一体化安全扫描器.md",
-        "UI UX Pro Max：AI 设计系统生成与主题迁移.md",
+        "UI UX Pro Max 开源设计智能 Skill.md",
         "Vibe-Trading 个人量化交易智能体.md",
         "Wealthfolio：本地优先的个人财务追踪开源工具.md",
         "World Monitor 开源全球态势感知平台.md",
-        "anarlog：本地优先的开源 AI 会议笔记.md",
         "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "dsh-TUI 多内核 AI 编程终端界面.md",
+        "echo-dot-assist 将旧 Echo 改造成本地语音卫星.md",
         "openpilot 开源机器人操作系统.md",
-        "prompts.chat 开源提示词与智能体平台.md",
         "七年自建趋势跟踪交易系统实战复盘.md",
         "移动应用商店合规预提交检查.md",
         "闲鱼 AI 智能监控系统.md"
@@ -331,9 +330,9 @@
       "subtopics": [
         "AI",
         "风险控制",
-        "Agent"
+        "量化交易"
       ],
-      "note_count": 47
+      "note_count": 46
     },
     "交易": {
       "notes": [
@@ -395,42 +394,41 @@
         "AI 供应链卡脖子环节投资框架.md",
         "AI 副业变现方法与资源地图.md",
         "AI供应链卡脖子环节挖掘框架.md",
-        "Anthropic Agent Skills 开源技能库.md",
+        "Agent Sprite Forge v1.0：AI 2D 游戏生成工作流.md",
+        "Anthropic Sandbox Runtime 架构与安全模型.md",
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
+        "DSH Go 多终端 AI Agent 客户端与协作中枢.md",
         "Decepticon 自主红队代理架构与评估.md",
-        "Deep-Live-Cam 实时换脸项目.md",
         "ECC：AI 编程代理工程系统.md",
-        "Gemini DemoLab 智能体技能库.md",
-        "Google Agent Skills 技术技能库.md",
+        "Gemini DemoLab：Agent Skills 工具库.md",
         "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "Horizon：个性化 AI 新闻简报系统.md",
         "Kronos：面向金融K线序列的首个开源基础模型.md",
         "LLM 驱动的多市场股票分析工作台.md",
-        "LiteLLM 开源 AI 网关概览.md",
-        "Monty：AI 代码安全沙箱.md",
+        "LiteLLM：统一百种大模型调用的开源 AI 网关.md",
+        "MLflow 开源 AI 工程平台.md",
+        "Monty：面向 AI 生成代码的 Rust 沙箱.md",
         "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
         "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
         "OpenBot：自托管 AI 同事平台.md",
-        "OpenCodeReview：确定性流水线驱动的 AI 代码审查.md",
+        "OpenCodeReview 混合架构 AI 代码审查.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenUI：生成式 UI 规范与跨端框架.md",
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Orca 开源智能体开发工作台.md",
-        "Pi：可扩展的开源 AI 智能体框架.md",
-        "Reverse API Engineer 网页 API 逆向生成工具.md",
+        "Reverse API Engineer 网页 API 逆向工具.md",
         "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
         "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
         "SkillSpector：AI Agent 技能安全扫描器.md",
         "Sure 开源个人理财应用.md",
-        "T3 Code：编码代理统一控制平面.md",
+        "T3 Code：跨设备控制编码代理的开源控制平面.md",
         "TradingAgents 多智能体金融交易框架.md",
-        "UI UX Pro Max：AI 设计系统生成与主题迁移.md",
+        "UI UX Pro Max 开源设计智能 Skill.md",
         "Vibe-Trading 个人量化交易智能体.md",
         "World Monitor 开源全球态势感知平台.md",
-        "anarlog：本地优先的开源 AI 会议笔记.md",
+        "dsh-TUI 多内核 AI 编程终端界面.md",
+        "echo-dot-assist 将旧 Echo 改造成本地语音卫星.md",
         "openpilot 开源机器人操作系统.md",
-        "prompts.chat 开源提示词与智能体平台.md",
         "移动应用商店合规预提交检查.md",
         "财报分析框架蒸馏为 AI Skill 的实践.md",
         "闲鱼 AI 智能监控系统.md"
@@ -438,9 +436,9 @@
       "subtopics": [
         "开源项目",
         "风险控制",
-        "Agent"
+        "交易"
       ],
-      "note_count": 42
+      "note_count": 41
     },
     "资产配置": {
       "notes": [
@@ -1023,27 +1021,6 @@
       ],
       "note_count": 13
     },
-    "Agent": {
-      "notes": [
-        "Anthropic Agent Skills 开源技能库.md",
-        "Google Agent Skills 技术技能库.md",
-        "Horizon：个性化 AI 新闻简报系统.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "Monty：AI 代码安全沙箱.md",
-        "Pi：可扩展的开源 AI 智能体框架.md",
-        "T3 Code：编码代理统一控制平面.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "用 OpenClaw 搭建个人股票分析 Agent.md",
-        "用OpenClaw搭建个人股票分析Agent.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "量化交易"
-      ],
-      "note_count": 11
-    },
     "主力行为": {
       "notes": [
         "A股主力操盘四阶段周期与散户陷阱.md",
@@ -1142,6 +1119,23 @@
       ],
       "note_count": 8
     },
+    "Agent": {
+      "notes": [
+        "DSH Go 多终端 AI Agent 客户端与协作中枢.md",
+        "Gemini DemoLab：Agent Skills 工具库.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "用 OpenClaw 搭建个人股票分析 Agent.md",
+        "用OpenClaw搭建个人股票分析Agent.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "量化交易",
+        "股票研究"
+      ],
+      "note_count": 7
+    },
     "筹码分布": {
       "notes": [
         "主力吸筹与洗筹的底层逻辑.md",
@@ -1236,21 +1230,6 @@
         "量化交易",
         "A股",
         "投资"
-      ],
-      "note_count": 5
-    },
-    "自动化": {
-      "notes": [
-        "Reverse API Engineer 网页 API 逆向生成工具.md",
-        "用 OpenClaw 搭建个人股票分析 Agent.md",
-        "用OpenClaw搭建个人股票分析Agent.md",
-        "移动应用商店合规预提交检查.md",
-        "预期股息率投资助手CoCo：自动化解决股息率追踪与买点提醒.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "OpenClaw"
       ],
       "note_count": 5
     },
@@ -1480,6 +1459,20 @@
       ],
       "note_count": 4
     },
+    "自动化": {
+      "notes": [
+        "用 OpenClaw 搭建个人股票分析 Agent.md",
+        "用OpenClaw搭建个人股票分析Agent.md",
+        "移动应用商店合规预提交检查.md",
+        "预期股息率投资助手CoCo：自动化解决股息率追踪与买点提醒.md"
+      ],
+      "subtopics": [
+        "OpenClaw",
+        "量化交易",
+        "Agent"
+      ],
+      "note_count": 4
+    },
     "知识付费": {
       "notes": [
         "2万元交易员付费课性价比存疑 B站免费资源更优.md",
@@ -1519,19 +1512,6 @@
       ],
       "note_count": 3
     },
-    "本地优先": {
-      "notes": [
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
-        "anarlog：本地优先的开源 AI 会议笔记.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "会议笔记"
-      ],
-      "note_count": 3
-    },
     "港股": {
       "notes": [
         "ETF懒人组合实战 中美港三地红利配置.md",
@@ -1555,19 +1535,6 @@
         "ETF",
         "定投",
         "投资"
-      ],
-      "note_count": 3
-    },
-    "MCP": {
-      "notes": [
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "LiteLLM 开源 AI 网关概览.md",
-        "prompts.chat 开源提示词与智能体平台.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "风险控制"
       ],
       "note_count": 3
     },
@@ -1815,6 +1782,30 @@
       ],
       "note_count": 2
     },
+    "沙箱隔离": {
+      "notes": [
+        "Anthropic Sandbox Runtime 架构与安全模型.md",
+        "OpenShell 自主 AI 智能体安全运行时.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "网络隔离"
+      ],
+      "note_count": 2
+    },
+    "MCP": {
+      "notes": [
+        "Anthropic Sandbox Runtime 架构与安全模型.md",
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "沙箱隔离"
+      ],
+      "note_count": 2
+    },
     "市场分析": {
       "notes": [
         "A股三次冲关4000点的逻辑变迁与策略比较.md",
@@ -1947,6 +1938,18 @@
       ],
       "note_count": 2
     },
+    "多智能体": {
+      "notes": [
+        "DSH Go 多终端 AI Agent 客户端与协作中枢.md",
+        "TradingAgents 多智能体金融交易框架.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "Agent"
+      ],
+      "note_count": 2
+    },
     "条件单": {
       "notes": [
         "ETF 网格交易实战：标的选择、不对称网格与费率优势.md",
@@ -1995,15 +1998,39 @@
       ],
       "note_count": 2
     },
+    "LLM安全": {
+      "notes": [
+        "Monty：面向 AI 生成代码的 Rust 沙箱.md",
+        "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "代码沙箱"
+      ],
+      "note_count": 2
+    },
     "Rust": {
       "notes": [
-        "Monty：AI 代码安全沙箱.md",
+        "Monty：面向 AI 生成代码的 Rust 沙箱.md",
         "Wealthfolio：本地优先的个人财务追踪开源工具.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "Agent"
+        "代码沙箱"
+      ],
+      "note_count": 2
+    },
+    "本地优先": {
+      "notes": [
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "风险控制"
       ],
       "note_count": 2
     },
@@ -2806,6 +2833,39 @@
       ],
       "note_count": 1
     },
+    "游戏开发": {
+      "notes": [
+        "Agent Sprite Forge v1.0：AI 2D 游戏生成工作流.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "像素艺术"
+      ],
+      "note_count": 1
+    },
+    "像素艺术": {
+      "notes": [
+        "Agent Sprite Forge v1.0：AI 2D 游戏生成工作流.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "游戏开发"
+      ],
+      "note_count": 1
+    },
+    "游戏美术生成": {
+      "notes": [
+        "Agent Sprite Forge v1.0：AI 2D 游戏生成工作流.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "游戏开发"
+      ],
+      "note_count": 1
+    },
     "卡脖子环节": {
       "notes": [
         "AI 供应链卡脖子环节投资框架.md"
@@ -2872,47 +2932,47 @@
       ],
       "note_count": 1
     },
-    "会议笔记": {
+    "网络隔离": {
       "notes": [
-        "anarlog：本地优先的开源 AI 会议笔记.md"
+        "Anthropic Sandbox Runtime 架构与安全模型.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "本地优先"
+        "沙箱隔离"
       ],
       "note_count": 1
     },
-    "隐私安全": {
+    "VPN客户端": {
       "notes": [
-        "anarlog：本地优先的开源 AI 会议笔记.md"
+        "Arman VPN 跨平台客户端概览.md"
       ],
       "subtopics": [
         "开源项目",
-        "AI",
-        "本地优先"
+        "网络代理",
+        "跨平台应用"
       ],
       "note_count": 1
     },
-    "Claude": {
+    "网络代理": {
       "notes": [
-        "Anthropic Agent Skills 开源技能库.md"
+        "Arman VPN 跨平台客户端概览.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "Agent"
+        "VPN客户端",
+        "跨平台应用"
       ],
       "note_count": 1
     },
-    "技能开发": {
+    "跨平台应用": {
       "notes": [
-        "Anthropic Agent Skills 开源技能库.md"
+        "Arman VPN 跨平台客户端概览.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "Agent"
+        "VPN客户端",
+        "网络代理"
       ],
       "note_count": 1
     },
@@ -3114,25 +3174,47 @@
       ],
       "note_count": 1
     },
-    "深度伪造": {
+    "跨平台客户端": {
       "notes": [
-        "Deep-Live-Cam 实时换脸项目.md"
+        "DSH Go 多终端 AI Agent 客户端与协作中枢.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "实时换脸"
+        "AI",
+        "Agent"
       ],
       "note_count": 1
     },
-    "实时换脸": {
+    "TUI": {
       "notes": [
-        "Deep-Live-Cam 实时换脸项目.md"
+        "dsh-TUI 多内核 AI 编程终端界面.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "深度伪造"
+        "AI",
+        "编程智能体"
+      ],
+      "note_count": 1
+    },
+    "编程智能体": {
+      "notes": [
+        "dsh-TUI 多内核 AI 编程终端界面.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "TUI"
+      ],
+      "note_count": 1
+    },
+    "插件生态": {
+      "notes": [
+        "dsh-TUI 多内核 AI 编程终端界面.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "TUI"
       ],
       "note_count": 1
     },
@@ -3144,6 +3226,39 @@
         "开源项目",
         "AI",
         "风险控制"
+      ],
+      "note_count": 1
+    },
+    "智能家居": {
+      "notes": [
+        "echo-dot-assist 将旧 Echo 改造成本地语音卫星.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "语音助手"
+      ],
+      "note_count": 1
+    },
+    "语音助手": {
+      "notes": [
+        "echo-dot-assist 将旧 Echo 改造成本地语音卫星.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "智能家居"
+      ],
+      "note_count": 1
+    },
+    "设备改造": {
+      "notes": [
+        "echo-dot-assist 将旧 Echo 改造成本地语音卫星.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "智能家居"
       ],
       "note_count": 1
     },
@@ -3189,42 +3304,20 @@
       ],
       "note_count": 1
     },
-    "Gemini": {
+    "深度研究": {
       "notes": [
-        "Gemini DemoLab 智能体技能库.md"
+        "Gemini DemoLab：Agent Skills 工具库.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "智能体技能"
-      ],
-      "note_count": 1
-    },
-    "智能体技能": {
-      "notes": [
-        "Gemini DemoLab 智能体技能库.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "Gemini"
+        "Agent"
       ],
       "note_count": 1
     },
     "前端设计": {
       "notes": [
-        "Gemini DemoLab 智能体技能库.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "Gemini"
-      ],
-      "note_count": 1
-    },
-    "Google Cloud": {
-      "notes": [
-        "Google Agent Skills 技术技能库.md"
+        "Gemini DemoLab：Agent Skills 工具库.md"
       ],
       "subtopics": [
         "AI",
@@ -3241,28 +3334,6 @@
         "AI",
         "开源项目",
         "风险控制"
-      ],
-      "note_count": 1
-    },
-    "新闻聚合": {
-      "notes": [
-        "Horizon：个性化 AI 新闻简报系统.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "Agent"
-      ],
-      "note_count": 1
-    },
-    "每日简报": {
-      "notes": [
-        "Horizon：个性化 AI 新闻简报系统.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "Agent"
       ],
       "note_count": 1
     },
@@ -3312,22 +3383,22 @@
     },
     "大模型网关": {
       "notes": [
-        "LiteLLM 开源 AI 网关概览.md"
+        "LiteLLM：统一百种大模型调用的开源 AI 网关.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
+        "开源项目",
         "模型路由"
       ],
       "note_count": 1
     },
     "模型路由": {
       "notes": [
-        "LiteLLM 开源 AI 网关概览.md"
+        "LiteLLM：统一百种大模型调用的开源 AI 网关.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
+        "开源项目",
         "大模型网关"
       ],
       "note_count": 1
@@ -3365,25 +3436,24 @@
       ],
       "note_count": 1
     },
-    "代码沙箱": {
+    "LLMOps": {
       "notes": [
-        "Monty：AI 代码安全沙箱.md"
+        "MLflow 开源 AI 工程平台.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "Agent"
+        "开源项目"
       ],
       "note_count": 1
     },
-    "LLM安全": {
+    "代码沙箱": {
       "notes": [
-        "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md"
+        "Monty：面向 AI 生成代码的 Rust 沙箱.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "风险控制"
+        "AI",
+        "LLM安全"
       ],
       "note_count": 1
     },
@@ -3444,7 +3514,7 @@
     },
     "代码审查": {
       "notes": [
-        "OpenCodeReview：确定性流水线驱动的 AI 代码审查.md"
+        "OpenCodeReview 混合架构 AI 代码审查.md"
       ],
       "subtopics": [
         "AI",
@@ -3455,7 +3525,7 @@
     },
     "软件工程": {
       "notes": [
-        "OpenCodeReview：确定性流水线驱动的 AI 代码审查.md"
+        "OpenCodeReview 混合架构 AI 代码审查.md"
       ],
       "subtopics": [
         "AI",
@@ -3464,47 +3534,14 @@
       ],
       "note_count": 1
     },
-    "CI/CD": {
+    "代码安全": {
       "notes": [
-        "OpenCodeReview：确定性流水线驱动的 AI 代码审查.md"
+        "OpenCodeReview 混合架构 AI 代码审查.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
         "代码审查"
-      ],
-      "note_count": 1
-    },
-    "沃尔沃": {
-      "notes": [
-        "OpenIHU：沃尔沃 Sensus 车机开源生态.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "Sensus",
-        "车机开发"
-      ],
-      "note_count": 1
-    },
-    "Sensus": {
-      "notes": [
-        "OpenIHU：沃尔沃 Sensus 车机开源生态.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "沃尔沃",
-        "车机开发"
-      ],
-      "note_count": 1
-    },
-    "车机开发": {
-      "notes": [
-        "OpenIHU：沃尔沃 Sensus 车机开源生态.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "沃尔沃",
-        "Sensus"
       ],
       "note_count": 1
     },
@@ -3530,17 +3567,6 @@
       ],
       "note_count": 1
     },
-    "沙箱隔离": {
-      "notes": [
-        "OpenShell 自主 AI 智能体安全运行时.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "风险控制"
-      ],
-      "note_count": 1
-    },
     "形式化验证": {
       "notes": [
         "OpenShell 自主 AI 智能体安全运行时.md"
@@ -3552,6 +3578,39 @@
       ],
       "note_count": 1
     },
+    "生成式UI": {
+      "notes": [
+        "OpenUI：生成式 UI 规范与跨端框架.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "流式渲染"
+      ],
+      "note_count": 1
+    },
+    "流式渲染": {
+      "notes": [
+        "OpenUI：生成式 UI 规范与跨端框架.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "生成式UI"
+      ],
+      "note_count": 1
+    },
+    "跨端开发": {
+      "notes": [
+        "OpenUI：生成式 UI 规范与跨端框架.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "生成式UI"
+      ],
+      "note_count": 1
+    },
     "智能体框架": {
       "notes": [
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md"
@@ -3560,28 +3619,6 @@
         "开源项目",
         "AI",
         "风险控制"
-      ],
-      "note_count": 1
-    },
-    "智能体编排": {
-      "notes": [
-        "Orca 开源智能体开发工作台.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "远程运行"
-      ],
-      "note_count": 1
-    },
-    "远程运行": {
-      "notes": [
-        "Orca 开源智能体开发工作台.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "智能体编排"
       ],
       "note_count": 1
     },
@@ -3629,39 +3666,6 @@
       ],
       "note_count": 1
     },
-    "编码智能体": {
-      "notes": [
-        "Pi：可扩展的开源 AI 智能体框架.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "Agent"
-      ],
-      "note_count": 1
-    },
-    "命令行工具": {
-      "notes": [
-        "Pi：可扩展的开源 AI 智能体框架.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "Agent"
-      ],
-      "note_count": 1
-    },
-    "提示词工程": {
-      "notes": [
-        "prompts.chat 开源提示词与智能体平台.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "MCP"
-      ],
-      "note_count": 1
-    },
     "GitHub": {
       "notes": [
         "Qbot 开源量化交易闭环系统.md"
@@ -3686,22 +3690,33 @@
     },
     "API逆向工程": {
       "notes": [
-        "Reverse API Engineer 网页 API 逆向生成工具.md"
+        "Reverse API Engineer 网页 API 逆向工具.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "HAR抓包"
+        "开源项目",
+        "浏览器抓包"
       ],
       "note_count": 1
     },
-    "HAR抓包": {
+    "浏览器抓包": {
       "notes": [
-        "Reverse API Engineer 网页 API 逆向生成工具.md"
+        "Reverse API Engineer 网页 API 逆向工具.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
+        "开源项目",
+        "API逆向工程"
+      ],
+      "note_count": 1
+    },
+    "代码生成": {
+      "notes": [
+        "Reverse API Engineer 网页 API 逆向工具.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
         "API逆向工程"
       ],
       "note_count": 1
@@ -3763,34 +3778,34 @@
     },
     "编码代理": {
       "notes": [
-        "T3 Code：编码代理统一控制平面.md"
+        "T3 Code：跨设备控制编码代理的开源控制平面.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "Agent"
+        "开发工具"
       ],
       "note_count": 1
     },
-    "远程开发": {
+    "开发工具": {
       "notes": [
-        "T3 Code：编码代理统一控制平面.md"
+        "T3 Code：跨设备控制编码代理的开源控制平面.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "Agent"
+        "编码代理"
       ],
       "note_count": 1
     },
-    "多智能体": {
+    "远程访问": {
       "notes": [
-        "TradingAgents 多智能体金融交易框架.md"
+        "T3 Code：跨设备控制编码代理的开源控制平面.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "交易"
+        "AI",
+        "编码代理"
       ],
       "note_count": 1
     },
@@ -3818,33 +3833,22 @@
     },
     "UI设计": {
       "notes": [
-        "UI UX Pro Max：AI 设计系统生成与主题迁移.md"
+        "UI UX Pro Max 开源设计智能 Skill.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
+        "开源项目",
         "设计系统"
       ],
       "note_count": 1
     },
     "设计系统": {
       "notes": [
-        "UI UX Pro Max：AI 设计系统生成与主题迁移.md"
+        "UI UX Pro Max 开源设计智能 Skill.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "UI设计"
-      ],
-      "note_count": 1
-    },
-    "无障碍设计": {
-      "notes": [
-        "UI UX Pro Max：AI 设计系统生成与主题迁移.md"
-      ],
-      "subtopics": [
         "开源项目",
-        "AI",
         "UI设计"
       ],
       "note_count": 1
@@ -6108,5 +6112,5 @@
       "note_count": 1
     }
   },
-  "last_rebuilt": "2026-12-24T23:50:50"
+  "last_rebuilt": "2026-12-25T23:42:48"
 }

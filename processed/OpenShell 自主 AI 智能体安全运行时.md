@@ -3,7 +3,7 @@ title: OpenShell 自主 AI 智能体安全运行时
 source: raw_20261023_233106_90e2b0e8
 source_url: https://github.com/NVIDIA/OpenShell
 created: '2026-10-23'
-updated: '2026-12-24'
+updated: '2026-12-25'
 tags:
 - 开源项目
 - AI
@@ -16,13 +16,13 @@ related:
 - SkillSpector：AI Agent 技能安全扫描器
 - 闲鱼 AI 智能监控系统
 - AI 副业变现方法与资源地图
+- Anthropic Sandbox Runtime 架构与安全模型
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - ECC：AI 编程代理工程系统
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
-- NVIDIA NOCA：隔离式计算机使用智能体实验框架
 ---
 
 # OpenShell 自主 AI 智能体安全运行时
@@ -134,10 +134,10 @@ OpenShell 特别适合需要读取业务文件、调用外部 API 或使用服�
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[闲鱼 AI 智能监控系统]]
 - [[AI 副业变现方法与资源地图]]
+- [[Anthropic Sandbox Runtime 架构与安全模型]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[ECC：AI 编程代理工程系统]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
-- [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]

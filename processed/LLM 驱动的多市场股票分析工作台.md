@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-24'
+updated: '2026-12-25'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- Anthropic Agent Skills 开源技能库
-- Google Agent Skills 技术技能库
-- Horizon：个性化 AI 新闻简报系统
-- Monty：AI 代码安全沙箱
-- Pi：可扩展的开源 AI 智能体框架
-- T3 Code：编码代理统一控制平面
+- DSH Go 多终端 AI Agent 客户端与协作中枢
+- Gemini DemoLab：Agent Skills 工具库
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
+- LLM辅助量化交易 daily_stock_analysis 11策略解析
+- NVIDIA garak：LLM 漏洞扫描与红队测试框架
+- Agent Sprite Forge v1.0：AI 2D 游戏生成工作流
+- AI 副业变现方法与资源地图
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[Anthropic Agent Skills 开源技能库]]
-- [[Google Agent Skills 技术技能库]]
-- [[Horizon：个性化 AI 新闻简报系统]]
-- [[Monty：AI 代码安全沙箱]]
-- [[Pi：可扩展的开源 AI 智能体框架]]
-- [[T3 Code：编码代理统一控制平面]]
+- [[DSH Go 多终端 AI Agent 客户端与协作中枢]]
+- [[Gemini DemoLab：Agent Skills 工具库]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
+- [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
+- [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
+- [[Agent Sprite Forge v1.0：AI 2D 游戏生成工作流]]
+- [[AI 副业变现方法与资源地图]]

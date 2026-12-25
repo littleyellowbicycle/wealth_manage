@@ -3,7 +3,7 @@ title: TradingAgents 多智能体金融交易框架
 source: raw_20261025_233117_89ef9221
 source_url: https://github.com/TauricResearch/TradingAgents
 created: '2026-10-25'
-updated: '2026-12-24'
+updated: '2026-12-25'
 tags:
 - AI
 - 开源项目
@@ -16,13 +16,13 @@ related:
 - Vibe-Trading 个人量化交易智能体
 - Kronos：面向金融K线序列的首个开源基础模型
 - Claude Trading Skills：个人投资者 AI 交易工作流
+- DSH Go 多终端 AI Agent 客户端与协作中枢
 - NVIDIA NOCA：隔离式计算机使用智能体实验框架
-- Pi：可扩展的开源 AI 智能体框架
-- Gemini DemoLab 智能体技能库
 - NVIDIA garak：LLM 漏洞扫描与红队测试框架
 - OpenShell 自主 AI 智能体安全运行时
+- OpenUI：生成式 UI 规范与跨端框架
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
-- Orca 开源智能体开发工作台
+- UI UX Pro Max 开源设计智能 Skill
 ---
 
 # TradingAgents 多智能体金融交易框架
@@ -127,10 +127,10 @@ Python 中可调用 `TradingAgentsGraph().propagate()` 获得状态与决策，�
 - [[Vibe-Trading 个人量化交易智能体]]
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
+- [[DSH Go 多终端 AI Agent 客户端与协作中枢]]
 - [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]
-- [[Pi：可扩展的开源 AI 智能体框架]]
-- [[Gemini DemoLab 智能体技能库]]
 - [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
+- [[OpenUI：生成式 UI 规范与跨端框架]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
-- [[Orca 开源智能体开发工作台]]
+- [[UI UX Pro Max 开源设计智能 Skill]]

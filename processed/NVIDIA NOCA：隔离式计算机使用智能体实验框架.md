@@ -3,7 +3,7 @@ title: NVIDIA NOCA：隔离式计算机使用智能体实验框架
 source: raw_20261224_233129_eec33491
 source_url: https://github.com/NVIDIA/NOCA
 created: '2026-12-24'
-updated: '2026-12-24'
+updated: '2026-12-25'
 tags:
 - AI
 - 开源项目
