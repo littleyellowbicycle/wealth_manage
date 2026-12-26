@@ -3,7 +3,7 @@ title: HexStrike AI：MCP 驱动的渗透测试自动化平台
 source: raw_20261219_233202_78b581e9
 source_url: https://github.com/0x4m4/hexstrike-ai
 created: '2026-12-19'
-updated: '2026-12-25'
+updated: '2026-12-26'
 tags:
 - AI
 - 开源项目
