@@ -3,7 +3,7 @@ title: Trivy 开源一体化安全扫描器
 source: raw_20261216_233157_280356ab
 source_url: https://github.com/aquasecurity/trivy
 created: '2026-12-16'
-updated: '2026-12-17'
+updated: '2026-12-27'
 tags:
 - 开源项目
 - 风险控制

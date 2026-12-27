@@ -12,50 +12,52 @@
     "AI 供应链卡脖子环节投资框架.md",
     "AI 副业变现方法与资源地图.md",
     "AI供应链卡脖子环节挖掘框架.md",
-    "Agent Sprite Forge：从主视觉到可玩 2D 游戏.md",
-    "Astryx：面向人类与 AI 智能体的开源设计系统.md",
-    "Claude Code Action 自动化 GitHub 协作.md",
+    "Agent Reach：AI Agent 多平台内容读取方案.md",
+    "Agent Sprite Forge 像素游戏资产生成工作流.md",
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
     "Decepticon 自主红队代理架构与评估.md",
     "ECC：AI 编程代理工程系统.md",
-    "Future AGI：自托管的 AI Agent 评测与可观测平台.md",
-    "Gemini DemoLab 智能体技能库.md",
+    "Gemini DemoLab 技能库.md",
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "Horizon：AI 新闻雷达与每日简报系统.md",
+    "Horizon 开源 AI 新闻雷达：基于处理配置档的每日简报生成器.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
-    "LinkedIn 营销 AI 技能套件.md",
-    "MinerU 4.5 复杂文档解析与 AI Agent 集成.md",
+    "Lusor：真实手机 AI Agent 自动化框架.md",
+    "MinerU 4.5：面向 AI Agent 的文档解析工具链.md",
     "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
+    "NVIDIA Warp：GPU 加速可微模拟框架.md",
     "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
     "OpenBot：自托管 AI 同事平台.md",
-    "OpenCodeReview 混合架构代码审查.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
-    "OpenUI：流式生成式 UI 框架.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-    "Reverse API Engineer 网站接口逆向与客户端生成.md",
+    "Pi Web 本地 Web 工作台.md",
     "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
     "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
-    "UI UX Pro Max：AI 设计系统生成器.md",
     "Vibe-Trading 个人量化交易智能体.md",
+    "Whisper 多语言语音识别与翻译指南.md",
     "World Monitor 开源全球态势感知平台.md",
+    "linkedin-skills 开源内容营销工作流.md",
     "openpilot 开源机器人操作系统.md",
     "移动应用商店合规预提交检查.md",
     "财报分析框架蒸馏为 AI Skill 的实践.md",
     "闲鱼 AI 智能监控系统.md"
   ],
-  "API逆向工程": [
-    "Reverse API Engineer 网站接口逆向与客户端生成.md"
-  ],
   "Agent": [
+    "Agent Reach：AI Agent 多平台内容读取方案.md",
+    "Agent Sprite Forge 像素游戏资产生成工作流.md",
+    "Gemini DemoLab 技能库.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+    "Lusor：真实手机 AI Agent 自动化框架.md",
+    "MinerU 4.5：面向 AI Agent 的文档解析工具链.md",
+    "Pi Web 本地 Web 工作台.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+    "linkedin-skills 开源内容营销工作流.md",
     "用 OpenClaw 搭建个人股票分析 Agent.md",
     "用OpenClaw搭建个人股票分析Agent.md"
   ],
@@ -135,10 +137,6 @@
   "CRS税务": [
     "新加坡学生签作为海外金融账户入口.md"
   ],
-  "Claude Code": [
-    "Claude Code Action 自动化 GitHub 协作.md",
-    "LinkedIn 营销 AI 技能套件.md"
-  ],
   "CoCo助手": [
     "预期股息率投资助手CoCo：自动化解决股息率追踪与买点提醒.md"
   ],
@@ -189,13 +187,17 @@
     "PB-ROE框架复现：GARP策略的量化实证.md",
     "PB-ROE框架复现：基于招商量化精选的GARP策略拆解.md"
   ],
+  "GPU计算": [
+    "NVIDIA Warp：GPU 加速可微模拟框架.md"
+  ],
   "GitHub": [
-    "Claude Code Action 自动化 GitHub 协作.md",
-    "Qbot 开源量化交易闭环系统.md",
-    "Rxinns 视频博物馆：失传网络视频存档项目.md"
+    "Qbot 开源量化交易闭环系统.md"
   ],
   "GitHub开源": [
     "个人趋势跟踪量化交易系统七年实践.md"
+  ],
+  "JavaScript": [
+    "Everything 开源软件替代项目.md"
   ],
   "KDJ": [
     "Qbot 量化交易平台与均线类策略实现.md"
@@ -207,14 +209,11 @@
     "K线圆弧角度分析的核心观点.md",
     "K线圆弧角度理论 金融市场的半圆数学.md"
   ],
-  "LLM可观测性": [
-    "Future AGI：自托管的 AI Agent 评测与可观测平台.md"
-  ],
   "LLM安全": [
     "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md"
   ],
   "LinkedIn营销": [
-    "LinkedIn 营销 AI 技能套件.md"
+    "linkedin-skills 开源内容营销工作流.md"
   ],
   "Linux.do": [
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
@@ -225,7 +224,9 @@
     "Qbot 量化交易平台与均线类策略实现.md"
   ],
   "MCP": [
-    "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
+    "Agent Reach：AI Agent 多平台内容读取方案.md",
+    "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+    "Lusor：真实手机 AI Agent 自动化框架.md"
   ],
   "MR Dang": [
     "知乎与支付宝开源投资博主汇总与抄作业哲学.md"
@@ -234,7 +235,7 @@
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
   ],
   "OCR": [
-    "MinerU 4.5 复杂文档解析与 AI Agent 集成.md"
+    "MinerU 4.5：面向 AI Agent 的文档解析工具链.md"
   ],
   "OpenClaw": [
     "用 OpenClaw 搭建个人股票分析 Agent.md",
@@ -268,10 +269,7 @@
     "股票投资中的周期研究与自学路径.md"
   ],
   "RSS": [
-    "Horizon：AI 新闻雷达与每日简报系统.md"
-  ],
-  "React": [
-    "Astryx：面向人类与 AI 智能体的开源设计系统.md"
+    "Horizon 开源 AI 新闻雷达：基于处理配置档的每日简报生成器.md"
   ],
   "Rust": [
     "Wealthfolio：本地优先的个人财务追踪开源工具.md"
@@ -285,8 +283,8 @@
   "Transformer": [
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
   ],
-  "UI设计": [
-    "UI UX Pro Max：AI 设计系统生成器.md"
+  "TypeScript": [
+    "Pi Web 本地 Web 工作台.md"
   ],
   "V2EX": [
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
@@ -400,9 +398,6 @@
     "AI 时代个人量化交易可行路径与核心铁律.md",
     "AI时代个人量化生存指南.md"
   ],
-  "互联网文化": [
-    "Rxinns 视频博物馆：失传网络视频存档项目.md"
-  ],
   "交易": [
     "2万元交易员付费课性价比存疑 B站免费资源更优.md",
     "BOLL短线两种高胜率策略与仓位管理.md",
@@ -506,14 +501,8 @@
   "代操盘教训": [
     "散户投资的人性困境：追涨杀跌与代操盘教训.md"
   ],
-  "代码审查": [
-    "OpenCodeReview 混合架构代码审查.md"
-  ],
   "代码审计": [
     "Cloudflare 多阶段安全审计 Skill.md"
-  ],
-  "代码生成": [
-    "Reverse API Engineer 网站接口逆向与客户端生成.md"
   ],
   "价值投资": [
     "价值投资.md"
@@ -565,7 +554,7 @@
     "比亚迪与海油双轮做T实战记录.md"
   ],
   "像素艺术": [
-    "Agent Sprite Forge：从主视觉到可玩 2D 游戏.md"
+    "Agent Sprite Forge 像素游戏资产生成工作流.md"
   ],
   "光互联": [
     "AI供应链卡脖子环节挖掘框架.md"
@@ -584,9 +573,6 @@
   "内容创作": [
     "知乎三位高价值投资内容创作者推荐.md",
     "股票付费内容的定价与价值审视.md"
-  ],
-  "内容工作流": [
-    "LinkedIn 营销 AI 技能套件.md"
   ],
   "内容归档": [
     "寒武纪的鳄鱼知乎文章合集.md"
@@ -609,11 +595,8 @@
   "创业思考": [
     "县城产业兴衰研究法与多元商业逻辑.md"
   ],
-  "前端工程": [
-    "Astryx：面向人类与 AI 智能体的开源设计系统.md"
-  ],
   "前端设计": [
-    "Gemini DemoLab 智能体技能库.md"
+    "Gemini DemoLab 技能库.md"
   ],
   "区块链": [
     "Bitcoin Core 开发与测试体系.md",
@@ -625,6 +608,9 @@
   "半导体": [
     "A股散户投资框架：ETF优先与独立择时.md",
     "A股题材投资逻辑与产业链选股框架.md"
+  ],
+  "单体仓库": [
+    "Everything 开源软件替代项目.md"
   ],
   "卡脖子": [
     "AI供应链卡脖子环节挖掘框架.md"
@@ -655,8 +641,8 @@
   "反身性理论": [
     "金融炼金术的智识真诚.md"
   ],
-  "可访问性": [
-    "UI UX Pro Max：AI 设计系统生成器.md"
+  "可微编程": [
+    "NVIDIA Warp：GPU 加速可微模拟框架.md"
   ],
   "可转债": [
     "低频量化投资：指标筛选结合条件单的极简框架.md"
@@ -1024,54 +1010,52 @@
   "应用商店合规": [
     "移动应用商店合规预提交检查.md"
   ],
-  "开发者工具": [
-    "OpenCodeReview 混合架构代码审查.md"
+  "开发工具": [
+    "Pi Web 本地 Web 工作台.md"
   ],
   "开源博主": [
     "知乎开源投资博主跟单指南.md"
   ],
   "开源项目": [
     "AI 副业变现方法与资源地图.md",
-    "Agent Sprite Forge：从主视觉到可玩 2D 游戏.md",
-    "Astryx：面向人类与 AI 智能体的开源设计系统.md",
+    "Agent Reach：AI Agent 多平台内容读取方案.md",
+    "Agent Sprite Forge 像素游戏资产生成工作流.md",
     "Bitcoin Core 开发与测试体系.md",
-    "Claude Code Action 自动化 GitHub 协作.md",
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
     "Decepticon 自主红队代理架构与评估.md",
     "ECC：AI 编程代理工程系统.md",
-    "Future AGI：自托管的 AI Agent 评测与可观测平台.md",
-    "Gemini DemoLab 智能体技能库.md",
-    "Google OR-Tools 组合优化工具集.md",
+    "Everything 开源软件替代项目.md",
+    "Gemini DemoLab 技能库.md",
+    "Google OR-Tools 组合优化工具套件.md",
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "Horizon：AI 新闻雷达与每日简报系统.md",
+    "Horizon 开源 AI 新闻雷达：基于处理配置档的每日简报生成器.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-    "LinkedIn 营销 AI 技能套件.md",
-    "MinerU 4.5 复杂文档解析与 AI Agent 集成.md",
+    "Lusor：真实手机 AI Agent 自动化框架.md",
+    "MinerU 4.5：面向 AI Agent 的文档解析工具链.md",
     "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
+    "NVIDIA Warp：GPU 加速可微模拟框架.md",
     "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
     "OpenBot：自托管 AI 同事平台.md",
-    "OpenCodeReview 混合架构代码审查.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
-    "OpenUI：流式生成式 UI 框架.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+    "Pi Web 本地 Web 工作台.md",
     "Qbot 开源量化交易平台与经典技术指标策略实现.md",
     "Qbot 开源量化交易闭环系统.md",
     "Qbot 量化交易平台与均线类策略实现.md",
-    "Reverse API Engineer 网站接口逆向与客户端生成.md",
-    "Rxinns 视频博物馆：失传网络视频存档项目.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
     "Trivy 开源一体化安全扫描器.md",
-    "UI UX Pro Max：AI 设计系统生成器.md",
     "Vibe-Trading 个人量化交易智能体.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md",
+    "Whisper 多语言语音识别与翻译指南.md",
     "World Monitor 开源全球态势感知平台.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+    "linkedin-skills 开源内容营销工作流.md",
     "openpilot 开源机器人操作系统.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "移动应用商店合规预提交检查.md",
@@ -1392,10 +1376,11 @@
   "数据": [
     "AI 时代个人量化交易可行路径与核心铁律.md",
     "AI时代个人量化生存指南.md",
+    "Agent Reach：AI Agent 多平台内容读取方案.md",
     "openpilot 开源机器人操作系统.md"
   ],
   "文档解析": [
-    "MinerU 4.5 复杂文档解析与 AI Agent 集成.md"
+    "MinerU 4.5：面向 AI Agent 的文档解析工具链.md"
   ],
   "新加坡": [
     "新加坡学生签作为海外金融账户入口.md"
@@ -1412,7 +1397,7 @@
     "国产科技主升浪在即，锂电五月迎加速段.md"
   ],
   "新闻聚合": [
-    "Horizon：AI 新闻雷达与每日简报系统.md"
+    "Horizon 开源 AI 新闻雷达：基于处理配置档的每日简报生成器.md"
   ],
   "方法论": [
     "知乎三位投资领域高影响力答主风格速览.md",
@@ -1432,14 +1417,10 @@
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
   ],
   "智能体安全": [
-    "Agent Sprite Forge：从主视觉到可玩 2D 游戏.md",
     "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md"
   ],
   "智能体平台": [
     "OpenBot：自托管 AI 同事平台.md"
-  ],
-  "智能体技能": [
-    "Gemini DemoLab 智能体技能库.md"
   ],
   "智能体框架": [
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md"
@@ -1508,7 +1489,6 @@
     "连跌反弹统计策略与1124建仓法.md"
   ],
   "模型评测": [
-    "Future AGI：自托管的 AI Agent 评测与可观测平台.md",
     "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md"
   ],
   "止损": [
@@ -1528,7 +1508,7 @@
     "支付宝基金投资四步法：选基、定投、止盈与实操建议.md"
   ],
   "每日简报": [
-    "Horizon：AI 新闻雷达与每日简报系统.md"
+    "Horizon 开源 AI 新闻雷达：基于处理配置档的每日简报生成器.md"
   ],
   "比亚迪": [
     "比亚迪与海油双轮做T实战记录.md"
@@ -1541,7 +1521,7 @@
     "矿股的永续增长与低估值悖论.md"
   ],
   "求解器": [
-    "Google OR-Tools 组合优化工具集.md"
+    "Google OR-Tools 组合优化工具套件.md"
   ],
   "沃伦·巴菲特": [
     "价值投资声誉困境与巴菲特的核心能力.md",
@@ -1575,9 +1555,6 @@
   "流动性": [
     "主力猎取的是流动性而非散户本身.md"
   ],
-  "流式渲染": [
-    "OpenUI：流式生成式 UI 框架.md"
-  ],
   "海外券商": [
     "新加坡野鸡大学套利：低成本获取海外金融账户的灰色路径.md"
   ],
@@ -1601,7 +1578,7 @@
     "游资庄家的真实赚钱逻辑.md"
   ],
   "深度研究": [
-    "Gemini DemoLab 智能体技能库.md"
+    "Gemini DemoLab 技能库.md"
   ],
   "渗透测试": [
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
@@ -1611,8 +1588,8 @@
     "懒人ETF组合：中港美红利三足鼎立配置法.md",
     "高股息ETF精选清单：按分红频率分层配置.md"
   ],
-  "游戏生成": [
-    "Agent Sprite Forge：从主视觉到可玩 2D 游戏.md"
+  "游戏开发": [
+    "Agent Sprite Forge 像素游戏资产生成工作流.md"
   ],
   "游资庄家": [
     "游资庄家的真实赚钱逻辑.md",
@@ -1646,6 +1623,9 @@
     "牛市的形成逻辑：三驾马车与全球规律.md",
     "牛市见顶信号对比框架 2015 vs 2025.md"
   ],
+  "物理仿真": [
+    "NVIDIA Warp：GPU 加速可微模拟框架.md"
+  ],
   "特征工程": [
     "机器学习在量化交易中的应用要点.md"
   ],
@@ -1668,9 +1648,6 @@
     "支付宝基金投资四步法：选基、定投、止盈与实操建议.md",
     "知乎开源投资博主跟单指南.md",
     "知乎理财收藏夹：边城的个人理财资料汇总.md"
-  ],
-  "生成式UI": [
-    "OpenUI：流式生成式 UI 框架.md"
   ],
   "生活成本": [
     "环南京都市圈的极致性价比生活图景.md"
@@ -1797,6 +1774,7 @@
     "国产科技主升浪在即，锂电五月迎加速段.md"
   ],
   "管理": [
+    "linkedin-skills 开源内容营销工作流.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "大跌复盘三件事与组合沙箱工具.md",
     "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1825,11 +1803,8 @@
   "纳斯达克100": [
     "纳指投资基于5年均线的择时与仓位管理.md"
   ],
-  "组件库": [
-    "OpenUI：流式生成式 UI 框架.md"
-  ],
   "组合优化": [
-    "Google OR-Tools 组合优化工具集.md"
+    "Google OR-Tools 组合优化工具套件.md"
   ],
   "经济周期": [
     "放水导致通缩：日本与美国危机应对模式的镜像对比.md"
@@ -1906,8 +1881,7 @@
     "Decepticon 自主红队代理架构与评估.md"
   ],
   "自动化": [
-    "Claude Code Action 自动化 GitHub 协作.md",
-    "Reverse API Engineer 网站接口逆向与客户端生成.md",
+    "Lusor：真实手机 AI Agent 自动化框架.md",
     "用 OpenClaw 搭建个人股票分析 Agent.md",
     "用OpenClaw搭建个人股票分析Agent.md",
     "移动应用商店合规预提交检查.md",
@@ -1960,9 +1934,6 @@
   "见顶信号": [
     "牛市见顶信号对比框架 2015 vs 2025.md"
   ],
-  "视频档案": [
-    "Rxinns 视频博物馆：失传网络视频存档项目.md"
-  ],
   "计算机使用智能体": [
     "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md"
   ],
@@ -1978,12 +1949,11 @@
   "认知迭代": [
     "股票投资的学习门槛与能力自检.md"
   ],
-  "设计令牌": [
-    "UI UX Pro Max：AI 设计系统生成器.md"
+  "语音翻译": [
+    "Whisper 多语言语音识别与翻译指南.md"
   ],
-  "设计系统": [
-    "Astryx：面向人类与 AI 智能体的开源设计系统.md",
-    "UI UX Pro Max：AI 设计系统生成器.md"
+  "语音识别": [
+    "Whisper 多语言语音识别与翻译指南.md"
   ],
   "读书笔记": [
     "索罗斯与金融炼金术的阅读感受.md",
@@ -2152,14 +2122,20 @@
   "趣味科普": [
     "股票市场术语民间图解.md"
   ],
+  "路径规划": [
+    "Google OR-Tools 组合优化工具套件.md"
+  ],
   "身份规划": [
     "新加坡学生签作为海外金融账户入口.md"
+  ],
+  "软件替代": [
+    "Everything 开源软件替代项目.md"
   ],
   "软件测试": [
     "Bitcoin Core 开发与测试体系.md"
   ],
-  "运筹优化": [
-    "Google OR-Tools 组合优化工具集.md"
+  "运筹学": [
+    "Google OR-Tools 组合优化工具套件.md"
   ],
   "连跌反弹": [
     "连跌反弹概率策略与1124建仓法.md",

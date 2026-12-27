@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-26'
+updated: '2026-12-27'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
+- Pi Web 本地 Web 工作台
+- Agent Reach：AI Agent 多平台内容读取方案
+- Agent Sprite Forge 像素游戏资产生成工作流
+- Gemini DemoLab 技能库
+- linkedin-skills 开源内容营销工作流
+- Lusor：真实手机 AI Agent 自动化框架
+- MinerU 4.5：面向 AI Agent 的文档解析工具链
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
-- HexStrike AI：MCP 驱动的渗透测试自动化平台
-- LLM辅助量化交易 daily_stock_analysis 11策略解析
-- NVIDIA garak：LLM 漏洞扫描与红队测试框架
-- Agent Sprite Forge：从主视觉到可玩 2D 游戏
-- AI 副业变现方法与资源地图
-- Astryx：面向人类与 AI 智能体的开源设计系统
-- Claude Code Action 自动化 GitHub 协作
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
+- [[Pi Web 本地 Web 工作台]]
+- [[Agent Reach：AI Agent 多平台内容读取方案]]
+- [[Agent Sprite Forge 像素游戏资产生成工作流]]
+- [[Gemini DemoLab 技能库]]
+- [[linkedin-skills 开源内容营销工作流]]
+- [[Lusor：真实手机 AI Agent 自动化框架]]
+- [[MinerU 4.5：面向 AI Agent 的文档解析工具链]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
-- [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
-- [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
-- [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
-- [[Agent Sprite Forge：从主视觉到可玩 2D 游戏]]
-- [[AI 副业变现方法与资源地图]]
-- [[Astryx：面向人类与 AI 智能体的开源设计系统]]
-- [[Claude Code Action 自动化 GitHub 协作]]
