@@ -3,7 +3,7 @@ title: 用 OpenClaw 搭建个人股票分析 Agent
 source: raw_20260624_162450_58303955
 source_url: https://www.zhihu.com/question/2011480826848764785/answer/2011489116341149800
 created: '2026-06-29'
-updated: '2026-12-27'
+updated: '2026-12-28'
 tags:
 - OpenClaw
 - 量化交易
@@ -16,13 +16,13 @@ related:
 - 用OpenClaw搭建个人股票分析Agent
 - daily_stock_analysis 项目11策略与LLM量化框架解析
 - LLM 驱动的多市场股票分析工作台
-- Lusor：真实手机 AI Agent 自动化框架
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
 - 全面分析股票的十大维度：从股价到行业的系统框架
-- Agent Reach：AI Agent 多平台内容读取方案
-- Agent Sprite Forge 像素游戏资产生成工作流
+- Agent Sprite Forge：自然语言 2D 游戏资产工作流
+- Agent WeChat：面向自动化与 AI 智能体的开源微信客户端
 - AI 时代个人量化交易可行路径与核心铁律
 - AI时代个人量化生存指南
+- Lusor 移动端 AI Agent 自动化平台
 note_type: content
 ---
 
@@ -69,10 +69,10 @@ note_type: content
 - [[用OpenClaw搭建个人股票分析Agent]]
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
 - [[LLM 驱动的多市场股票分析工作台]]
-- [[Lusor：真实手机 AI Agent 自动化框架]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
 - [[全面分析股票的十大维度：从股价到行业的系统框架]]
-- [[Agent Reach：AI Agent 多平台内容读取方案]]
-- [[Agent Sprite Forge 像素游戏资产生成工作流]]
+- [[Agent Sprite Forge：自然语言 2D 游戏资产工作流]]
+- [[Agent WeChat：面向自动化与 AI 智能体的开源微信客户端]]
 - [[AI 时代个人量化交易可行路径与核心铁律]]
 - [[AI时代个人量化生存指南]]
+- [[Lusor 移动端 AI Agent 自动化平台]]

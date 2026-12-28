@@ -3,7 +3,7 @@ title: HexStrike AI：MCP 驱动的渗透测试自动化平台
 source: raw_20261219_233202_78b581e9
 source_url: https://github.com/0x4m4/hexstrike-ai
 created: '2026-12-19'
-updated: '2026-12-27'
+updated: '2026-12-28'
 tags:
 - AI
 - 开源项目
@@ -17,8 +17,8 @@ related:
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
-- Agent Reach：AI Agent 多平台内容读取方案
-- Lusor：真实手机 AI Agent 自动化框架
+- Lusor 移动端 AI Agent 自动化平台
+- Agent Reach：AI Agent 的多平台互联网访问层
 - OpenBot：自托管 AI 同事平台
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
@@ -186,8 +186,8 @@ HexStrike AI 的实际价值高度依赖操作边界。建议至少落实以下�
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
-- [[Agent Reach：AI Agent 多平台内容读取方案]]
-- [[Lusor：真实手机 AI Agent 自动化框架]]
+- [[Lusor 移动端 AI Agent 自动化平台]]
+- [[Agent Reach：AI Agent 的多平台互联网访问层]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]

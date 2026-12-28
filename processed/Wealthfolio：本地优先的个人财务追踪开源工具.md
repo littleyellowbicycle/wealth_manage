@@ -3,7 +3,7 @@ title: Wealthfolio：本地优先的个人财务追踪开源工具
 source: raw_20260710_162019_0d26dff2
 source_url: ''
 created: '2026-10-17'
-updated: '2026-12-27'
+updated: '2026-12-28'
 tags:
 - 开源项目
 - 资产配置
@@ -15,6 +15,7 @@ note_type: content
 related:
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - Sure 开源个人理财应用
+- Agent WeChat：面向自动化与 AI 智能体的开源微信客户端
 - 知乎理财收藏夹：边城的个人理财资料汇总
 - 20万现金的阶梯式资产配置方案
 - 普通人多元资产配置实战：分红底仓加风险平价增强
@@ -22,7 +23,6 @@ related:
 - 美股长线持仓为主、A股以指数ETF间接配置的实盘思路
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
-- Everything 开源软件替代项目
 ---
 
 # Wealthfolio：本地优先的个人财务追踪开源工具
@@ -58,6 +58,7 @@ related:
 ## 相关笔记
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[Sure 开源个人理财应用]]
+- [[Agent WeChat：面向自动化与 AI 智能体的开源微信客户端]]
 - [[知乎理财收藏夹：边城的个人理财资料汇总]]
 - [[20万现金的阶梯式资产配置方案]]
 - [[普通人多元资产配置实战：分红底仓加风险平价增强]]
@@ -65,4 +66,3 @@ related:
 - [[美股长线持仓为主、A股以指数ETF间接配置的实盘思路]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[Everything 开源软件替代项目]]
