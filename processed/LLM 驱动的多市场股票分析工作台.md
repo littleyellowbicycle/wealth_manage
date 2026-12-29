@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-28'
+updated: '2026-12-29'
 tags:
 - AI
 - 股票研究
@@ -12,16 +12,16 @@ tags:
 status: processed
 note_type: content
 related:
+- Agent Sprite Forge：AI 驱动的 2D 游戏美术工作流
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- Agent Sprite Forge：自然语言 2D 游戏资产工作流
+- RAGFlow：智能体原生的 RAG 上下文基础设施
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
 - NVIDIA garak：LLM 漏洞扫描与红队测试框架
-- Agent Reach：AI Agent 的多平台互联网访问层
-- Agent WeChat：面向自动化与 AI 智能体的开源微信客户端
-- AI 副业变现方法与资源地图
+- Agent Reach：AI Agent 的多平台数据接入层
+- Agent WeChat 多端客户端与智能体接口
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -159,13 +159,13 @@ python main.py --serve-only
 - [GitHub：ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
 
 ## 相关笔记
+- [[Agent Sprite Forge：AI 驱动的 2D 游戏美术工作流]]
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[Agent Sprite Forge：自然语言 2D 游戏资产工作流]]
+- [[RAGFlow：智能体原生的 RAG 上下文基础设施]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
 - [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
-- [[Agent Reach：AI Agent 的多平台互联网访问层]]
-- [[Agent WeChat：面向自动化与 AI 智能体的开源微信客户端]]
-- [[AI 副业变现方法与资源地图]]
+- [[Agent Reach：AI Agent 的多平台数据接入层]]
+- [[Agent WeChat 多端客户端与智能体接口]]
