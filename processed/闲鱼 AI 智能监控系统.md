@@ -3,7 +3,7 @@ title: 闲鱼 AI 智能监控系统
 source: raw_20261103_233133_b4e1a9a6
 source_url: https://github.com/Usagi-org/ai-goofish-monitor
 created: '2026-11-03'
-updated: '2026-12-29'
+updated: '2026-12-30'
 tags:
 - 开源项目
 - AI
@@ -23,7 +23,7 @@ related:
 - OpenBot：自托管 AI 同事平台
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - SkillSpector：AI Agent 技能安全扫描器
-- Claude-BugHunter 开源安全技能包
+- Agent WeChat 暂停维护与账号风险
 ---
 
 # 闲鱼 AI 智能监控系统
@@ -179,4 +179,4 @@ npm run dev
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
-- [[Claude-BugHunter 开源安全技能包]]
+- [[Agent WeChat 暂停维护与账号风险]]

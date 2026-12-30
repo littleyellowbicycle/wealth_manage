@@ -3,7 +3,7 @@ title: OpenBot：自托管 AI 同事平台
 source: raw_20261029_233117_d0a86411
 source_url: https://github.com/CopilotKit/OpenBot
 created: '2026-10-29'
-updated: '2026-12-29'
+updated: '2026-12-30'
 tags:
 - 开源项目
 - AI
@@ -21,8 +21,8 @@ related:
 - SkillSpector：AI Agent 技能安全扫描器
 - World Monitor 开源全球态势感知平台
 - 闲鱼 AI 智能监控系统
+- Agent WeChat 暂停维护与账号风险
 - Claude-BugHunter 开源安全技能包
-- Cloudflare 多阶段安全审计 Skill
 ---
 
 # OpenBot：自托管 AI 同事平台
@@ -114,5 +114,5 @@ related:
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[World Monitor 开源全球态势感知平台]]
 - [[闲鱼 AI 智能监控系统]]
+- [[Agent WeChat 暂停维护与账号风险]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[Cloudflare 多阶段安全审计 Skill]]

@@ -3,7 +3,7 @@ title: Claude Trading Skills：个人投资者 AI 交易工作流
 source: raw_20261113_233155_da42709b
 source_url: https://github.com/tradermonty/claude-trading-skills
 created: '2026-11-13'
-updated: '2026-12-29'
+updated: '2026-12-30'
 tags:
 - 开源项目
 - AI
@@ -21,7 +21,7 @@ related:
 - OpenShell 自主 AI 智能体安全运行时
 - SkillSpector：AI Agent 技能安全扫描器
 - 闲鱼 AI 智能监控系统
-- Cloudflare 多阶段安全审计 Skill
+- Agent WeChat 暂停维护与账号风险
 ---
 
 # Claude Trading Skills：个人投资者 AI 交易工作流
@@ -131,4 +131,4 @@ related:
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[闲鱼 AI 智能监控系统]]
-- [[Cloudflare 多阶段安全审计 Skill]]
+- [[Agent WeChat 暂停维护与账号风险]]

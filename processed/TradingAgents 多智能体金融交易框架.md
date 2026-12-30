@@ -3,7 +3,7 @@ title: TradingAgents 多智能体金融交易框架
 source: raw_20261025_233117_89ef9221
 source_url: https://github.com/TauricResearch/TradingAgents
 created: '2026-10-25'
-updated: '2026-12-29'
+updated: '2026-12-30'
 tags:
 - AI
 - 开源项目
@@ -16,13 +16,13 @@ related:
 - Vibe-Trading 个人量化交易智能体
 - Kronos：面向金融K线序列的首个开源基础模型
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- Hermes Agent 自改进智能体框架
 - NVIDIA NOCA：隔离式计算机使用智能体实验框架
-- Agent WeChat 多端客户端与智能体接口
+- Firecrawl：AI 智能体的网页知识基础设施
+- Hermes Agent 开源个人智能体
+- MinerU 4.5 文档解析与智能体工作流
 - NVIDIA garak：LLM 漏洞扫描与红队测试框架
 - OpenShell 自主 AI 智能体安全运行时
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
-- RAGFlow：智能体原生的 RAG 上下文基础设施
 ---
 
 # TradingAgents 多智能体金融交易框架
@@ -127,10 +127,10 @@ Python 中可调用 `TradingAgentsGraph().propagate()` 获得状态与决策，�
 - [[Vibe-Trading 个人量化交易智能体]]
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[Hermes Agent 自改进智能体框架]]
 - [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]
-- [[Agent WeChat 多端客户端与智能体接口]]
+- [[Firecrawl：AI 智能体的网页知识基础设施]]
+- [[Hermes Agent 开源个人智能体]]
+- [[MinerU 4.5 文档解析与智能体工作流]]
 - [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
-- [[RAGFlow：智能体原生的 RAG 上下文基础设施]]

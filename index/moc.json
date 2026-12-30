@@ -278,6 +278,62 @@
       ],
       "note_count": 49
     },
+    "开源项目": {
+      "notes": [
+        "AI 副业变现方法与资源地图.md",
+        "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md",
+        "Agent WeChat 暂停维护与账号风险.md",
+        "Bitcoin Core 开发与测试体系.md",
+        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
+        "Claude-BugHunter 开源安全技能包.md",
+        "Cloudflare 多阶段安全审计 Skill.md",
+        "Cursor 插件生态与开发规范.md",
+        "Decepticon 自主红队代理架构与评估.md",
+        "ECC：AI 编程代理工程系统.md",
+        "Firecrawl：AI 智能体的网页知识基础设施.md",
+        "Hermes Agent 开源个人智能体.md",
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+        "Impeccable：AI 编程代理的设计质量工具箱.md",
+        "Jailbreaks 大模型越狱提示与代理配置合集.md",
+        "Kronos：面向金融K线序列的首个开源基础模型.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "Marketingskills：AI 代理营销技能库.md",
+        "MinerU 4.5 文档解析与智能体工作流.md",
+        "Moltskin 本地优先反检测浏览器.md",
+        "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
+        "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
+        "OpenBot：自托管 AI 同事平台.md",
+        "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
+        "Qbot 开源量化交易闭环系统.md",
+        "Qbot 量化交易平台与均线类策略实现.md",
+        "RAGFlow：智能体上下文基础设施.md",
+        "SkillSpector：AI Agent 技能安全扫描器.md",
+        "Superpowers 编码智能体方法论.md",
+        "Sure 开源个人理财应用.md",
+        "TradingAgents 多智能体金融交易框架.md",
+        "Trivy 开源一体化安全扫描器.md",
+        "Vibe-Trading 个人量化交易智能体.md",
+        "VoxCPM2 无令牌化多语言语音生成.md",
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
+        "World Monitor 开源全球态势感知平台.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "mattpocock skills：面向真实工程的 AI 代理技能.md",
+        "nv-uefi-unlocker：NVIDIA 张量性能解锁.md",
+        "openpilot 开源机器人操作系统.md",
+        "七年自建趋势跟踪交易系统实战复盘.md",
+        "移动应用商店合规预提交检查.md",
+        "闲鱼 AI 智能监控系统.md"
+      ],
+      "subtopics": [
+        "AI",
+        "风险控制",
+        "量化交易"
+      ],
+      "note_count": 46
+    },
     "交易": {
       "notes": [
         "2万元交易员付费课性价比存疑 B站免费资源更优.md",
@@ -333,54 +389,106 @@
       ],
       "note_count": 45
     },
-    "开源项目": {
+    "AI": {
       "notes": [
+        "AI 供应链卡脖子环节投资框架.md",
         "AI 副业变现方法与资源地图.md",
-        "Agent Reach：AI Agent 的多平台数据接入层.md",
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术工作流.md",
-        "Agent WeChat 多端客户端与智能体接口.md",
+        "AI供应链卡脖子环节挖掘框架.md",
+        "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md",
+        "Agent WeChat 暂停维护与账号风险.md",
+        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
+        "Claude-BugHunter 开源安全技能包.md",
+        "Cloudflare 多阶段安全审计 Skill.md",
+        "Cursor 插件生态与开发规范.md",
+        "Decepticon 自主红队代理架构与评估.md",
+        "ECC：AI 编程代理工程系统.md",
+        "Firecrawl：AI 智能体的网页知识基础设施.md",
+        "Hermes Agent 开源个人智能体.md",
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+        "Impeccable：AI 编程代理的设计质量工具箱.md",
+        "Jailbreaks 大模型越狱提示与代理配置合集.md",
+        "Kronos：面向金融K线序列的首个开源基础模型.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "Marketingskills：AI 代理营销技能库.md",
+        "MinerU 4.5 文档解析与智能体工作流.md",
+        "Moltskin 本地优先反检测浏览器.md",
+        "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
+        "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
+        "OpenBot：自托管 AI 同事平台.md",
+        "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "RAGFlow：智能体上下文基础设施.md",
+        "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
+        "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
+        "SkillSpector：AI Agent 技能安全扫描器.md",
+        "Superpowers 编码智能体方法论.md",
+        "Sure 开源个人理财应用.md",
+        "TradingAgents 多智能体金融交易框架.md",
+        "Vibe-Trading 个人量化交易智能体.md",
+        "VoxCPM2 无令牌化多语言语音生成.md",
+        "World Monitor 开源全球态势感知平台.md",
+        "mattpocock skills：面向真实工程的 AI 代理技能.md",
+        "nv-uefi-unlocker：NVIDIA 张量性能解锁.md",
+        "openpilot 开源机器人操作系统.md",
+        "移动应用商店合规预提交检查.md",
+        "财报分析框架蒸馏为 AI Skill 的实践.md",
+        "闲鱼 AI 智能监控系统.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "风险控制",
+        "交易"
+      ],
+      "note_count": 42
+    },
+    "风险控制": {
+      "notes": [
+        "20万现金的阶梯式资产配置方案.md",
+        "AI 副业变现方法与资源地图.md",
+        "AI 时代个人量化交易可行路径与核心铁律.md",
+        "AI时代个人量化生存指南.md",
+        "Agent WeChat 暂停维护与账号风险.md",
+        "A股均线高阶用法实战框架.md",
+        "A股平台突破交易策略.md",
+        "A股散户投资策略与ETF及板块标的梳理.md",
         "Bitcoin Core 开发与测试体系.md",
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
         "Decepticon 自主红队代理架构与评估.md",
         "ECC：AI 编程代理工程系统.md",
-        "Everything Project 开源软件替代方案总览.md",
-        "Hermes Agent 自改进智能体框架.md",
         "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "Horizon 自托管 AI 新闻雷达.md",
-        "Impeccable：AI 编程代理的界面质量工具.md",
-        "Kronos：面向金融K线序列的首个开源基础模型.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
         "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
         "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
         "OpenBot：自托管 AI 同事平台.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
-        "Qbot 开源量化交易闭环系统.md",
-        "Qbot 量化交易平台与均线类策略实现.md",
-        "RAGFlow：智能体原生的 RAG 上下文基础设施.md",
         "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Sure 开源个人理财应用.md",
-        "TradingAgents 多智能体金融交易框架.md",
         "Trivy 开源一体化安全扫描器.md",
-        "Vibe-Trading 个人量化交易智能体.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
         "World Monitor 开源全球态势感知平台.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "mattpocock skills 真实工程代理技能集.md",
         "openpilot 开源机器人操作系统.md",
-        "raea：面向 AI 创作代理的本地 GPU 渲染引擎.md",
-        "七年自建趋势跟踪交易系统实战复盘.md",
+        "个人趋势跟踪量化交易系统七年实践.md",
+        "县城产业兴衰研究法与多元商业逻辑.md",
+        "均线高阶用法：成本逻辑与三层滤网战法.md",
+        "大跌复盘三件事与组合沙箱工具.md",
+        "大跌复盘三步法：从情绪检查到对冲验证.md",
+        "技术分析的局限性与均线战法升级 (2).md",
+        "技术分析的局限性与均线战法升级.md",
+        "普通家庭抗周期生存指南：二十条核心法则.md",
+        "机器学习在量化交易中的应用要点.md",
+        "泡沫三百年不变的剧本：从密西西比与南海看 A 股的人性陷阱.md",
+        "泡沫史鉴：从密西西比泡沫到A股妖股的剧本重演.md",
+        "知乎炒股区优质创作者推荐与筛选方法.md",
         "移动应用商店合规预提交检查.md",
+        "职业投资者的五层投资体系框架.md",
+        "财务报表分析实战指南.md",
+        "锂矿禁令与世界杯题材投资机会梳理.md",
         "闲鱼 AI 智能监控系统.md"
       ],
       "subtopics": [
+        "开源项目",
         "AI",
-        "风险控制",
-        "量化交易"
+        "投资"
       ],
       "note_count": 41
     },
@@ -433,103 +541,6 @@
         "ETF"
       ],
       "note_count": 40
-    },
-    "风险控制": {
-      "notes": [
-        "20万现金的阶梯式资产配置方案.md",
-        "AI 副业变现方法与资源地图.md",
-        "AI 时代个人量化交易可行路径与核心铁律.md",
-        "AI时代个人量化生存指南.md",
-        "A股均线高阶用法实战框架.md",
-        "A股平台突破交易策略.md",
-        "A股散户投资策略与ETF及板块标的梳理.md",
-        "Bitcoin Core 开发与测试体系.md",
-        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
-        "Claude-BugHunter 开源安全技能包.md",
-        "Cloudflare 多阶段安全审计 Skill.md",
-        "Decepticon 自主红队代理架构与评估.md",
-        "ECC：AI 编程代理工程系统.md",
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
-        "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
-        "OpenBot：自托管 AI 同事平台.md",
-        "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Trivy 开源一体化安全扫描器.md",
-        "World Monitor 开源全球态势感知平台.md",
-        "openpilot 开源机器人操作系统.md",
-        "个人趋势跟踪量化交易系统七年实践.md",
-        "县城产业兴衰研究法与多元商业逻辑.md",
-        "均线高阶用法：成本逻辑与三层滤网战法.md",
-        "大跌复盘三件事与组合沙箱工具.md",
-        "大跌复盘三步法：从情绪检查到对冲验证.md",
-        "技术分析的局限性与均线战法升级 (2).md",
-        "技术分析的局限性与均线战法升级.md",
-        "普通家庭抗周期生存指南：二十条核心法则.md",
-        "机器学习在量化交易中的应用要点.md",
-        "泡沫三百年不变的剧本：从密西西比与南海看 A 股的人性陷阱.md",
-        "泡沫史鉴：从密西西比泡沫到A股妖股的剧本重演.md",
-        "知乎炒股区优质创作者推荐与筛选方法.md",
-        "移动应用商店合规预提交检查.md",
-        "职业投资者的五层投资体系框架.md",
-        "财务报表分析实战指南.md",
-        "锂矿禁令与世界杯题材投资机会梳理.md",
-        "闲鱼 AI 智能监控系统.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "投资"
-      ],
-      "note_count": 40
-    },
-    "AI": {
-      "notes": [
-        "AI 供应链卡脖子环节投资框架.md",
-        "AI 副业变现方法与资源地图.md",
-        "AI供应链卡脖子环节挖掘框架.md",
-        "Agent Reach：AI Agent 的多平台数据接入层.md",
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术工作流.md",
-        "Agent WeChat 多端客户端与智能体接口.md",
-        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
-        "Claude-BugHunter 开源安全技能包.md",
-        "Cloudflare 多阶段安全审计 Skill.md",
-        "Decepticon 自主红队代理架构与评估.md",
-        "ECC：AI 编程代理工程系统.md",
-        "Everything Project 开源软件替代方案总览.md",
-        "Hermes Agent 自改进智能体框架.md",
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "Horizon 自托管 AI 新闻雷达.md",
-        "Impeccable：AI 编程代理的界面质量工具.md",
-        "Kronos：面向金融K线序列的首个开源基础模型.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
-        "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
-        "OpenBot：自托管 AI 同事平台.md",
-        "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "RAGFlow：智能体原生的 RAG 上下文基础设施.md",
-        "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
-        "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
-        "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Sure 开源个人理财应用.md",
-        "TradingAgents 多智能体金融交易框架.md",
-        "Vibe-Trading 个人量化交易智能体.md",
-        "World Monitor 开源全球态势感知平台.md",
-        "mattpocock skills 真实工程代理技能集.md",
-        "openpilot 开源机器人操作系统.md",
-        "raea：面向 AI 创作代理的本地 GPU 渲染引擎.md",
-        "移动应用商店合规预提交检查.md",
-        "财报分析框架蒸馏为 AI Skill 的实践.md",
-        "闲鱼 AI 智能监控系统.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "风险控制",
-        "交易"
-      ],
-      "note_count": 37
     },
     "基金": {
       "notes": [
@@ -1076,7 +1087,7 @@
     },
     "管理": {
       "notes": [
-        "RAGFlow：智能体原生的 RAG 上下文基础设施.md",
+        "RAGFlow：智能体上下文基础设施.md",
         "七年自建趋势跟踪交易系统实战复盘.md",
         "大跌复盘三件事与组合沙箱工具.md",
         "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1113,10 +1124,10 @@
     },
     "Agent": {
       "notes": [
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术工作流.md",
+        "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md",
         "LLM 驱动的多市场股票分析工作台.md",
         "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "RAGFlow：智能体原生的 RAG 上下文基础设施.md",
+        "Marketingskills：AI 代理营销技能库.md",
         "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
         "用 OpenClaw 搭建个人股票分析 Agent.md",
         "用OpenClaw搭建个人股票分析Agent.md"
@@ -1210,6 +1221,21 @@
       ],
       "note_count": 6
     },
+    "大语言模型": {
+      "notes": [
+        "AI 时代个人量化交易可行路径与核心铁律.md",
+        "AI时代个人量化生存指南.md",
+        "Jailbreaks 大模型越狱提示与代理配置合集.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
+      ],
+      "subtopics": [
+        "量化交易",
+        "投资",
+        "开源项目"
+      ],
+      "note_count": 5
+    },
     "量化因子": {
       "notes": [
         "CH4 因子模型 A股四因子实战拆解.md",
@@ -1222,6 +1248,21 @@
         "量化交易",
         "A股",
         "投资"
+      ],
+      "note_count": 5
+    },
+    "自动化": {
+      "notes": [
+        "Moltskin 本地优先反检测浏览器.md",
+        "用 OpenClaw 搭建个人股票分析 Agent.md",
+        "用OpenClaw搭建个人股票分析Agent.md",
+        "移动应用商店合规预提交检查.md",
+        "预期股息率投资助手CoCo：自动化解决股息率追踪与买点提醒.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "OpenClaw"
       ],
       "note_count": 5
     },
@@ -1254,34 +1295,6 @@
         "资产配置"
       ],
       "note_count": 5
-    },
-    "数据": {
-      "notes": [
-        "AI 时代个人量化交易可行路径与核心铁律.md",
-        "AI时代个人量化生存指南.md",
-        "Agent Reach：AI Agent 的多平台数据接入层.md",
-        "openpilot 开源机器人操作系统.md"
-      ],
-      "subtopics": [
-        "风险控制",
-        "AI",
-        "开源项目"
-      ],
-      "note_count": 4
-    },
-    "大语言模型": {
-      "notes": [
-        "AI 时代个人量化交易可行路径与核心铁律.md",
-        "AI时代个人量化生存指南.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
-      ],
-      "subtopics": [
-        "量化交易",
-        "投资",
-        "数据"
-      ],
-      "note_count": 4
     },
     "主力操盘": {
       "notes": [
@@ -1336,6 +1349,20 @@
         "AI",
         "开源项目",
         "风险控制"
+      ],
+      "note_count": 4
+    },
+    "智能体安全": {
+      "notes": [
+        "Hermes Agent 开源个人智能体.md",
+        "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
+        "RAGFlow：智能体上下文基础设施.md",
+        "mattpocock skills：面向真实工程的 AI 代理技能.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "记忆系统"
       ],
       "note_count": 4
     },
@@ -1465,20 +1492,6 @@
       ],
       "note_count": 4
     },
-    "自动化": {
-      "notes": [
-        "用 OpenClaw 搭建个人股票分析 Agent.md",
-        "用OpenClaw搭建个人股票分析Agent.md",
-        "移动应用商店合规预提交检查.md",
-        "预期股息率投资助手CoCo：自动化解决股息率追踪与买点提醒.md"
-      ],
-      "subtopics": [
-        "OpenClaw",
-        "量化交易",
-        "Agent"
-      ],
-      "note_count": 4
-    },
     "知识付费": {
       "notes": [
         "2万元交易员付费课性价比存疑 B站免费资源更优.md",
@@ -1502,6 +1515,19 @@
         "投资",
         "AI",
         "卡脖子环节"
+      ],
+      "note_count": 3
+    },
+    "数据": {
+      "notes": [
+        "AI 时代个人量化交易可行路径与核心铁律.md",
+        "AI时代个人量化生存指南.md",
+        "openpilot 开源机器人操作系统.md"
+      ],
+      "subtopics": [
+        "风险控制",
+        "量化交易",
+        "大语言模型"
       ],
       "note_count": 3
     },
@@ -1751,30 +1777,6 @@
       ],
       "note_count": 2
     },
-    "MCP": {
-      "notes": [
-        "Agent Reach：AI Agent 的多平台数据接入层.md",
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "数据"
-      ],
-      "note_count": 2
-    },
-    "Rust": {
-      "notes": [
-        "Agent WeChat 多端客户端与智能体接口.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "微信客户端"
-      ],
-      "note_count": 2
-    },
     "科技股": {
       "notes": [
         "AI 供应链卡脖子环节投资框架.md",
@@ -1943,6 +1945,18 @@
       ],
       "note_count": 2
     },
+    "MCP": {
+      "notes": [
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+        "Moltskin 本地优先反检测浏览器.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "风险控制"
+      ],
+      "note_count": 2
+    },
     "机器学习": {
       "notes": [
         "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md",
@@ -1976,6 +1990,18 @@
         "技术分析",
         "K线理论",
         "金融"
+      ],
+      "note_count": 2
+    },
+    "软件工程": {
+      "notes": [
+        "Superpowers 编码智能体方法论.md",
+        "mattpocock skills：面向真实工程的 AI 代理技能.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "智能体安全"
       ],
       "note_count": 2
     },
@@ -2790,47 +2816,36 @@
       ],
       "note_count": 1
     },
-    "游戏美术": {
+    "2D游戏美术": {
       "notes": [
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术工作流.md"
+        "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "Agent"
+        "像素艺术"
       ],
       "note_count": 1
     },
     "像素艺术": {
       "notes": [
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术工作流.md"
+        "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "Agent"
+        "2D游戏美术"
       ],
       "note_count": 1
     },
-    "微信客户端": {
+    "账号安全": {
       "notes": [
-        "Agent WeChat 多端客户端与智能体接口.md"
+        "Agent WeChat 暂停维护与账号风险.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "Rust"
-      ],
-      "note_count": 1
-    },
-    "微信协议": {
-      "notes": [
-        "Agent WeChat 多端客户端与智能体接口.md"
-      ],
-      "subtopics": [
         "开源项目",
-        "AI",
-        "Rust"
+        "风险控制"
       ],
       "note_count": 1
     },
@@ -3076,6 +3091,39 @@
       ],
       "note_count": 1
     },
+    "Cursor插件": {
+      "notes": [
+        "Cursor 插件生态与开发规范.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "开发者工具"
+      ],
+      "note_count": 1
+    },
+    "开发者工具": {
+      "notes": [
+        "Cursor 插件生态与开发规范.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "Cursor插件"
+      ],
+      "note_count": 1
+    },
+    "插件规范": {
+      "notes": [
+        "Cursor 插件生态与开发规范.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "Cursor插件"
+      ],
+      "note_count": 1
+    },
     "自主代理": {
       "notes": [
         "Decepticon 自主红队代理架构与评估.md"
@@ -3142,39 +3190,6 @@
       ],
       "note_count": 1
     },
-    "软件替代方案": {
-      "notes": [
-        "Everything Project 开源软件替代方案总览.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "单体仓库"
-      ],
-      "note_count": 1
-    },
-    "单体仓库": {
-      "notes": [
-        "Everything Project 开源软件替代方案总览.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "软件替代方案"
-      ],
-      "note_count": 1
-    },
-    "JavaScript": {
-      "notes": [
-        "Everything Project 开源软件替代方案总览.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "软件替代方案"
-      ],
-      "note_count": 1
-    },
     "最佳实践": {
       "notes": [
         "Example 域名：文档示例专用保留域名.md"
@@ -3184,25 +3199,47 @@
       ],
       "note_count": 1
     },
-    "长期记忆": {
+    "网页抓取": {
       "notes": [
-        "Hermes Agent 自改进智能体框架.md"
+        "Firecrawl：AI 智能体的网页知识基础设施.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "技能系统"
+        "开源项目",
+        "知识基础设施"
       ],
       "note_count": 1
     },
-    "技能系统": {
+    "知识基础设施": {
       "notes": [
-        "Hermes Agent 自改进智能体框架.md"
+        "Firecrawl：AI 智能体的网页知识基础设施.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "网页抓取"
+      ],
+      "note_count": 1
+    },
+    "记忆系统": {
+      "notes": [
+        "Hermes Agent 开源个人智能体.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "长期记忆"
+        "智能体安全"
+      ],
+      "note_count": 1
+    },
+    "多平台部署": {
+      "notes": [
+        "Hermes Agent 开源个人智能体.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "智能体安全"
       ],
       "note_count": 1
     },
@@ -3217,58 +3254,58 @@
       ],
       "note_count": 1
     },
-    "新闻聚合": {
+    "UI设计": {
       "notes": [
-        "Horizon 自托管 AI 新闻雷达.md"
+        "Impeccable：AI 编程代理的设计质量工具箱.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "信息筛选"
-      ],
-      "note_count": 1
-    },
-    "信息筛选": {
-      "notes": [
-        "Horizon 自托管 AI 新闻雷达.md"
-      ],
-      "subtopics": [
         "AI",
-        "开源项目",
-        "新闻聚合"
-      ],
-      "note_count": 1
-    },
-    "界面设计": {
-      "notes": [
-        "Impeccable：AI 编程代理的界面质量工具.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
         "代码审查"
       ],
       "note_count": 1
     },
     "代码审查": {
       "notes": [
-        "Impeccable：AI 编程代理的界面质量工具.md"
+        "Impeccable：AI 编程代理的设计质量工具箱.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "界面设计"
+        "AI",
+        "UI设计"
       ],
       "note_count": 1
     },
-    "前端工程化": {
+    "设计系统": {
       "notes": [
-        "Impeccable：AI 编程代理的界面质量工具.md"
+        "Impeccable：AI 编程代理的设计质量工具箱.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "UI设计"
+      ],
+      "note_count": 1
+    },
+    "提示词工程": {
+      "notes": [
+        "Jailbreaks 大模型越狱提示与代理配置合集.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "界面设计"
+        "大语言模型"
+      ],
+      "note_count": 1
+    },
+    "提示注入": {
+      "notes": [
+        "Jailbreaks 大模型越狱提示与代理配置合集.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "大语言模型"
       ],
       "note_count": 1
     },
@@ -3349,9 +3386,31 @@
       ],
       "note_count": 1
     },
-    "编程代理": {
+    "营销工作流": {
       "notes": [
-        "mattpocock skills 真实工程代理技能集.md"
+        "Marketingskills：AI 代理营销技能库.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "Agent"
+      ],
+      "note_count": 1
+    },
+    "转化率优化": {
+      "notes": [
+        "Marketingskills：AI 代理营销技能库.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "Agent"
+      ],
+      "note_count": 1
+    },
+    "开发流程": {
+      "notes": [
+        "mattpocock skills：面向真实工程的 AI 代理技能.md"
       ],
       "subtopics": [
         "AI",
@@ -3360,14 +3419,80 @@
       ],
       "note_count": 1
     },
-    "软件工程": {
+    "文档解析": {
       "notes": [
-        "mattpocock skills 真实工程代理技能集.md"
+        "MinerU 4.5 文档解析与智能体工作流.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "编程代理"
+        "OCR"
+      ],
+      "note_count": 1
+    },
+    "OCR": {
+      "notes": [
+        "MinerU 4.5 文档解析与智能体工作流.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "文档解析"
+      ],
+      "note_count": 1
+    },
+    "智能体工作流": {
+      "notes": [
+        "MinerU 4.5 文档解析与智能体工作流.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "文档解析"
+      ],
+      "note_count": 1
+    },
+    "反检测浏览器": {
+      "notes": [
+        "Moltskin 本地优先反检测浏览器.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "自动化"
+      ],
+      "note_count": 1
+    },
+    "GPU": {
+      "notes": [
+        "nv-uefi-unlocker：NVIDIA 张量性能解锁.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "UEFI"
+      ],
+      "note_count": 1
+    },
+    "UEFI": {
+      "notes": [
+        "nv-uefi-unlocker：NVIDIA 张量性能解锁.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "GPU"
+      ],
+      "note_count": 1
+    },
+    "NVIDIA": {
+      "notes": [
+        "nv-uefi-unlocker：NVIDIA 张量性能解锁.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "GPU"
       ],
       "note_count": 1
     },
@@ -3383,17 +3508,6 @@
       "note_count": 1
     },
     "计算机使用智能体": {
-      "notes": [
-        "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "风险控制"
-      ],
-      "note_count": 1
-    },
-    "智能体安全": {
       "notes": [
         "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md"
       ],
@@ -3558,47 +3672,14 @@
       ],
       "note_count": 1
     },
-    "GPU渲染": {
-      "notes": [
-        "raea：面向 AI 创作代理的本地 GPU 渲染引擎.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "创意编码"
-      ],
-      "note_count": 1
-    },
-    "创意编码": {
-      "notes": [
-        "raea：面向 AI 创作代理的本地 GPU 渲染引擎.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "GPU渲染"
-      ],
-      "note_count": 1
-    },
-    "智能代理": {
-      "notes": [
-        "raea：面向 AI 创作代理的本地 GPU 渲染引擎.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "GPU渲染"
-      ],
-      "note_count": 1
-    },
     "RAG": {
       "notes": [
-        "RAGFlow：智能体原生的 RAG 上下文基础设施.md"
+        "RAGFlow：智能体上下文基础设施.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "Agent"
+        "智能体安全"
       ],
       "note_count": 1
     },
@@ -3643,6 +3724,28 @@
         "贝叶斯推理",
         "A股",
         "基本面研究"
+      ],
+      "note_count": 1
+    },
+    "代码智能体": {
+      "notes": [
+        "Superpowers 编码智能体方法论.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "软件工程"
+      ],
+      "note_count": 1
+    },
+    "测试驱动开发": {
+      "notes": [
+        "Superpowers 编码智能体方法论.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "代码智能体"
       ],
       "note_count": 1
     },
@@ -3731,6 +3834,50 @@
         "V2EX",
         "Nodeseek",
         "Linux.do"
+      ],
+      "note_count": 1
+    },
+    "文本转语音": {
+      "notes": [
+        "VoxCPM2 无令牌化多语言语音生成.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "声音克隆"
+      ],
+      "note_count": 1
+    },
+    "声音克隆": {
+      "notes": [
+        "VoxCPM2 无令牌化多语言语音生成.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "文本转语音"
+      ],
+      "note_count": 1
+    },
+    "多语言语音生成": {
+      "notes": [
+        "VoxCPM2 无令牌化多语言语音生成.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "文本转语音"
+      ],
+      "note_count": 1
+    },
+    "Rust": {
+      "notes": [
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "资产配置",
+        "个人理财"
       ],
       "note_count": 1
     },
@@ -5949,5 +6096,5 @@
       "note_count": 1
     }
   },
-  "last_rebuilt": "2026-12-29T23:39:10"
+  "last_rebuilt": "2026-12-30T23:43:48"
 }

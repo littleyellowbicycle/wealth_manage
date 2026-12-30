@@ -3,7 +3,7 @@ title: AI 副业变现方法与资源地图
 source: raw_20261209_233138_911b2ec8
 source_url: https://github.com/XiaomingX/ai-money-maker-handbook
 created: '2026-12-09'
-updated: '2026-12-29'
+updated: '2026-12-30'
 tags:
 - AI
 - 开源项目
@@ -20,9 +20,9 @@ related:
 - OpenShell 自主 AI 智能体安全运行时
 - SkillSpector：AI Agent 技能安全扫描器
 - 闲鱼 AI 智能监控系统
+- Agent WeChat 暂停维护与账号风险
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
-- Decepticon 自主红队代理架构与评估
 ---
 
 # AI 副业变现方法与资源地图
@@ -124,6 +124,6 @@ related:
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[闲鱼 AI 智能监控系统]]
+- [[Agent WeChat 暂停维护与账号风险]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
-- [[Decepticon 自主红队代理架构与评估]]

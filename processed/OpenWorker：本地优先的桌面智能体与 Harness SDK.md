@@ -3,7 +3,7 @@ title: OpenWorker：本地优先的桌面智能体与 Harness SDK
 source: raw_20261204_233137_c8107f57
 source_url: https://github.com/andrewyng/openworker
 created: '2026-12-04'
-updated: '2026-12-29'
+updated: '2026-12-30'
 tags:
 - 开源项目
 - AI
@@ -16,13 +16,13 @@ related:
 - NVIDIA NOCA：隔离式计算机使用智能体实验框架
 - OpenShell 自主 AI 智能体安全运行时
 - 闲鱼 AI 智能监控系统
+- Agent WeChat 暂停维护与账号风险
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
 - Decepticon 自主红队代理架构与评估
 - ECC：AI 编程代理工程系统
-- HexStrike AI：MCP 驱动的渗透测试自动化平台
 ---
 
 # OpenWorker：本地优先的桌面智能体与 Harness SDK
@@ -106,10 +106,10 @@ Desktop App 的本地服务器提供 25 个以上连接器，并统一访问文�
 - [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[闲鱼 AI 智能监控系统]]
+- [[Agent WeChat 暂停维护与账号风险]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Decepticon 自主红队代理架构与评估]]
 - [[ECC：AI 编程代理工程系统]]
-- [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]

@@ -3,7 +3,7 @@ title: Claude-BugHunter 开源安全技能包
 source: raw_20261117_233107_6110015a
 source_url: https://github.com/elementalsouls/Claude-BugHunter
 created: '2026-11-17'
-updated: '2026-12-29'
+updated: '2026-12-30'
 tags:
 - AI
 - 开源项目
@@ -23,7 +23,7 @@ related:
 - openpilot 开源机器人操作系统
 - OpenShell 自主 AI 智能体安全运行时
 - World Monitor 开源全球态势感知平台
-- AI 副业变现方法与资源地图
+- Agent WeChat 暂停维护与账号风险
 ---
 
 # Claude-BugHunter 开源安全技能包
@@ -118,4 +118,4 @@ Anthropic 的运行时网络安全策略可能拒绝部分漏洞利用或进攻�
 - [[openpilot 开源机器人操作系统]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[World Monitor 开源全球态势感知平台]]
-- [[AI 副业变现方法与资源地图]]
+- [[Agent WeChat 暂停维护与账号风险]]

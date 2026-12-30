@@ -3,7 +3,7 @@ title: Decepticon 自主红队代理架构与评估
 source: raw_20261208_233124_0d8aff09
 source_url: https://github.com/BitterSecurity/Decepticon
 created: '2026-12-08'
-updated: '2026-12-29'
+updated: '2026-12-30'
 tags:
 - 开源项目
 - AI
@@ -20,10 +20,10 @@ related:
 - ECC：AI 编程代理工程系统
 - NVIDIA garak：LLM 漏洞扫描与红队测试框架
 - OpenShell 自主 AI 智能体安全运行时
+- Agent WeChat 暂停维护与账号风险
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - NVIDIA NOCA：隔离式计算机使用智能体实验框架
-- OpenBot：自托管 AI 同事平台
 ---
 
 # Decepticon 自主红队代理架构与评估
@@ -135,7 +135,7 @@ Decepticon 适合经授权的内部红队演练、完整攻击链验证、紫队
 - [[ECC：AI 编程代理工程系统]]
 - [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
+- [[Agent WeChat 暂停维护与账号风险]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]
-- [[OpenBot：自托管 AI 同事平台]]
