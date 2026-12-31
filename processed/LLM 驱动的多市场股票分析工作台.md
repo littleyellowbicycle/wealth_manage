@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型
-- Marketingskills：AI 代理营销技能库
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
+- Agent Sprite Forge：AI 驱动的 2D 游戏美术生成
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
+- nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复
 - NVIDIA garak：LLM 漏洞扫描与红队测试框架
+- Shannon：真实利用驱动的开源 AI 渗透测试代理
 - Agent WeChat 暂停维护与账号风险
-- AI 副业变现方法与资源地图
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型]]
-- [[Marketingskills：AI 代理营销技能库]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
+- [[Agent Sprite Forge：AI 驱动的 2D 游戏美术生成]]
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
+- [[nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复]]
 - [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
+- [[Shannon：真实利用驱动的开源 AI 渗透测试代理]]
 - [[Agent WeChat 暂停维护与账号风险]]
-- [[AI 副业变现方法与资源地图]]

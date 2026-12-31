@@ -3,7 +3,7 @@ title: Agent WeChat 暂停维护与账号风险
 source: raw_20261230_233127_262312b1
 source_url: https://github.com/thisnick/agent-wechat
 created: '2026-12-30'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - AI
 - 开源项目

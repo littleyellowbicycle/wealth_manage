@@ -3,7 +3,7 @@ title: Vibe-Trading 个人量化交易智能体
 source: raw_20261219_233210_66b1489c
 source_url: https://github.com/HKUDS/Vibe-Trading
 created: '2026-12-19'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - 开源项目
 - AI
@@ -15,10 +15,10 @@ related:
 - TradingAgents 多智能体金融交易框架
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Kronos：面向金融K线序列的首个开源基础模型
-- Hermes Agent 开源个人智能体
+- DeerFlow 2.0 长周期智能体框架
 - ETF网格交易实战：标的选择与策略优化
-- Firecrawl：AI 智能体的网页知识基础设施
-- MinerU 4.5 文档解析与智能体工作流
+- MinerU 4.5 文档解析与智能体接入
+- MiniCPM-o 5.5 全双工多模态智能体与端侧部署
 - NVIDIA NOCA：隔离式计算机使用智能体实验框架
 - OpenShell 自主 AI 智能体安全运行时
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
@@ -129,10 +129,10 @@ Vibe-Trading 由 HKUDS 开放，目标是让用户通过一个智能体完成从
 - [[TradingAgents 多智能体金融交易框架]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
-- [[Hermes Agent 开源个人智能体]]
+- [[DeerFlow 2.0 长周期智能体框架]]
 - [[ETF网格交易实战：标的选择与策略优化]]
-- [[Firecrawl：AI 智能体的网页知识基础设施]]
-- [[MinerU 4.5 文档解析与智能体工作流]]
+- [[MinerU 4.5 文档解析与智能体接入]]
+- [[MiniCPM-o 5.5 全双工多模态智能体与端侧部署]]
 - [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]

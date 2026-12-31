@@ -3,7 +3,7 @@ title: NVIDIA NOCA：隔离式计算机使用智能体实验框架
 source: raw_20261224_233129_eec33491
 source_url: https://github.com/NVIDIA/NOCA
 created: '2026-12-24'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - AI
 - 开源项目
@@ -15,15 +15,15 @@ status: processed
 note_type: content
 related:
 - NVIDIA garak：LLM 漏洞扫描与红队测试框架
-- Hermes Agent 开源个人智能体
 - OpenShell 自主 AI 智能体安全运行时
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
-- RAGFlow：智能体上下文基础设施
 - 闲鱼 AI 智能监控系统
 - Agent WeChat 暂停维护与账号风险
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
+- Cloudflare 多阶段安全审计 Skill
+- Decepticon 自主红队代理架构与评估
 ---
 
 # NVIDIA NOCA：隔离式计算机使用智能体实验框架
@@ -139,12 +139,12 @@ NVIDIA 编写的项目代码采用 Apache License 2.0，第三方依赖保留各
 
 ## 相关笔记
 - [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
-- [[Hermes Agent 开源个人智能体]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
-- [[RAGFlow：智能体上下文基础设施]]
 - [[闲鱼 AI 智能监控系统]]
 - [[Agent WeChat 暂停维护与账号风险]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
+- [[Cloudflare 多阶段安全审计 Skill]]
+- [[Decepticon 自主红队代理架构与评估]]

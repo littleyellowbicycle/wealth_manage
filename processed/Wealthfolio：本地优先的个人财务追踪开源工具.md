@@ -3,7 +3,7 @@ title: Wealthfolio：本地优先的个人财务追踪开源工具
 source: raw_20260710_162019_0d26dff2
 source_url: ''
 created: '2026-10-17'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - 开源项目
 - 资产配置
@@ -20,9 +20,9 @@ related:
 - 普通人多元资产配置实战：分红底仓加风险平价增强
 - 普通人投资ETF的胜率逻辑与品种选择
 - 美股长线持仓为主、A股以指数ETF间接配置的实盘思路
-- Hermes Agent 开源个人智能体
-- Moltskin 本地优先反检测浏览器
 - Claude Trading Skills：个人投资者 AI 交易工作流
+- Claude-BugHunter 开源安全技能包
+- Kronos：面向金融K线序列的首个开源基础模型
 ---
 
 # Wealthfolio：本地优先的个人财务追踪开源工具
@@ -63,6 +63,6 @@ related:
 - [[普通人多元资产配置实战：分红底仓加风险平价增强]]
 - [[普通人投资ETF的胜率逻辑与品种选择]]
 - [[美股长线持仓为主、A股以指数ETF间接配置的实盘思路]]
-- [[Hermes Agent 开源个人智能体]]
-- [[Moltskin 本地优先反检测浏览器]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
+- [[Claude-BugHunter 开源安全技能包]]
+- [[Kronos：面向金融K线序列的首个开源基础模型]]

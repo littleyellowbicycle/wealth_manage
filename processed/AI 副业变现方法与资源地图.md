@@ -3,7 +3,7 @@ title: AI 副业变现方法与资源地图
 source: raw_20261209_233138_911b2ec8
 source_url: https://github.com/XiaomingX/ai-money-maker-handbook
 created: '2026-12-09'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - AI
 - 开源项目
@@ -18,11 +18,11 @@ related:
 - HexStrike AI：MCP 驱动的渗透测试自动化平台
 - OpenBot：自托管 AI 同事平台
 - OpenShell 自主 AI 智能体安全运行时
+- Shannon：真实利用驱动的开源 AI 渗透测试代理
 - SkillSpector：AI Agent 技能安全扫描器
 - 闲鱼 AI 智能监控系统
 - Agent WeChat 暂停维护与账号风险
 - Claude-BugHunter 开源安全技能包
-- Cloudflare 多阶段安全审计 Skill
 ---
 
 # AI 副业变现方法与资源地图
@@ -122,8 +122,8 @@ related:
 - [[HexStrike AI：MCP 驱动的渗透测试自动化平台]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenShell 自主 AI 智能体安全运行时]]
+- [[Shannon：真实利用驱动的开源 AI 渗透测试代理]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
 - [[闲鱼 AI 智能监控系统]]
 - [[Agent WeChat 暂停维护与账号风险]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[Cloudflare 多阶段安全审计 Skill]]

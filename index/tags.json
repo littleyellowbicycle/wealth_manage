@@ -6,7 +6,7 @@
     "A股牛市见顶信号对照 2015与2025的多维比较.md"
   ],
   "2D游戏美术": [
-    "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md"
+    "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md"
   ],
   "4000点": [
     "A股三次冲关4000点的逻辑变迁与策略比较.md"
@@ -15,51 +15,46 @@
     "AI 供应链卡脖子环节投资框架.md",
     "AI 副业变现方法与资源地图.md",
     "AI供应链卡脖子环节挖掘框架.md",
-    "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md",
+    "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md",
     "Agent WeChat 暂停维护与账号风险.md",
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
-    "Cursor 插件生态与开发规范.md",
     "Decepticon 自主红队代理架构与评估.md",
+    "DeerFlow 2.0 长周期智能体框架.md",
     "ECC：AI 编程代理工程系统.md",
-    "Firecrawl：AI 智能体的网页知识基础设施.md",
-    "Hermes Agent 开源个人智能体.md",
+    "Firecrawl：AI 代理的网页知识基础设施.md",
+    "Hatchet 后台任务与持久化工作流引擎.md",
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "Impeccable：AI 编程代理的设计质量工具箱.md",
-    "Jailbreaks 大模型越狱提示与代理配置合集.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
-    "Marketingskills：AI 代理营销技能库.md",
-    "MinerU 4.5 文档解析与智能体工作流.md",
-    "Moltskin 本地优先反检测浏览器.md",
+    "Maigret 用户名 OSINT 调查工具.md",
+    "MinerU 4.5 文档解析与智能体接入.md",
+    "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md",
     "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
     "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
     "OpenBot：自托管 AI 同事平台.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-    "RAGFlow：智能体上下文基础设施.md",
+    "RAEA 本地 AI 渲染引擎.md",
     "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
     "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
+    "Shannon：真实利用驱动的开源 AI 渗透测试代理.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
-    "Superpowers 编码智能体方法论.md",
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
     "Vibe-Trading 个人量化交易智能体.md",
-    "VoxCPM2 无令牌化多语言语音生成.md",
     "World Monitor 开源全球态势感知平台.md",
-    "mattpocock skills：面向真实工程的 AI 代理技能.md",
-    "nv-uefi-unlocker：NVIDIA 张量性能解锁.md",
+    "mattpocock skills：面向真实工程的 AI 编程技能库.md",
+    "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md",
     "openpilot 开源机器人操作系统.md",
     "移动应用商店合规预提交检查.md",
     "财报分析框架蒸馏为 AI Skill 的实践.md",
     "闲鱼 AI 智能监控系统.md"
   ],
   "Agent": [
-    "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-    "Marketingskills：AI 代理营销技能库.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
     "用 OpenClaw 搭建个人股票分析 Agent.md",
     "用OpenClaw搭建个人股票分析Agent.md"
@@ -147,13 +142,13 @@
     "高派息ETF组合与Covered Call策略解析.md",
     "高派息ETF组合：Covered Call策略驱动的月度现金流方案.md"
   ],
-  "Cursor插件": [
-    "Cursor 插件生态与开发规范.md"
-  ],
   "DCF模型": [
     "投资视角下的上市公司年报阅读框架.md",
     "牛市形成的三驾马车与四大规律.md",
     "牛市的形成逻辑：三驾马车与全球规律.md"
+  ],
+  "DevSecOps": [
+    "Shannon：真实利用驱动的开源 AI 渗透测试代理.md"
   ],
   "Docker": [
     "闲鱼 AI 智能监控系统.md"
@@ -193,9 +188,6 @@
     "PB-ROE框架复现：GARP策略的量化实证.md",
     "PB-ROE框架复现：基于招商量化精选的GARP策略拆解.md"
   ],
-  "GPU": [
-    "nv-uefi-unlocker：NVIDIA 张量性能解锁.md"
-  ],
   "GitHub": [
     "Qbot 开源量化交易闭环系统.md"
   ],
@@ -224,20 +216,24 @@
     "Qbot 量化交易平台与均线类策略实现.md"
   ],
   "MCP": [
+    "Firecrawl：AI 代理的网页知识基础设施.md",
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "Moltskin 本地优先反检测浏览器.md"
+    "RAEA 本地 AI 渲染引擎.md"
   ],
   "MR Dang": [
     "知乎与支付宝开源投资博主汇总与抄作业哲学.md"
   ],
-  "NVIDIA": [
-    "nv-uefi-unlocker：NVIDIA 张量性能解锁.md"
+  "NVIDIA显卡": [
+    "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md"
   ],
   "Nodeseek": [
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
   ],
   "OCR": [
-    "MinerU 4.5 文档解析与智能体工作流.md"
+    "MinerU 4.5 文档解析与智能体接入.md"
+  ],
+  "OSINT": [
+    "Maigret 用户名 OSINT 调查工具.md"
   ],
   "OpenClaw": [
     "用 OpenClaw 搭建个人股票分析 Agent.md",
@@ -264,9 +260,6 @@
   "Quantpedia": [
     "量化因子来源指南：从误区到新手友好资源.md"
   ],
-  "RAG": [
-    "RAGFlow：智能体上下文基础设施.md"
-  ],
   "ROE": [
     "散户投资认知的三个常见误区.md"
   ],
@@ -286,10 +279,7 @@
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
   ],
   "UEFI": [
-    "nv-uefi-unlocker：NVIDIA 张量性能解锁.md"
-  ],
-  "UI设计": [
-    "Impeccable：AI 编程代理的设计质量工具箱.md"
+    "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md"
   ],
   "V2EX": [
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
@@ -506,17 +496,14 @@
   "代操盘教训": [
     "散户投资的人性困境：追涨杀跌与代操盘教训.md"
   ],
-  "代码审查": [
-    "Impeccable：AI 编程代理的设计质量工具箱.md"
-  ],
   "代码审计": [
     "Cloudflare 多阶段安全审计 Skill.md"
   ],
-  "代码智能体": [
-    "Superpowers 编码智能体方法论.md"
-  ],
   "价值投资": [
     "价值投资.md"
+  ],
+  "任务队列": [
+    "Hatchet 后台任务与持久化工作流引擎.md"
   ],
   "估值": [
     "A股本轮牛市的内外部结构与板块轮动节奏.md",
@@ -565,15 +552,21 @@
     "比亚迪与海油双轮做T实战记录.md"
   ],
   "像素艺术": [
-    "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md"
+    "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md"
   ],
   "光互联": [
     "AI供应链卡脖子环节挖掘框架.md"
+  ],
+  "全双工交互": [
+    "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md"
   ],
   "全天候策略": [
     "改良版永久投资组合 五资产等权配置方案.md",
     "桥水全天候策略与风险平价：原理、复现与收益来源.md",
     "桥水全天候策略与风险平价：底层逻辑、策略复现与高收益来源.md"
+  ],
+  "全模态大模型": [
+    "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md"
   ],
   "兴业银锡": [
     "紫金矿业 藏格矿业 兴业银锡 持仓成本与目标价复盘.md"
@@ -643,9 +636,6 @@
   "反弹反转": [
     "股票承接力判断与反弹反转识别.md"
   ],
-  "反检测浏览器": [
-    "Moltskin 本地优先反检测浏览器.md"
-  ],
   "反身性理论": [
     "金融炼金术的智识真诚.md"
   ],
@@ -711,6 +701,9 @@
   "因子构建": [
     "量化因子来源指南：从误区到新手友好资源.md"
   ],
+  "固件解锁": [
+    "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md"
+  ],
   "固态电池": [
     "中粮糖业与云天化高股息标的观察.md"
   ],
@@ -736,6 +729,9 @@
   ],
   "国际比较": [
     "时代十字路口：日德美对东大的经济警示.md"
+  ],
+  "图形渲染": [
+    "RAEA 本地 AI 渲染引擎.md"
   ],
   "圆弧底": [
     "K线圆弧角度分析的核心观点.md",
@@ -837,9 +833,6 @@
     "股息ETF分级财务自由路线图.md",
     "高股息ETF精选清单：按分红频率分层配置.md"
   ],
-  "声音克隆": [
-    "VoxCPM2 无令牌化多语言语音生成.md"
-  ],
   "备兑看涨期权": [
     "港股国企指数备兑策略与稳健资产配置方案.md"
   ],
@@ -855,14 +848,9 @@
   "复盘": [
     "科技股B浪反弹前的仓位与盘面复盘.md"
   ],
-  "多平台部署": [
-    "Hermes Agent 开源个人智能体.md"
-  ],
   "多智能体": [
+    "DeerFlow 2.0 长周期智能体框架.md",
     "TradingAgents 多智能体金融交易框架.md"
-  ],
-  "多语言语音生成": [
-    "VoxCPM2 无令牌化多语言语音生成.md"
   ],
   "大盘股": [
     "矿股永续增长与大盘低估的本质.md",
@@ -874,7 +862,6 @@
   "大语言模型": [
     "AI 时代个人量化交易可行路径与核心铁律.md",
     "AI时代个人量化生存指南.md",
-    "Jailbreaks 大模型越狱提示与代理配置合集.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
   ],
@@ -979,6 +966,9 @@
   "居民杠杆": [
     "中国房价周期与资产折旧陷阱.md"
   ],
+  "工作流编排": [
+    "Hatchet 后台任务与持久化工作流引擎.md"
+  ],
   "差异化经营": [
     "县城产业兴衰研究与差异化经营案例.md"
   ],
@@ -1026,36 +1016,31 @@
     "移动应用商店合规预提交检查.md"
   ],
   "开发流程": [
-    "mattpocock skills：面向真实工程的 AI 代理技能.md"
-  ],
-  "开发者工具": [
-    "Cursor 插件生态与开发规范.md"
+    "mattpocock skills：面向真实工程的 AI 编程技能库.md"
   ],
   "开源博主": [
     "知乎开源投资博主跟单指南.md"
   ],
   "开源项目": [
     "AI 副业变现方法与资源地图.md",
-    "Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型.md",
+    "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md",
     "Agent WeChat 暂停维护与账号风险.md",
     "Bitcoin Core 开发与测试体系.md",
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
-    "Cursor 插件生态与开发规范.md",
     "Decepticon 自主红队代理架构与评估.md",
+    "DeerFlow 2.0 长周期智能体框架.md",
     "ECC：AI 编程代理工程系统.md",
-    "Firecrawl：AI 智能体的网页知识基础设施.md",
-    "Hermes Agent 开源个人智能体.md",
+    "Firecrawl：AI 代理的网页知识基础设施.md",
+    "Hatchet 后台任务与持久化工作流引擎.md",
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-    "Impeccable：AI 编程代理的设计质量工具箱.md",
-    "Jailbreaks 大模型越狱提示与代理配置合集.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-    "Marketingskills：AI 代理营销技能库.md",
-    "MinerU 4.5 文档解析与智能体工作流.md",
-    "Moltskin 本地优先反检测浏览器.md",
+    "Maigret 用户名 OSINT 调查工具.md",
+    "MinerU 4.5 文档解析与智能体接入.md",
+    "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md",
     "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
     "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
     "OpenBot：自托管 AI 同事平台.md",
@@ -1064,19 +1049,18 @@
     "Qbot 开源量化交易平台与经典技术指标策略实现.md",
     "Qbot 开源量化交易闭环系统.md",
     "Qbot 量化交易平台与均线类策略实现.md",
-    "RAGFlow：智能体上下文基础设施.md",
+    "RAEA 本地 AI 渲染引擎.md",
+    "Shannon：真实利用驱动的开源 AI 渗透测试代理.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
-    "Superpowers 编码智能体方法论.md",
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
     "Trivy 开源一体化安全扫描器.md",
     "Vibe-Trading 个人量化交易智能体.md",
-    "VoxCPM2 无令牌化多语言语音生成.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md",
     "World Monitor 开源全球态势感知平台.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-    "mattpocock skills：面向真实工程的 AI 代理技能.md",
-    "nv-uefi-unlocker：NVIDIA 张量性能解锁.md",
+    "mattpocock skills：面向真实工程的 AI 编程技能库.md",
+    "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md",
     "openpilot 开源机器人操作系统.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "移动应用商店合规预提交检查.md",
@@ -1351,6 +1335,9 @@
   "护城河": [
     "个股基本面分析三步框架.md"
   ],
+  "持久化执行": [
+    "Hatchet 后台任务与持久化工作流引擎.md"
+  ],
   "持续学习": [
     "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md"
   ],
@@ -1368,15 +1355,6 @@
   ],
   "提示工程": [
     "财报分析框架蒸馏为 AI Skill 的实践.md"
-  ],
-  "提示注入": [
-    "Jailbreaks 大模型越狱提示与代理配置合集.md"
-  ],
-  "提示词工程": [
-    "Jailbreaks 大模型越狱提示与代理配置合集.md"
-  ],
-  "插件规范": [
-    "Cursor 插件生态与开发规范.md"
   ],
   "操盘逻辑": [
     "主力吸筹识别与筹码分布实战.md"
@@ -1408,11 +1386,8 @@
     "AI时代个人量化生存指南.md",
     "openpilot 开源机器人操作系统.md"
   ],
-  "文本转语音": [
-    "VoxCPM2 无令牌化多语言语音生成.md"
-  ],
   "文档解析": [
-    "MinerU 4.5 文档解析与智能体工作流.md"
+    "MinerU 4.5 文档解析与智能体接入.md"
   ],
   "新加坡": [
     "新加坡学生签作为海外金融账户入口.md"
@@ -1446,15 +1421,10 @@
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
   ],
   "智能体安全": [
-    "Hermes Agent 开源个人智能体.md",
-    "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
-    "RAGFlow：智能体上下文基础设施.md",
-    "mattpocock skills：面向真实工程的 AI 代理技能.md"
-  ],
-  "智能体工作流": [
-    "MinerU 4.5 文档解析与智能体工作流.md"
+    "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md"
   ],
   "智能体平台": [
+    "MinerU 4.5 文档解析与智能体接入.md",
     "OpenBot：自托管 AI 同事平台.md"
   ],
   "智能体框架": [
@@ -1561,6 +1531,9 @@
     "沃尔特·施洛斯 简单可复制的价值投资大师.md",
     "沃尔特·施洛斯：普通人可复制的价值投资大师.md"
   ],
+  "沙箱执行": [
+    "DeerFlow 2.0 长周期智能体框架.md"
+  ],
   "沙箱隔离": [
     "OpenShell 自主 AI 智能体安全运行时.md"
   ],
@@ -1583,9 +1556,6 @@
   ],
   "流动性": [
     "主力猎取的是流动性而非散户本身.md"
-  ],
-  "测试驱动开发": [
-    "Superpowers 编码智能体方法论.md"
   ],
   "海外券商": [
     "新加坡野鸡大学套利：低成本获取海外金融账户的灰色路径.md"
@@ -1610,12 +1580,16 @@
     "游资庄家的真实赚钱逻辑.md"
   ],
   "渗透测试": [
-    "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
+    "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+    "Shannon：真实利用驱动的开源 AI 渗透测试代理.md"
   ],
   "港股": [
     "ETF懒人组合实战 中美港三地红利配置.md",
     "懒人ETF组合：中港美红利三足鼎立配置法.md",
     "高股息ETF精选清单：按分红频率分层配置.md"
+  ],
+  "游戏开发": [
+    "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md"
   ],
   "游资庄家": [
     "游资庄家的真实赚钱逻辑.md",
@@ -1629,6 +1603,9 @@
   ],
   "漏洞赏金": [
     "Claude-BugHunter 开源安全技能包.md"
+  ],
+  "漏洞验证": [
+    "Shannon：真实利用驱动的开源 AI 渗透测试代理.md"
   ],
   "火电": [
     "央国企高股息组合配置思路与火电板块更新.md"
@@ -1679,6 +1656,9 @@
     "环南京都市圈的低成本居住样本.md",
     "环南京都市圈的极致性价比生活图景.md"
   ],
+  "用户名检索": [
+    "Maigret 用户名 OSINT 调查工具.md"
+  ],
   "留学跳板": [
     "新加坡学生签作为海外金融账户入口.md"
   ],
@@ -1728,9 +1708,6 @@
     "付费股票投教内容价值评估：以某B站价投UP主为例.md",
     "股票付费内容的定价与价值审视.md"
   ],
-  "知识基础设施": [
-    "Firecrawl：AI 智能体的网页知识基础设施.md"
-  ],
   "知识归档": [
     "寒武纪的鳄鱼知乎内容归档.md"
   ],
@@ -1774,6 +1751,9 @@
     "穷人翻身的最大可能性：用30万存款撬动财务自由.md",
     "穷人翻身路径：以30万为起点的财富自由策略.md"
   ],
+  "端侧推理": [
+    "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md"
+  ],
   "策略复现": [
     "PB-ROE框架复现：基于招商量化精选的GARP策略拆解.md"
   ],
@@ -1800,7 +1780,6 @@
     "国产科技主升浪在即，锂电五月迎加速段.md"
   ],
   "管理": [
-    "RAGFlow：智能体上下文基础设施.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "大跌复盘三件事与组合沙箱工具.md",
     "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1845,7 +1824,7 @@
     "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
   ],
   "网页抓取": [
-    "Firecrawl：AI 智能体的网页知识基础设施.md"
+    "Firecrawl：AI 代理的网页知识基础设施.md"
   ],
   "美股": [
     "无脑执行投资策略：三段式仓位管理法.md",
@@ -1907,7 +1886,6 @@
     "Decepticon 自主红队代理架构与评估.md"
   ],
   "自动化": [
-    "Moltskin 本地优先反检测浏览器.md",
     "用 OpenClaw 搭建个人股票分析 Agent.md",
     "用OpenClaw搭建个人股票分析Agent.md",
     "移动应用商店合规预提交检查.md",
@@ -1928,9 +1906,6 @@
   ],
   "舆情调研": [
     "散户低价国企股的舆情调研与人事博弈策略.md"
-  ],
-  "营销工作流": [
-    "Marketingskills：AI 代理营销技能库.md"
   ],
   "蓝筹股": [
     "无脑执行投资策略：三段式仓位管理法.md"
@@ -1963,6 +1938,9 @@
   "见顶信号": [
     "牛市见顶信号对比框架 2015 vs 2025.md"
   ],
+  "视频渲染": [
+    "RAEA 本地 AI 渲染引擎.md"
+  ],
   "计算机使用智能体": [
     "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md"
   ],
@@ -1977,12 +1955,6 @@
   ],
   "认知迭代": [
     "股票投资的学习门槛与能力自检.md"
-  ],
-  "记忆系统": [
-    "Hermes Agent 开源个人智能体.md"
-  ],
-  "设计系统": [
-    "Impeccable：AI 编程代理的设计质量工具箱.md"
   ],
   "读书笔记": [
     "索罗斯与金融炼金术的阅读感受.md",
@@ -2157,12 +2129,8 @@
   "身份规划": [
     "新加坡学生签作为海外金融账户入口.md"
   ],
-  "转化率优化": [
-    "Marketingskills：AI 代理营销技能库.md"
-  ],
   "软件工程": [
-    "Superpowers 编码智能体方法论.md",
-    "mattpocock skills：面向真实工程的 AI 代理技能.md"
+    "mattpocock skills：面向真实工程的 AI 编程技能库.md"
   ],
   "软件测试": [
     "Bitcoin Core 开发与测试体系.md"
@@ -2295,6 +2263,9 @@
   "锂矿": [
     "津巴布韦锂矿禁令与世界杯题材 2026 年春季投资机会梳理.md"
   ],
+  "长任务编排": [
+    "DeerFlow 2.0 长周期智能体框架.md"
+  ],
   "长期主义": [
     "大包厢：用三个月工资做长期严肃观察的训练法.md",
     "开窍与交易认知跃迁 从归因错误到95322规律.md"
@@ -2350,6 +2321,7 @@
     "OpenBot：自托管 AI 同事平台.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
     "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+    "Shannon：真实利用驱动的开源 AI 渗透测试代理.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
     "Trivy 开源一体化安全扫描器.md",
     "World Monitor 开源全球态势感知平台.md",

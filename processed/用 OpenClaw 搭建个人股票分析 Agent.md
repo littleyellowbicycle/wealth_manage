@@ -3,7 +3,7 @@ title: 用 OpenClaw 搭建个人股票分析 Agent
 source: raw_20260624_162450_58303955
 source_url: https://www.zhihu.com/question/2011480826848764785/answer/2011489116341149800
 created: '2026-06-29'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - OpenClaw
 - 量化交易
@@ -18,11 +18,11 @@ related:
 - LLM 驱动的多市场股票分析工作台
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
 - 全面分析股票的十大维度：从股价到行业的系统框架
-- Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型
 - AI 时代个人量化交易可行路径与核心铁律
 - AI时代个人量化生存指南
 - 个人趋势跟踪量化交易系统七年实践
 - 个股基本面分析三步框架
+- 基本面分析的五问框架与认知劝退
 note_type: content
 ---
 
@@ -71,8 +71,8 @@ note_type: content
 - [[LLM 驱动的多市场股票分析工作台]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
 - [[全面分析股票的十大维度：从股价到行业的系统框架]]
-- [[Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型]]
 - [[AI 时代个人量化交易可行路径与核心铁律]]
 - [[AI时代个人量化生存指南]]
 - [[个人趋势跟踪量化交易系统七年实践]]
 - [[个股基本面分析三步框架]]
+- [[基本面分析的五问框架与认知劝退]]

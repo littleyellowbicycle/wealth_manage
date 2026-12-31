@@ -3,7 +3,7 @@ title: World Monitor 开源全球态势感知平台
 source: raw_20261210_233141_20cc6490
 source_url: https://github.com/koala73/worldmonitor
 created: '2026-12-10'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - 开源项目
 - AI
@@ -19,11 +19,11 @@ related:
 - Kronos：面向金融K线序列的首个开源基础模型
 - OpenBot：自托管 AI 同事平台
 - openpilot 开源机器人操作系统
+- Shannon：真实利用驱动的开源 AI 渗透测试代理
 - Sure 开源个人理财应用
 - Agent WeChat 暂停维护与账号风险
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
-- Cloudflare 多阶段安全审计 Skill
 ---
 
 # World Monitor 开源全球态势感知平台
@@ -127,8 +127,8 @@ AI 简报、风险分数和信号关联属于二次加工结果，不能替代�
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[openpilot 开源机器人操作系统]]
+- [[Shannon：真实利用驱动的开源 AI 渗透测试代理]]
 - [[Sure 开源个人理财应用]]
 - [[Agent WeChat 暂停维护与账号风险]]
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
-- [[Cloudflare 多阶段安全审计 Skill]]

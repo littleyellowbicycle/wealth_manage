@@ -3,7 +3,7 @@ title: 闲鱼 AI 智能监控系统
 source: raw_20261103_233133_b4e1a9a6
 source_url: https://github.com/Usagi-org/ai-goofish-monitor
 created: '2026-11-03'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - 开源项目
 - AI
@@ -22,8 +22,8 @@ related:
 - NVIDIA NOCA：隔离式计算机使用智能体实验框架
 - OpenBot：自托管 AI 同事平台
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
+- Shannon：真实利用驱动的开源 AI 渗透测试代理
 - SkillSpector：AI Agent 技能安全扫描器
-- Agent WeChat 暂停维护与账号风险
 ---
 
 # 闲鱼 AI 智能监控系统
@@ -178,5 +178,5 @@ npm run dev
 - [[NVIDIA NOCA：隔离式计算机使用智能体实验框架]]
 - [[OpenBot：自托管 AI 同事平台]]
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
+- [[Shannon：真实利用驱动的开源 AI 渗透测试代理]]
 - [[SkillSpector：AI Agent 技能安全扫描器]]
-- [[Agent WeChat 暂停维护与账号风险]]

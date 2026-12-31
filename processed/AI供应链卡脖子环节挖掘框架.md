@@ -3,7 +3,7 @@ title: AI供应链卡脖子环节挖掘框架
 source: raw_20260624_162424_67ad2e00
 source_url: https://www.zhihu.com/question/2043660509396865080/answer/2045090338327588976
 created: '2026-06-29'
-updated: '2026-12-30'
+updated: '2026-12-31'
 tags:
 - AI
 - 投资
@@ -14,7 +14,7 @@ status: processed
 related:
 - AI 供应链卡脖子环节投资框架
 - 财报分析框架蒸馏为 AI Skill 的实践
-- Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型
+- Agent Sprite Forge：AI 驱动的 2D 游戏美术生成
 - AI 副业变现方法与资源地图
 - AI 时代个人量化交易可行路径与核心铁律
 - AI时代个人量化生存指南
@@ -110,7 +110,7 @@ A股这条线已被市场提前反应，龙头早已上天；美股AXTI则是更
 ## 相关笔记
 - [[AI 供应链卡脖子环节投资框架]]
 - [[财报分析框架蒸馏为 AI Skill 的实践]]
-- [[Agent Sprite Forge：AI 生成 2D 游戏美术与可玩原型]]
+- [[Agent Sprite Forge：AI 驱动的 2D 游戏美术生成]]
 - [[AI 副业变现方法与资源地图]]
 - [[AI 时代个人量化交易可行路径与核心铁律]]
 - [[AI时代个人量化生存指南]]
