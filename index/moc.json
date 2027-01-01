@@ -333,59 +333,6 @@
       ],
       "note_count": 45
     },
-    "开源项目": {
-      "notes": [
-        "AI 副业变现方法与资源地图.md",
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md",
-        "Agent WeChat 暂停维护与账号风险.md",
-        "Bitcoin Core 开发与测试体系.md",
-        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
-        "Claude-BugHunter 开源安全技能包.md",
-        "Cloudflare 多阶段安全审计 Skill.md",
-        "Decepticon 自主红队代理架构与评估.md",
-        "DeerFlow 2.0 长周期智能体框架.md",
-        "ECC：AI 编程代理工程系统.md",
-        "Firecrawl：AI 代理的网页知识基础设施.md",
-        "Hatchet 后台任务与持久化工作流引擎.md",
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "Kronos：面向金融K线序列的首个开源基础模型.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "Maigret 用户名 OSINT 调查工具.md",
-        "MinerU 4.5 文档解析与智能体接入.md",
-        "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md",
-        "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
-        "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
-        "OpenBot：自托管 AI 同事平台.md",
-        "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
-        "Qbot 开源量化交易闭环系统.md",
-        "Qbot 量化交易平台与均线类策略实现.md",
-        "RAEA 本地 AI 渲染引擎.md",
-        "Shannon：真实利用驱动的开源 AI 渗透测试代理.md",
-        "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Sure 开源个人理财应用.md",
-        "TradingAgents 多智能体金融交易框架.md",
-        "Trivy 开源一体化安全扫描器.md",
-        "Vibe-Trading 个人量化交易智能体.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
-        "World Monitor 开源全球态势感知平台.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "mattpocock skills：面向真实工程的 AI 编程技能库.md",
-        "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md",
-        "openpilot 开源机器人操作系统.md",
-        "七年自建趋势跟踪交易系统实战复盘.md",
-        "移动应用商店合规预提交检查.md",
-        "闲鱼 AI 智能监控系统.md"
-      ],
-      "subtopics": [
-        "AI",
-        "风险控制",
-        "量化交易"
-      ],
-      "note_count": 43
-    },
     "风险控制": {
       "notes": [
         "20万现金的阶梯式资产配置方案.md",
@@ -488,33 +435,68 @@
       ],
       "note_count": 40
     },
-    "AI": {
+    "开源项目": {
       "notes": [
-        "AI 供应链卡脖子环节投资框架.md",
         "AI 副业变现方法与资源地图.md",
-        "AI供应链卡脖子环节挖掘框架.md",
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md",
         "Agent WeChat 暂停维护与账号风险.md",
+        "Bitcoin Core 开发与测试体系.md",
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
         "Decepticon 自主红队代理架构与评估.md",
-        "DeerFlow 2.0 长周期智能体框架.md",
         "ECC：AI 编程代理工程系统.md",
-        "Firecrawl：AI 代理的网页知识基础设施.md",
-        "Hatchet 后台任务与持久化工作流引擎.md",
         "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
         "Kronos：面向金融K线序列的首个开源基础模型.md",
         "LLM 驱动的多市场股票分析工作台.md",
-        "Maigret 用户名 OSINT 调查工具.md",
-        "MinerU 4.5 文档解析与智能体接入.md",
-        "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
         "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
         "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
         "OpenBot：自托管 AI 同事平台.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "RAEA 本地 AI 渲染引擎.md",
+        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
+        "Qbot 开源量化交易闭环系统.md",
+        "Qbot 量化交易平台与均线类策略实现.md",
+        "Shannon：真实利用驱动的开源 AI 渗透测试代理.md",
+        "SkillSpector：AI Agent 技能安全扫描器.md",
+        "Sure 开源个人理财应用.md",
+        "TradingAgents 多智能体金融交易框架.md",
+        "Trivy 开源一体化安全扫描器.md",
+        "Vibe-Trading 个人量化交易智能体.md",
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
+        "World Monitor 开源全球态势感知平台.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "openpilot 开源机器人操作系统.md",
+        "七年自建趋势跟踪交易系统实战复盘.md",
+        "移动应用商店合规预提交检查.md",
+        "闲鱼 AI 智能监控系统.md"
+      ],
+      "subtopics": [
+        "AI",
+        "风险控制",
+        "量化交易"
+      ],
+      "note_count": 33
+    },
+    "AI": {
+      "notes": [
+        "AI 供应链卡脖子环节投资框架.md",
+        "AI 副业变现方法与资源地图.md",
+        "AI供应链卡脖子环节挖掘框架.md",
+        "Agent WeChat 暂停维护与账号风险.md",
+        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
+        "Claude-BugHunter 开源安全技能包.md",
+        "Cloudflare 多阶段安全审计 Skill.md",
+        "Decepticon 自主红队代理架构与评估.md",
+        "ECC：AI 编程代理工程系统.md",
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
+        "Kronos：面向金融K线序列的首个开源基础模型.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "NVIDIA NOCA：隔离式计算机使用智能体实验框架.md",
+        "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md",
+        "OpenBot：自托管 AI 同事平台.md",
+        "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
         "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
         "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
         "Shannon：真实利用驱动的开源 AI 渗透测试代理.md",
@@ -523,8 +505,6 @@
         "TradingAgents 多智能体金融交易框架.md",
         "Vibe-Trading 个人量化交易智能体.md",
         "World Monitor 开源全球态势感知平台.md",
-        "mattpocock skills：面向真实工程的 AI 编程技能库.md",
-        "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md",
         "openpilot 开源机器人操作系统.md",
         "移动应用商店合规预提交检查.md",
         "财报分析框架蒸馏为 AI Skill 的实践.md",
@@ -535,7 +515,7 @@
         "风险控制",
         "交易"
       ],
-      "note_count": 39
+      "note_count": 29
     },
     "基金": {
       "notes": [
@@ -1533,19 +1513,6 @@
       ],
       "note_count": 3
     },
-    "MCP": {
-      "notes": [
-        "Firecrawl：AI 代理的网页知识基础设施.md",
-        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md",
-        "RAEA 本地 AI 渲染引擎.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "网页抓取"
-      ],
-      "note_count": 3
-    },
     "金融工程": {
       "notes": [
         "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md",
@@ -1922,18 +1889,6 @@
       ],
       "note_count": 2
     },
-    "多智能体": {
-      "notes": [
-        "DeerFlow 2.0 长周期智能体框架.md",
-        "TradingAgents 多智能体金融交易框架.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "长任务编排"
-      ],
-      "note_count": 2
-    },
     "条件单": {
       "notes": [
         "ETF 网格交易实战：标的选择、不对称网格与费率优势.md",
@@ -1991,18 +1946,6 @@
         "技术分析",
         "K线理论",
         "金融"
-      ],
-      "note_count": 2
-    },
-    "智能体平台": {
-      "notes": [
-        "MinerU 4.5 文档解析与智能体接入.md",
-        "OpenBot：自托管 AI 同事平台.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "文档解析"
       ],
       "note_count": 2
     },
@@ -2817,39 +2760,6 @@
       ],
       "note_count": 1
     },
-    "游戏开发": {
-      "notes": [
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "2D游戏美术"
-      ],
-      "note_count": 1
-    },
-    "2D游戏美术": {
-      "notes": [
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "游戏开发"
-      ],
-      "note_count": 1
-    },
-    "像素艺术": {
-      "notes": [
-        "Agent Sprite Forge：AI 驱动的 2D 游戏美术生成.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "游戏开发"
-      ],
-      "note_count": 1
-    },
     "账号安全": {
       "notes": [
         "Agent WeChat 暂停维护与账号风险.md"
@@ -3125,28 +3035,6 @@
       ],
       "note_count": 1
     },
-    "长任务编排": {
-      "notes": [
-        "DeerFlow 2.0 长周期智能体框架.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "多智能体"
-      ],
-      "note_count": 1
-    },
-    "沙箱执行": {
-      "notes": [
-        "DeerFlow 2.0 长周期智能体框架.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "多智能体"
-      ],
-      "note_count": 1
-    },
     "上下文工程": {
       "notes": [
         "ECC：AI 编程代理工程系统.md"
@@ -3200,47 +3088,14 @@
       ],
       "note_count": 1
     },
-    "网页抓取": {
+    "MCP": {
       "notes": [
-        "Firecrawl：AI 代理的网页知识基础设施.md"
+        "HexStrike AI：MCP 驱动的渗透测试自动化平台.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "MCP"
-      ],
-      "note_count": 1
-    },
-    "工作流编排": {
-      "notes": [
-        "Hatchet 后台任务与持久化工作流引擎.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "任务队列"
-      ],
-      "note_count": 1
-    },
-    "任务队列": {
-      "notes": [
-        "Hatchet 后台任务与持久化工作流引擎.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "工作流编排"
-      ],
-      "note_count": 1
-    },
-    "持久化执行": {
-      "notes": [
-        "Hatchet 后台任务与持久化工作流引擎.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "工作流编排"
+        "风险控制"
       ],
       "note_count": 1
     },
@@ -3321,138 +3176,6 @@
       ],
       "note_count": 1
     },
-    "OSINT": {
-      "notes": [
-        "Maigret 用户名 OSINT 调查工具.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "用户名检索"
-      ],
-      "note_count": 1
-    },
-    "用户名检索": {
-      "notes": [
-        "Maigret 用户名 OSINT 调查工具.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "OSINT"
-      ],
-      "note_count": 1
-    },
-    "软件工程": {
-      "notes": [
-        "mattpocock skills：面向真实工程的 AI 编程技能库.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "开发流程"
-      ],
-      "note_count": 1
-    },
-    "开发流程": {
-      "notes": [
-        "mattpocock skills：面向真实工程的 AI 编程技能库.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "软件工程"
-      ],
-      "note_count": 1
-    },
-    "文档解析": {
-      "notes": [
-        "MinerU 4.5 文档解析与智能体接入.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "OCR"
-      ],
-      "note_count": 1
-    },
-    "OCR": {
-      "notes": [
-        "MinerU 4.5 文档解析与智能体接入.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "文档解析"
-      ],
-      "note_count": 1
-    },
-    "全模态大模型": {
-      "notes": [
-        "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "全双工交互"
-      ],
-      "note_count": 1
-    },
-    "全双工交互": {
-      "notes": [
-        "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "全模态大模型"
-      ],
-      "note_count": 1
-    },
-    "端侧推理": {
-      "notes": [
-        "MiniCPM-o 5.5 全双工多模态智能体与端侧部署.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "全模态大模型"
-      ],
-      "note_count": 1
-    },
-    "UEFI": {
-      "notes": [
-        "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "NVIDIA显卡"
-      ],
-      "note_count": 1
-    },
-    "NVIDIA显卡": {
-      "notes": [
-        "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "UEFI"
-      ],
-      "note_count": 1
-    },
-    "固件解锁": {
-      "notes": [
-        "nv-uefi-unlocker：NVIDIA GPU 预驱动解锁与性能恢复.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "UEFI"
-      ],
-      "note_count": 1
-    },
     "LLM安全": {
       "notes": [
         "NVIDIA garak：LLM 漏洞扫描与红队测试框架.md"
@@ -3493,6 +3216,17 @@
       "subtopics": [
         "AI",
         "开源项目",
+        "风险控制"
+      ],
+      "note_count": 1
+    },
+    "智能体平台": {
+      "notes": [
+        "OpenBot：自托管 AI 同事平台.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
         "风险控制"
       ],
       "note_count": 1
@@ -3629,28 +3363,6 @@
       ],
       "note_count": 1
     },
-    "视频渲染": {
-      "notes": [
-        "RAEA 本地 AI 渲染引擎.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "图形渲染"
-      ],
-      "note_count": 1
-    },
-    "图形渲染": {
-      "notes": [
-        "RAEA 本地 AI 渲染引擎.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "视频渲染"
-      ],
-      "note_count": 1
-    },
     "Serenity": {
       "notes": [
         "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md"
@@ -3725,6 +3437,17 @@
         "开源项目",
         "个人理财",
         "AI"
+      ],
+      "note_count": 1
+    },
+    "多智能体": {
+      "notes": [
+        "TradingAgents 多智能体金融交易框架.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "交易"
       ],
       "note_count": 1
     },
@@ -6020,5 +5743,5 @@
       "note_count": 1
     }
   },
-  "last_rebuilt": "2026-12-31T23:40:14"
+  "last_rebuilt": "2027-01-01T23:31:55"
 }

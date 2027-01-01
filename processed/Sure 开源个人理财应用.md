@@ -3,7 +3,7 @@ title: Sure 开源个人理财应用
 source: raw_20261110_233132_692bb41e
 source_url: https://github.com/we-promise/sure
 created: '2026-11-10'
-updated: '2026-12-31'
+updated: '2027-01-01'
 tags:
 - 开源项目
 - 个人理财
@@ -22,7 +22,7 @@ related:
 - Shannon：真实利用驱动的开源 AI 渗透测试代理
 - Vibe-Trading 个人量化交易智能体
 - 移动应用商店合规预提交检查
-- Agent Sprite Forge：AI 驱动的 2D 游戏美术生成
+- Agent WeChat 暂停维护与账号风险
 ---
 
 # Sure 开源个人理财应用
@@ -115,4 +115,4 @@ Sure 已被明确描述为数据密集型应用，复杂请求可能出现性能
 - [[Shannon：真实利用驱动的开源 AI 渗透测试代理]]
 - [[Vibe-Trading 个人量化交易智能体]]
 - [[移动应用商店合规预提交检查]]
-- [[Agent Sprite Forge：AI 驱动的 2D 游戏美术生成]]
+- [[Agent WeChat 暂停维护与账号风险]]

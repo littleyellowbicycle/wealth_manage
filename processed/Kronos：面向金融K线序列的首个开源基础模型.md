@@ -3,7 +3,7 @@ title: Kronos：面向金融K线序列的首个开源基础模型
 source: raw_20261020_014255_c4757d03
 source_url: https://github.com/shiyu-coder/Kronos
 created: '2026-10-20'
-updated: '2026-12-31'
+updated: '2027-01-01'
 tags:
 - AI
 - 交易
@@ -23,7 +23,7 @@ related:
 - Claude-BugHunter 开源安全技能包
 - K线圆弧角度分析的核心观点
 - K线圆弧角度理论 金融市场的半圆数学
-- mattpocock skills：面向真实工程的 AI 编程技能库
+- openpilot 开源机器人操作系统
 ---
 
 # Kronos：面向金融K线序列的首个开源基础模型
@@ -106,4 +106,4 @@ License：MIT。
 - [[Claude-BugHunter 开源安全技能包]]
 - [[K线圆弧角度分析的核心观点]]
 - [[K线圆弧角度理论 金融市场的半圆数学]]
-- [[mattpocock skills：面向真实工程的 AI 编程技能库]]
+- [[openpilot 开源机器人操作系统]]

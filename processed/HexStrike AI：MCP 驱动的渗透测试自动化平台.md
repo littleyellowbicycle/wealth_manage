@@ -3,7 +3,7 @@ title: HexStrike AI：MCP 驱动的渗透测试自动化平台
 source: raw_20261219_233202_78b581e9
 source_url: https://github.com/0x4m4/hexstrike-ai
 created: '2026-12-19'
-updated: '2026-12-31'
+updated: '2027-01-01'
 tags:
 - AI
 - 开源项目
@@ -22,8 +22,8 @@ related:
 - AI 副业变现方法与资源地图
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - ECC：AI 编程代理工程系统
-- Firecrawl：AI 代理的网页知识基础设施
 - NVIDIA garak：LLM 漏洞扫描与红队测试框架
+- OpenShell 自主 AI 智能体安全运行时
 ---
 
 # HexStrike AI：MCP 驱动的渗透测试自动化平台
@@ -191,5 +191,5 @@ HexStrike AI 的实际价值高度依赖操作边界。建议至少落实以下�
 - [[AI 副业变现方法与资源地图]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[ECC：AI 编程代理工程系统]]
-- [[Firecrawl：AI 代理的网页知识基础设施]]
 - [[NVIDIA garak：LLM 漏洞扫描与红队测试框架]]
+- [[OpenShell 自主 AI 智能体安全运行时]]
